@@ -72,7 +72,7 @@ Wieś jednak żyła. Miała trzech sołtysów, trzech karczmarzy, kowala, szewca
 
 ### Umowa, żeby nie uciekli
 
-Osiem lat później podstarości Stanisław Słupecki przyznał na piśmie, że mieszkańcy „nie mogąc już wytrzymać, musieliby z posiedlisk swoich uchodzić”. Zniszczyła ich wojna, przemarsze wojsk i podatki. 5 listopada 1672 roku dał im więc dziesięcioletnią umowę. Dwudziestu gospodarzy zwolnił z codziennej pańszczyzny. Każdy miał za to płacić 24 złote rocznie. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+W 1672 roku podstarości Stanisław Słupecki przyznał na piśmie, że mieszkańcy „nie mogąc już wytrzymać, musieliby z posiedlisk swoich uchodzić”. Zniszczyła ich wojna, przemarsze wojsk i podatki. 5 listopada dał im więc dziesięcioletnią umowę. Dwudziestu gospodarzy zwolnił z codziennej pańszczyzny. Każdy miał za to płacić 24 złote rocznie. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Zostało sporo obowiązków. Wieś woziła żyto aż do Gdańska, kosiła łąki i dawała do zamkowych sieci czterech chłopów „w botach ustawicznych”, pewnie po to, żeby mogli stać w wodzie. Budynki naprawiano wspólnie, a leniwym groziła kara. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W umowie z 1696 roku zapisano wprost: „jeden za wszystkich, a wszyscy za jednego”. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -168,7 +168,7 @@ List do pisma o pogodzie, podpisany w Rzeczenicy 5 sierpnia 1896 roku. [33](h
 
 ### 28 września 1903 roku
 
-Trzy lata wcześniej w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici oskarżyli o to Żydów, bez żadnego dowodu. W Rzeczenicy też nękano wtedy żydowskich sąsiadów. [37](https://www.digitale-sammlungen.de/de/view/bsb12059645?page=71) W 1895 roku mieszkało ich we wsi 25, w 1905 roku dziewięcioro, w 1910 już tylko troje. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+W 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici oskarżyli o to Żydów, bez żadnego dowodu. W Rzeczenicy też nękano wtedy żydowskich sąsiadów. [37](https://www.digitale-sammlungen.de/de/view/bsb12059645?page=71) W 1895 roku mieszkało ich we wsi 25, w 1905 roku dziewięcioro, w 1910 już tylko troje. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 Tuż przed świętem Jom Kipur zatrzymał się w gospodzie Schülkego podróżny. Nazywał się Abraham Levy, w gazetach także Berthold. Był zecerem, czyli układał czcionki w drukarni. Miał 58 lat, urodził się w Warszawie. Podpici goście zaczęli z niego drwić i wypytywać o Chojnice. Potem rzucili się na niego. Wrócił do pokoju i w nocy zmarł od pobicia. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326) Datę 28 września podał sąd. Pierwsze gazety pisały o nocy dwa, trzy dni późniejszej. [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326)
 
@@ -200,7 +200,7 @@ Niemcy przygotowali wieś do obrony i zaminowali podejścia. [75](http://milite
 
 ### Dwie noce w bufecie
 
-W kwietniu 1945 roku przyjechał na rowerze Jan Grugiel, przed wojną urzędnik z Tczewa. W Człuchowie dostał zadanie: zorganizować urząd gminy. Pierwszy wójt zrezygnował prawie od razu. Komendant nie chciał mu przydzielić krowy i nie miał z czego utrzymać rodziny. Grugielowi komendant wskazał dom ewangelickiego pastora. W piwnicach stała woda, wszędzie leżały papiery i książki. Mebli nie było, został tylko kredens ze słomą, więc Grugiel spał w nim dwie noce. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+W kwietniu 1945 roku przyjechał na rowerze Jan Grugiel, przed wojną urzędnik z Tczewa. W Człuchowie dostał zadanie: zorganizować urząd gminy. Pierwszy wójt zrezygnował prawie od razu. Komendant nie chciał mu przydzielić krowy, a wójt nie miał z czego utrzymać rodziny. Grugielowi komendant wskazał dom ewangelickiego pastora. W piwnicach stała woda, wszędzie leżały papiery i książki. Mebli nie było, został tylko kredens ze słomą, więc Grugiel spał w nim dwie noce. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
 Pisma sporządzał na odwrocie niemieckich papierów. Na poddaszu wywiesił polską flagę. Pierwszą pensję dostał dopiero w sierpniu. Trzydzieści lat później spisał wspomnienia i to dzięki nim wiemy, jak wyglądał tamten rok. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
@@ -262,7 +262,7 @@ Zdjęcie: geo573, 22 kwietnia 2011 roku, Wikimedia Commons, licencja CC BY 3.0.
 
 ### 650 lat
 
-25 marca 2026 roku, dokładnie 650 lat po przywileju, rada gminy zebrała się na uroczystej sesji. Do kapsuły czasu włożono książki, flagę, zdjęcia, monety, gazetę i maskotkę gminy, bociana Klemensa. [46](https://weekendfm.pl/?n=125148&slug=rzeczenica-gwiezdzin-i-olszanowo-swietuja-650-lecie-obchody-zainaugurowaa-uroczysta-sesja-foto) Pod koniec 2025 roku w Rzeczenicy mieszkało 1441 osób. [73](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) To mniej więcej tyle, ile w połowie dziewiętnastego wieku.
+25 marca 2026 roku, dokładnie 650 lat po przywileju, rada gminy zebrała się na uroczystej sesji. Do kapsuły czasu włożono książki, flagę, zdjęcia, monety, gazetę i maskotkę gminy, bociana Klemensa. [46](https://weekendfm.pl/?n=125148&slug=rzeczenica-gwiezdzin-i-olszanowo-swietuja-650-lecie-obchody-zainaugurowaa-uroczysta-sesja-foto) Pod koniec 2025 roku w Rzeczenicy mieszkało 1441 osób. [73](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) To mniej niż w latach sześćdziesiątych dziewiętnastego wieku.
 
 ## Kalendarium
 
@@ -486,7 +486,7 @@ W 1664 roku smolnik wypalał smołę w miejscu zwanym Lustingsgart. Nazwa zos
 
 W 1822 roku nowy dom podleśniczego nazwano Grunewald, zielony las. [20](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=683) [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
 
-**Kroniki okolicy** [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Łoża](https://adamzorib.github.io/loza/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Łoża](https://adamzorib.github.io/loza/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 
