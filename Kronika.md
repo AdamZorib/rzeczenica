@@ -42,7 +42,7 @@ Dokument w wydaniu Paula Panskego z 1921 roku. Wieś nazywa się w nim jeszc
 
 Osadnicy dostali siedem lat bez opłat. Później od każdej włóki płacili co roku na świętego Marcina pieniądze, korzec owsa i dwie kury, a do tego trzy dni pracowali dla zamku. Cztery włóki dostał kościół. Sołtys służył konno, a z opłat od karczmy, bud i ogrodów zatrzymywał jedną trzecią. Łąki zakon wolał zostawić sobie. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Owies z tej umowy nosił nazwę „vrowenhabir”, czyli niewieści. W zachowanych dokumentach okręgu wymienia się go tylko przy trzech wsiach. To Rzeczenica, Gwieździn i Przechlewo. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Co miał wspólnego z kobietami, opowiada [Kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/), bo Gwieździn dostał swój przywilej tego samego dnia. [56](https://adamzorib.github.io/gwiezdzin/)
+Owies z tej umowy nosił nazwę „vrowenhabir”, czyli niewieści. W zachowanych dokumentach okręgu wymienia się go tylko przy trzech wsiach. To Rzeczenica, Gwieździn i [Przechlewo](https://adamzorib.github.io/przechlewo/). [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Co miał wspólnego z kobietami, opowiada [Kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/), bo Gwieździn dostał swój przywilej tego samego dnia. [56](https://adamzorib.github.io/gwiezdzin/)
 
 ### Jeden młyn dla dwóch wsi
 
