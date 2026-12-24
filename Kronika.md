@@ -24,7 +24,7 @@ Major Kasiski policzył kopce w okolicy. Trzeci wiersz wymienia dwa na wschód 
 
 ### Węże ze Spiczastych Gór
 
-W 1837 roku dwaj zbieracze podań wydrukowali legendę opowiadaną w tych stronach. Żyły tu kiedyś węże długie na sześć łokci, czyli prawie cztery metry. Lud nazywał je Schleppe. Były tak jadowite, że gdzie przeszły, tam usychała trawa. W końcu zostały tylko dwa, na „tak zwanych Spiczastych Górach” koło wsi. [3](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276)
+W 1837 roku dwaj zbieracze podań wydrukowali legendę opowiadaną w tych stronach. Żyły tu kiedyś węże długie na sześć łokci, czyli około czterech metrów. Lud nazywał je Schleppe. Były tak jadowite, że gdzie przeszły, tam usychała trawa. W końcu zostały tylko dwa, na „tak zwanych Spiczastych Górach” koło wsi. [3](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276)
 
 Ludzie otoczyli gniazdo jednego z nich i podpalili. Drugi był w pobliżu. Usłyszał syk, przybiegł i rzucił się w ogień, żeby ratować siostrę. Zginęły oba, „pękając ze strasznym hukiem”. [3](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276) Zbieracze nie napisali, po czyjej stronie jest opowieść. Ale to węża pamięta się najdłużej.
 
