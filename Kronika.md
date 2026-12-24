@@ -82,7 +82,7 @@ Początek dziesięcioletniej umowy. Podstarości przyznaje, że bez ulg ludzie u
 
 ### Czterdzieści talarów za syna
 
-Jesienią 1721 roku na zamku w Człuchowie stanął Ertman Zegenhagen, rajca z Cierzni. Przyprowadził dwóch świadków z Rzeczenicy. Chciał wykupić z poddaństwa syna Gergena i dać mu własną zagrodę. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Jesienią 1721 roku na zamku w Człuchowie stanął Ertman Zegenhagen, rajca z [Cierzni](https://adamzorib.github.io/cierznie/). Przyprowadził dwóch świadków z Rzeczenicy. Chciał wykupić z poddaństwa syna Gergena i dać mu własną zagrodę. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Wolność kosztowała 40 talarów, a zagroda po Martenie Urbanie 60. Ziemia była słaba, więc dołożono cztery morgi z boru, „bez szkody bartnickiej”, żeby nie skrzywdzić pszczelarzy. Gergen mógł bez opłat warzyć piwo na wesela, chrzciny i budowę domu. Na sprzedaż już nie, pod karą 20 talarów. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -469,7 +469,7 @@ W 1664 roku smolnik wypalał smołę w miejscu zwanym Lustingsgart. Nazwa zos
 
 W 1822 roku nowy dom podleśniczego nazwano Grunewald, zielony las. [20](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=683) [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Łoża](https://adamzorib.github.io/loza/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 
