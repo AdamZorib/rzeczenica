@@ -1,0 +1,753 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1466 · Skarb, węże i sołtys Stegir
+
+Rzeczenica leży tam, gdzie kończy się las, a zaczyna pole. Przez środek płynie strumień, który trzy kilometry dalej wpada do jeziora Szczytno. Do 1945 roku nazywała się Stegers. Dziś jest siedzibą gminy. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [73](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7)
+
+### Co wyorał Becker
+
+W lipcu 1889 roku parobek Becker orał pole gospodarza Schmidta na wschód od wsi. Trzydzieści centymetrów pod ziemią, w żwirze, pług trafił na metal. Była tam wielka ozdobna zapinka z dwiema spiralami, bransolety i dwa zniszczone naszyjniki. Jeden składał się z sześciu cienkich obręczy. Drugi z sześciu blaszek w kształcie sierpa, które zachodziły na siebie jak rybie łuski. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245)
+
+Miejscowy urzędnik leśny Schultz zrozumiał, co ma przed sobą. Kupił znalezisko i oddał je muzeum w Gdańsku. Dyrektor zaliczył skarb do „najpiękniejszych i najcenniejszych” z najstarszej epoki brązu, czyli sprzed ponad trzech tysięcy lat, jakie znaleziono w Niemczech. Becker dostał od muzeum nagrodę w gotówce. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245) Czy ozdoby przetrwały drugą wojnę światową, nie ustaliliśmy.
+
+![Skarb wyorany w lipcu](assets/skarb1890.webp)
+
+Sprawozdanie gdańskiego muzeum za 1889 rok. W środku fragment o naczelniku Schultzu, który „poznał się na wielkiej wartości” znaleziska. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245)
+
+Ślady dawnych ludzi widać było też na powierzchni. W 1881 roku major Kasiski zapisał dwa kopce grobowe na wschód od wsi, przy szosie do Człuchowa, i pięć dalszych w stronę Gwieździna. [1](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=84)
+
+![Lista kopców grobowych](assets/kopce1881.webp)
+
+Major Kasiski policzył kopce w okolicy. Trzeci wiersz wymienia dwa na wschód od wsi, czwarty pięć przy drodze do Gwieździna. [1](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=84)
+
+### Węże ze Spiczastych Gór
+
+W 1837 roku dwaj zbieracze podań wydrukowali legendę opowiadaną w tych stronach. Żyły tu kiedyś węże długie na sześć łokci, czyli prawie cztery metry. Lud nazywał je Schleppe. Były tak jadowite, że gdzie przeszły, tam usychała trawa. W końcu zostały tylko dwa, na „tak zwanych Spiczastych Górach” koło wsi. [3](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276)
+
+Ludzie otoczyli gniazdo jednego z nich i podpalili. Drugi był w pobliżu. Usłyszał syk, przybiegł i rzucił się w ogień, żeby ratować siostrę. Zginęły oba, „pękając ze strasznym hukiem”. [3](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276) Zbieracze nie napisali, po czyjej stronie jest opowieść. Ale to węża pamięta się najdłużej.
+
+![Dwa ostatnie węże](assets/weze1837.webp)
+
+Zakończenie legendy w zbiorze podań z Prus. Wydawcy zapisali ją „według ustnego przekazu”. [3](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276)
+
+### 25 marca 1376 roku
+
+Tego dnia komtur człuchowski Heinrich von Grobitz dał „naszemu wiernemu sołtysowi Nickelowi Stegirowi” 84 [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) ziemi. Wieś nazywała się wtedy Mergenow. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Badacze tłumaczą to jako Marianowo. [8](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Ludzie mówili jednak najwyraźniej o wsi Stegira. Już nagłówek w księdze dokumentów brzmi Stegirswalde, las Stegira. Potem zostało samo Stegers. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [8](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
+
+![Przywilej dla Nickela Stegira](assets/przywilej1376.webp)
+
+Dokument w wydaniu Paula Panskego z 1921 roku. Wieś nazywa się w nim jeszcze Mergenow, ale w nagłówku księgi jest już Stegirswalde. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Osadnicy dostali siedem lat bez opłat. Później od każdej włóki płacili co roku na świętego Marcina pieniądze, korzec owsa i dwie kury, a do tego trzy dni pracowali dla zamku. Cztery włóki dostał kościół. Sołtys służył konno, a z opłat od karczmy, bud i ogrodów zatrzymywał jedną trzecią. Łąki zakon wolał zostawić sobie. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Owies z tej umowy nosił nazwę „vrowenhabir”, czyli niewieści. Płaciły go tylko trzy wsie w całym okręgu: Rzeczenica, Gwieździn i Przechlewo. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Co miał wspólnego z kobietami, opowiada [Kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/), bo Gwieździn dostał swój przywilej tego samego dnia. [56](https://adamzorib.github.io/gwiezdzin/)
+
+### Jeden młyn dla dwóch wsi
+
+22 maja 1379 roku młynarz Hannus dostał młyn nad strumieniem, który płynie do jeziora. Mieszkańcy obu wsi, Mergenow i Vurstenow, mieli mleć tylko u niego. Za to płacił siedem marek rocznie. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Dokument mówi o młynie „przy Vurstenow”, czyli Gwieździnie. Późniejsze księgi przypisują go Rzeczenicy i nazywają Młynem Stegierskim. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [71](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Stał między obiema wsiami, więc każda miała trochę racji.
+
+![Młyn i grodzisko nad jeziorem](assets/mlyn1922.webp)
+
+Stegersmühle, czyli Młyn Stegierski, na brzegu jeziora. Naprzeciw wyspa z grodziskiem. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_(880)_Foerstenau_1922_UW.jpg)
+
+Początki były trudne. Jeszcze w 1392 roku chłopi z Rzeczenicy i Gwieździna byli winni zakonowi pieniądze pożyczone na zagospodarowanie. [7](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+
+## 1466–1772 · Dziesięciu z dwudziestu siedmiu
+
+### Wieś królewska w 1570 roku
+
+Po wojnie trzynastoletniej wieś należała do polskiego króla i starostwa człuchowskiego. W rejestrze podatkowym z 1570 roku ma już polską nazwę, zapisaną jako Reczenicza. Stoi tu kościół, są dwie karczmy, młyn i jeden rzemieślnik. Z 80 włók 26 leży pustych. [9](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=243) Kościół był filią Gwieździna. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n155/mode/1up) [16](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+
+### Rok 1664
+
+W połowie siedemnastego wieku przeszła tędy wojna ze Szwedami. Cztery lata po niej królewscy urzędnicy spisali, co zostało. Z dwudziestu siedmiu gospodarzy było trzech pełnych i siedmiu z połową ziemi. Trzynaście włók zarosło. Pełny gospodarz miał oddawać cztery kury, gęś i dwadzieścia jajek. Urzędnicy zapisali, że tego „wyciągnąć nie możono, bo bardzo podupadli”. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![„Bo bardzo podupadli”](assets/opis1664.webp)
+
+Opis wsi po potopie. Ostatnie zdanie mówi o komornikach, którzy „żadnego nie czynią pożytku, tylko z listami chodzą”. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Wieś jednak żyła. Miała trzech sołtysów, trzech karczmarzy, kowala, szewca i krawca. Był strzelec, który pilnował puszczy. Pięciu komorników, ludzi bez własnej ziemi, nie dawało zamkowi żadnego pożytku, „tylko z listami chodzą”. To pierwsi znani nam listonosze w tej wsi. Pod lasem smolnik wypalał smołę. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Młyn był zniszczony, a tama przerwana. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Umowa, żeby nie uciekli
+
+Osiem lat później podstarości Stanisław Słupecki przyznał na piśmie, że mieszkańcy „nie mogąc już wytrzymać, musieliby z posiedlisk swoich uchodzić”. Zniszczyła ich wojna, przemarsze wojsk i podatki. 5 listopada 1672 roku dał im więc dziesięcioletnią umowę. Dwudziestu gospodarzy zwolnił z codziennej pańszczyzny za 24 złote rocznie. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Zostało sporo obowiązków. Wieś woziła żyto aż do Gdańska, kosiła łąki i dawała do zamkowych sieci czterech chłopów „w botach ustawicznych”, pewnie po to, żeby mogli stać w wodzie. Budynki naprawiano wspólnie, a leniwym groziła kara. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W umowie z 1696 roku zapisano wprost: „jeden za wszystkich, a wszyscy za jednego”. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+![Umowa ze Sztegrzanami](assets/kontrakt1672.webp)
+
+Początek dziesięcioletniej umowy. Podstarości przyznaje, że bez ulg ludzie uciekliby ze wsi. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Czterdzieści talarów za syna
+
+Jesienią 1721 roku na zamku w Człuchowie stanął Ertman Zegenhagen, rajca z Cierzni. Przyprowadził dwóch świadków z Rzeczenicy. Chciał wykupić z poddaństwa syna Gergena i dać mu własną zagrodę. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Wolność kosztowała 40 talarów, a zagroda po Martenie Urbanie 60. Ziemia była słaba, więc dołożono cztery morgi z boru, „bez szkody bartnickiej”, żeby nie skrzywdzić pszczelarzy. Gergen mógł bez opłat warzyć piwo na wesela, chrzciny i budowę domu. Na sprzedaż już nie, pod karą 20 talarów. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+![Wykup z poddaństwa](assets/wykup1721.webp)
+
+Zapis z zamku w Człuchowie z 20 listopada 1721 roku: zagroda ze słabą ziemią, piwo na wesele i 40 talarów za wolność. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+W polskim akcie z tej samej jesieni starościna Anna Radziwiłłowa pozwalała mu „gdziekolwiek mu się podobać będzie, żenić się”, budować i mieszkać. Był tylko jeden warunek. Nie wolno mu było opuścić starostwa. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+## 1772–1871 · Od czterystu do półtora tysiąca
+
+### Wieś rośnie czterokrotnie
+
+W 1772 roku mieszkało tu 402 osoby. [17](https://www.digitale-sammlungen.de/de/view/bsb00096791) W 1818 roku było ich 362, a w 1868 roku już 1584. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) Między tymi datami podzielono wspólne grunty. Kto przenosił zagrodę na własne pole, dostawał zasiłek. [21](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=134) [22](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=424) Na mapach do dziś widać samotne domy rozrzucone wokół wsi.
+
+W 1789 roku była to wieś królewska z 70 domami, katolickim kościołem i młynem. [47](https://archive.org/details/10000859bsb/page/n364/mode/1up)
+
+### Sprawa Martina Wehnera
+
+2 lutego 1821 roku, w święto Matki Boskiej Gromnicznej, do chałupy Martina Wehnera wszedł egzekutor Geelhaar. Przyniósł wezwanie, bo sołtys oskarżył Wehnera o zniewagę. Żona była w kościele. W sieni doszło do bójki i Wehner zabił przybysza. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455)
+
+Sąsiedzi opowiedzieli sądowi, że od dawna zachowywał się dziwnie. Kiedyś zatrzymał innego urzędnika okrzykiem: „Ja jestem śmierć!”. Chciał sprawdzić, czy śmierć potrafi zmusić króla. Skazano go na ścięcie. Potem jednak sprawę zbadali lekarze z Berlina. Uznali, że człowiek chory na umyśle nie odpowiada za czyn tak jak zdrowy. W 1822 roku wyrok wstrzymano i Wehnera „tymczasowo uwolniono”. Wieś prosiła, żeby nigdy do niej nie wracał. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455)
+
+![Opinia berlińskich lekarzy](assets/wehner1825.webp)
+
+Początek artykułu o sprawie Martina Wehnera. Lekarze mieli odpowiedzieć na pytanie, czy wiedział, co robi. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455)
+
+### Obrusy z imionami
+
+W grudniu 1846 roku tkacz Ferdinand Longere ogłosił, że w następnym roku osiądzie w Rzeczenicy. Robił adamaszek, czyli drogą tkaninę ze wzorem widocznym pod światło. Obiecywał obrusy bez szwu, szerokie nawet na trzy łokcie, i serwetki do kompletu. Na życzenie wplatał „imiona, datę i herby”. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838) Ogłoszenie skierował do „wysokiej szlachty”. Czy naprawdę przyjechał i czy ktoś zamówił obrus, nie wiemy.
+
+![Tkacz poleca się łaskawej pamięci](assets/tkacz1846.webp)
+
+Ogłoszenie Ferdinanda Longere. W szóstym wierszu obietnica: „wetkane imiona, data i herby”. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838)
+
+### Dyliżans zamiast kolei
+
+Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez Biały Bór do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404)
+
+### Rok 1863
+
+8 marca 1863 roku w domu piekarza Augusta Blocka znaleziono martwego siedmioletniego pasierba, Hermanna Gansena. Rodzice mówili o wypadku. Sprawa mogła się na tym skończyć. Kilku mieszkańców nie uwierzyło i napisało do prokuratury list bez podpisu. Śledztwo wykazało, że piekarz był zadłużony, a chłopiec miał spadek po ojcu. Sąd przysięgłych w Chojnicach skazał Blocka na śmierć. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764) Czy wyrok wykonano, nie wiadomo.
+
+### Nowy kościół
+
+24 września 1876 roku biskup pomocniczy Jeschke poświęcił murowany kościół katolicki. Stoi do dziś na północ od stawu. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) [30](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Kilka lat wcześniej katolików było we wsi prawie dwa razy więcej niż ewangelików. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
+
+## 1871–1918 · Iskra w wiadrze i noc w gospodzie
+
+### Dwa tysiące mieszkańców
+
+W 1895 roku Rzeczenica przekroczyła dwa tysiące. Naliczono 2002 osoby w 222 domach. Dziesięć lat później było ich o 238 mniej, a w 1910 roku znów 1932. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Prawie wszyscy mówili po niemiecku. Po polsku w 1910 roku tylko czternaście osób. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Działał młyn parowy, tartak i urząd stanu cywilnego. [36](https://www.digitale-sammlungen.de/de/view/bsb11807739?page=436) [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+
+![Spis z 1885 roku](assets/g1885.webp)
+
+1871 mieszkańców, 214 domów i ponad trzy tysiące hektarów. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+![Spis z 1895 roku](assets/g1895.webp)
+
+2002 mieszkańców. Kobiet o 66 więcej niż mężczyzn. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+
+![Spis z 1910 roku](assets/g1910.webp)
+
+1932 mieszkańców. Po niemiecku mówi 1915, po polsku 14. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+### Ewangelicy w szkolnych ławkach
+
+Ewangelicy mieli dzwony, ale nie mieli kościoła. Oba odlano ze stali i poświęcono w 1884 roku. Kolejne lata nabożeństwa odbywały się w szkole. Izba mieściła sześćdziesiąt osób, a wiernych z dwóch wsi było osiemset. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+
+Zbierano więc pieniądze. Pewna kobieta, pytana o składkę, miała odpowiedzieć: „Panie pastorze, już wolę w niedzielę nie jeść śniadania”. [34](https://www.digitale-sammlungen.de/de/view/bsb11621671?page=19) W 1899 roku pisano, że „ewangelicy od dziesięciu lat siedzą w szkolnych ławkach”. [35](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) Parafia powstała w 1894 roku, a poświęcenie kościoła zapowiadano na 26 września 1901 roku. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Tego kościoła już nie ma. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+
+### Kula wielkości pięści
+
+30 lipca 1896 roku po dusznym dniu przyszła burza. Około szóstej wydawało się, że już minęła. Nauczyciel Kollin poszedł do szkolnej pompy po wodę. Poruszył kilka razy dźwignią i zobaczył, jak ze strumieniem wody spływa powoli do wiadra iskra „wielka niemal jak pięść, w kształcie kuli”. Chwilę potem zagrzmiało. Nauczyciel nic nie poczuł. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
+
+Opisał wszystko i wysłał do pisma o pogodzie. Dziś powiedzielibyśmy, że mógł widzieć piorun kulisty. Naukowcy wciąż nie są zgodni, czym on właściwie jest.
+
+![List nauczyciela Kollina](assets/iskra1896.webp)
+
+List do pisma o pogodzie, podpisany w Rzeczenicy 5 sierpnia 1896 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
+
+### 28 września 1903 roku
+
+Trzy lata wcześniej w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici oskarżyli o to Żydów, bez żadnego dowodu. W Rzeczenicy też nękano wtedy żydowskich sąsiadów. [37](https://www.digitale-sammlungen.de/de/view/bsb12059645?page=71) W 1905 roku było ich we wsi dziewięcioro. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up)
+
+Wieczorem przed świętem Jom Kipur zatrzymał się w gospodzie Schülkego podróżny. Był drukarzem i nazywał się Levy. Miał 58 lat, urodził się w Warszawie. Podpici goście zaczęli z niego drwić i wypytywać o Chojnice. Potem rzucili się na niego. Wrócił do pokoju i w nocy zmarł od pobicia. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326)
+
+13 stycznia 1904 roku sąd w Chojnicach skazał ślusarza Maxa Hahna na rok więzienia. Drugiego oskarżonego, stróża nocnego, uniewinnił. Jedynego Żyda wśród wylosowanych przysięgłych odrzuciła obrona. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Gdzie pochowano Levy’ego, nie wiemy. Warto, żeby chociaż w tej kronice miał swoje miejsce.
+
+![Sprawozdanie z procesu](assets/proces1904.webp)
+
+Początek relacji z sądu w Chojnicach. Wydrukowało ją pismo stowarzyszenia, które walczyło z antysemityzmem. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
+
+## 1918–1945 · Lekarz, dwa hotele i dwie szkoły
+
+### Trzystu dziesięciu uczniów
+
+Po pierwszej wojnie światowej wieś została w Niemczech. W 1927 roku działały dwie szkoły. Do katolickiej chodziło 227 dzieci, do ewangelickiej 83. Uczyło ich ośmioro nauczycieli. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+![Dwie szkoły](assets/szk1927.webp)
+
+Wiersz 411 to szkoła katolicka, 412 ewangelicka. W drugiej uczył się też jeden chłopiec żydowski. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+### Wieś na mapie
+
+Mapa z lat trzydziestych pokazuje dwa kościoły po obu stronach stawu, tartak przy drodze do Czarnego, boiska pod lasem i strzelnicę. Na północy powstał szereg jednakowych nowych domów. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) W 1939 roku mieszkało tu 2007 osób. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) Był lekarz, dentysta, dwa hotele, cztery kuźnie, młyn parowy i sklepy. Tak zapamiętał to pierwszy polski urzędnik, który zastał po wojnie to, co zostało. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+### Luty 1945 roku
+
+Według późniejszego kalendarza walk Armia Czerwona zajęła wieś 26 lutego 1945 roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) 1 marca toruńska gazeta wymieniła ją wśród zdobytych miejscowości jako Sztegrowy. [52](https://polona.pl/preview/f6c64906-fdb0-4ac2-ba0c-07b8e6fd7a9d) Nazwy Rzeczenica nikt tam jeszcze nie znał. Co działo się tego dnia na ulicach, żadne znane nam źródło nie mówi.
+
+## Od 1945 · Trzynaście krów i bocian w kapsule
+
+### Dwie noce w bufecie
+
+W kwietniu 1945 roku przyjechał z Tczewa Jan Grugiel. Miał zorganizować urząd gminy. Radziecki komendant wskazał mu dom ewangelickiego pastora. Był zupełnie pusty. Został tylko kredens ze słomą, więc Grugiel spał w nim dwie noce. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+Pisma sporządzał na odwrocie niemieckich papierów. Na dachu powiesił polską flagę. Pierwszą pensję dostał dopiero w sierpniu. Trzydzieści lat później spisał wspomnienia i to dzięki nim wiemy, jak wyglądał tamten rok. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+### Kto dostanie krowę
+
+Pierwszy osadnik przyjechał z jednym ledwo żywym koniem. Drugi miał tylko kromkę chleba. Pod koniec sierpnia wojsko radzieckie odchodziło i pozwoliło gminie zabrać ostatnie krowy, które trzymali jeszcze niemieccy gospodarze. Było ich trzynaście. Do tego jedna owca. „Był to wówczas cały majątek inwentarza żywego”, zapisał Grugiel. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+Zgłosiło się dwudziestu sześciu rolników. Grugiel wysłał po dwóch do każdej krowy. Przyprowadzili je na podwórze sołtysa i tam rozdzielono je tym, którzy mieli większe gospodarstwa. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) Dla niemieckich rodzin były to ostatnie krowy w obejściu.
+
+1 września 1945 roku ruszyła szkoła. Pierwszą nauczycielką była Jadwiga Kłosowa, a uczniów było trzynaścioro. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) W styczniu 1946 roku uruchomiono tartak. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) [72](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61)
+
+### Wójt w ziemniakach
+
+Jesienią 1947 roku wieczorem zajechał do wsi samochód. Uzbrojeni ludzie szukali wójta. Ten uciekł w pole i schował się w ziemniakach. Napastnicy zabrali broń z posterunku i towar ze sklepu. Nosić kazali czternastoletniemu chłopcu. W lesie dali mu czekoladę i puścili do domu. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) Nikogo nie złapano.
+
+### Harcerze bez namiotów
+
+Nauczyciel Józef Dworzecki przyjechał z Poznania w 1946 roku. Uczył prawie wszystkiego i prowadził chór. Latem 1947 roku zabrał harcerzy na dwa tygodnie w puszczę. Mieli jeden duży garnek. Nie mieli namiotów, jedzenia ani pieniędzy. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+
+### Czyja to gmina?
+
+Po wojnie gmina nazywała się Gwieździn, a jej urząd był w Rzeczenicy, bo tam znalazł się wolny dom. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) [53](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W 1947 roku w gminie mieszkało 267 rodzin polskich i 59 ukraińskich, przesiedlonych z południowego wschodu. [45](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) W 1954 roku powstała gromada Rzeczenica, a od 1973 roku jest gmina Rzeczenica. [54](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [55](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+
+### Dzień Kobiet w tartaku
+
+W marcu 1966 roku pracownice tartaku napisały do gazety. W Dzień Kobiet nie dość, że „nie zauważono ich istnienia”, to jeszcze koledzy potraktowali je „delikatnie mówiąc, obcesowo”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66030) Trzy miesiące później ważny działacz chwalił wieś w tej samej gazecie: „Zaimponowała mi porządkiem Rzeczenica”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) O paniach z tartaku nie wspomniał.
+
+### Fałszywy redaktor i prawdziwa wystawa
+
+W lutym 1972 roku przyszedł do wsi elegancki pan. Przedstawił się jako redaktor naczelny młodzieżowego pisma. Przewodnicząca koła młodzieży już o nim słyszała. Poprosiła, żeby chwilę poczekał, wyszła i zadzwoniła na milicję. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
+
+Rok później wieś trafiła do gazet z lepszego powodu. Otwarto tu wystawę znaczków pocztowych zebranych przez młodzież ze wsi, 51 kolekcji. Gazeta zapewniała, że to pierwsza taka wystawa w Polsce. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72760) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72788)
+
+### Gitara z deski
+
+W 1962 roku kilku chłopaków założyło zespół Melorytm, potem przemianowany na „itd”. Według gazety jeden z nich miał pierwszą gitarę elektryczną w powiecie. Zrobił ją z deski, a wzmacniacz z radia. Zdobyli wyróżnienie na przeglądzie zespołów wiejskich w Przemyślu. Grali do 1998 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
+### Człowiek, który pisał kronikę
+
+Marian Jaśkiewicz przez wiele lat kierował szkołą. Po godzinach spisywał dzieje wsi. Powstały dwa tomy „Kroniki Rzeczenicy”: od 1945 do 1970 roku i od 1971 do 2000. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592) Zmarł wiosną 2003 roku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) Do jego rękopisu nie dotarliśmy. Jeśli ktoś wie, gdzie leży, bardzo prosimy o wiadomość do szkoły albo gminy.
+
+### Panie czekają na pożar
+
+We wrześniu 2002 roku w straży pożarnej powstała drużyna kobiet. Gazeta dała tytuł: „Panie czekają na pożar”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Jesienią jednostka miała 59 czynnych strażaków. Rok wcześniej pomagali podczas powodzi w Gdańsku. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67437)
+
+### Kurs funta
+
+W lutym 2005 roku upadł tartak, który sprzedawał drewniane wyroby głównie do Anglii. Pracę traciło 217 osób. Klienci płacili w funtach, a funt w ciągu roku staniał z 7,24 do 5,79 złotego. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771) Na złotówki zakład zarabiał więc coraz mniej. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771) Latem pisano o próbach ratunku. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949)
+
+![Zajazd przy głównej drodze](assets/zajazd.webp)
+
+Zdjęcie: geo573, 22 kwietnia 2011 roku, Wikimedia Commons, licencja CC BY 3.0. Rozmyliśmy numer telefonu na banerze. [74](https://commons.wikimedia.org/wiki/File:Zajazd_Fenix_w_Rzeczenicy_-_panoramio.jpg)
+
+### 650 lat
+
+25 marca 2026 roku, dokładnie 650 lat po przywileju, rada gminy zebrała się na uroczystej sesji. Do kapsuły czasu włożono książki, flagę, zdjęcia, monety, gazetę i maskotkę gminy, bociana Klemensa. [46](https://weekendfm.pl/?n=125148&slug=rzeczenica-gwiezdzin-i-olszanowo-swietuja-650-lecie-obchody-zainaugurowaa-uroczysta-sesja-foto) Pod koniec 2025 roku w Rzeczenicy mieszkało 1441 osób. [73](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) To mniej więcej tyle, ile w połowie dziewiętnastego wieku.
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**25 III 1376** — Przywilej dla sołtysa Nickela Stegira na 84 włóki. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**22 V 1379** — Młynarz Hannus dostaje młyn dla dwóch wsi. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1392** — Chłopi wciąż spłacają zakonowi pomoc na zagospodarowanie. [7](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d)
+
+**1570** — Rejestr podatkowy: kościół, 80 włók, dwie karczmy, młyn. [9](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=243)
+
+**1617** — Kościół zostaje połączony z parafią Gwieździna. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n155/mode/1up)
+
+**1664** — Z dwudziestu siedmiu gospodarzy zostało dziesięciu. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**5 XI 1672** — Dziesięcioletnia umowa z podstarościm. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**15 VII 1696** — Nowa umowa na trzy lata. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**20 XI 1721** — Ertman Zegenhagen wykupuje syna z poddaństwa. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1772** — 402 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb00096791)
+
+**1789** — 70 domów. [47](https://archive.org/details/10000859bsb/page/n364/mode/1up)
+
+**2 II 1821** — Śmierć egzekutora Geelhaara w chałupie Wehnera. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455)
+
+**1844–1846** — Podział wspólnych gruntów. [21](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=134) [22](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=424)
+
+**15 XII 1846** — Ogłoszenie tkacza Ferdinanda Longere. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838)
+
+**1851** — Rusza poczta z Miastka do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380)
+
+**8 III 1863** — Śmierć siedmioletniego Hermanna Gansena. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764)
+
+**1868** — 187 domów i 1584 mieszkańców. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
+
+**1874** — Własny urząd stanu cywilnego. [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+
+**24 IX 1876** — Poświęcenie kościoła katolickiego. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
+
+**16 VIII 1878** — Telegraf. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404)
+
+**22 VI 1884** — Poświęcenie dwóch dzwonów ewangelickich. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+
+**1 XII 1885** — Spis: 1871 mieszkańców. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+**VII 1889** — Parobek Becker wyoruje skarb z epoki brązu. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245)
+
+**1 XI 1894** — Powstaje parafia ewangelicka. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
+
+**2 XII 1895** — Spis: 2002 mieszkańców. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+
+**30 VII 1896** — Kula światła ze szkolnej pompy. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
+
+**26 IX 1901** — Zapowiedziane poświęcenie kościoła ewangelickiego. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+
+**28 IX 1903** — Śmiertelne pobicie drukarza Levy’ego. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
+
+**1 XII 1910** — Spis: 1932 mieszkańców. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+**1927** — Dwie szkoły i 310 dzieci. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+**1939** — 2007 mieszkańców. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
+
+**26 II 1945** — Wieś zajmuje Armia Czerwona. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+**IV 1945** — Przyjeżdża Jan Grugiel i organizuje urząd gminy. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+**1 IX 1945** — Rusza polska szkoła, trzynaścioro uczniów. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+**15 I 1946** — Rusza tartak. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+**jesień 1947** — Napad na posterunek i sklep. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+**1954** — Powstaje gromada Rzeczenica. [54](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+
+**1962** — Zespół Melorytm, później „itd”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
+**II 1972** — Fałszywy redaktor trafia w ręce milicji. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
+
+**1973** — Powstaje gmina Rzeczenica. [55](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+
+**10 VI 1973** — Otwarcie młodzieżowej wystawy znaczków. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72760)
+
+**IX 2002** — Kobieca drużyna strażacka. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
+
+**II 2005** — Upadek tartaku, pracę traci 217 osób. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771)
+
+**25 III 2026** — Uroczysta sesja na 650 lat i kapsuła czasu. [46](https://weekendfm.pl/?n=125148&slug=rzeczenica-gwiezdzin-i-olszanowo-swietuja-650-lecie-obchody-zainaugurowaa-uroczysta-sesja-foto)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Rzeczenicy?
+
+*Liczby dotyczą całej wsi, chyba że piszemy inaczej*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1772 | 402 | Najwięcej z dwudziestu wsi porównanych przez badacza Dabinnusa. [17](https://www.digitale-sammlungen.de/de/view/bsb00096791) |
+| 1818 | 362 | 65 domów. W młynie dodatkowo 12 osób. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) |
+| 1868 | 1584 | 187 domów. Data wydania książki, liczby są trochę starsze. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
+| 1885 | 1871 | 214 domów. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1890 | 1923 | Za Atlasem dziedzictwa Poewangelicku. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) |
+| 1895 | 2002 | 222 domy. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 1764 | 228 domów. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
+| 1910 | 1932 | 252 domy. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1925 | 1706 | 1268 katolików i 438 ewangelików. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) |
+| 1939 | 2007 | 470 gospodarstw domowych. Najwięcej w znanych nam źródłach. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) |
+| ok. 1975 | 1628 | Według wspomnień Jana Grugiela. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) |
+| 2025 | 1441 | Stan na 31 grudnia, sama wieś. [73](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) |
+
+### Imiona i nazwiska
+
+**Nickel Stegir** — pierwszy sołtys, 1376 rok
+
+**Heinrich von Grobitz** — komtur człuchowski
+
+**Hannus** — młynarz, 1379 rok
+
+**Stanisław Słupecki** — podstarości człuchowski
+
+**Ertman i Gergen Zegenhagen** — ojciec i wykupiony syn, 1721 rok
+
+**Marten Urban** — poprzedni gospodarz zagrody
+
+**Gergen Doroen, Michel Rocken** — sołtys i rajca, świadkowie
+
+**Anna Radziwiłłowa** — starościna człuchowska
+
+**Martin Wehner** — mieszkaniec wsi, sprawa z 1821 roku
+
+**Geelhaar** — egzekutor z Czarnego
+
+**Ferdinand Longere** — tkacz adamaszku
+
+**Hermann Gansen** — siedmioletnia ofiara zbrodni z 1863 roku
+
+**August Block** — piekarz
+
+**Becker** — parobek, znalazca skarbu
+
+**Joh. Schmidt** — gospodarz, właściciel pola
+
+**Schultz** — urzędnik leśny i naczelnik okręgu
+
+**Kollin** — nauczyciel
+
+**Levy** — drukarz z Warszawy, ofiara pobicia
+
+**Schülke** — właściciel gospody
+
+**Max Hahn** — ślusarz, skazany w 1904 roku
+
+**Jeschke** — biskup pomocniczy
+
+**Jan Grugiel** — urzędnik i autor wspomnień, 1905–1976
+
+**Jadwiga Kłosowa** — pierwsza polska nauczycielka
+
+**Józef Dworzecki** — nauczyciel i harcerz
+
+**Marian Jaśkiewicz** — kierownik szkoły i kronikarz, zm. 2003
+
+### Gdzie szukać śladów rodziny?
+
+W niemieckich wykazach szukaj zestawu *Stegers, Kreis Schlochau*, czasem zapisanego jako *Steegers*. Urząd stanu cywilnego działał na miejscu od 1874 roku. [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Części wsi miały własne nazwy: Auergrund, Grunewald, Moorhof, Neusorge, Rosenhof i Stegersmühle. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
+
+Katolicy długo należeli do parafii w Gwieździnie. W spisie z 1910 roku jest już osobna parafia katolicka w Rzeczenicy. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Ewangelicy należeli do Olszanowa, a od 1 listopada 1894 roku do parafii na miejscu. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcie kościoła ewangelickiego, nagranie zespołu „itd”, pocztówkę ze starej Rzeczenicy albo fotografię harcerzy z 1947 roku. I przede wszystkim rękopis kroniki Mariana Jaśkiewicza.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Rzeczenicą. Możesz przełączać polskie i niemieckie podpisy.
+
+### Rzeczenica (Stegers)
+
+Wieś, w której schodzą się drogi z całej okolicy. Założona w 1376 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Młyn Stegierski (Stegersmühle)
+
+Młyn nad jeziorem Szczytno, najpewniej ten sam, który w 1379 roku dostał Hannus. Naprzeciw niego mapa zaznacza wyspę z dawnym grodem. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_(880)_Foerstenau_1922_UW.jpg)
+
+### Gwieździn (Förstenau)
+
+Bliźniacza wieś z przywilejem z tego samego dnia. Długo była siedzibą wspólnej parafii. [56](https://adamzorib.github.io/gwiezdzin/) [16](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+
+### Grodzisko (Rittersberg)
+
+Osada przy drodze do Olszanowa. Obsługiwał ją pastor z Rzeczenicy. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+
+### Gockowo (Gotzkau)
+
+Dawny majątek, dziś osada. Tu też dojeżdżał pastor z Rzeczenicy. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+
+### Breńsk (Brenzig)
+
+Wieś przy drodze do Czarnego. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Dawna smolarnia (Lustingshof)
+
+W 1664 roku smolnik wypalał smołę w miejscu zwanym Lustingsgart. Nazwa została na mapie. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Leśniczówka (Forsthaus Grunewald)
+
+W 1822 roku nowy dom podleśniczego nazwano Grunewald, zielony las. [20](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=683) [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+
+## Spacer po wsi z mapy
+
+Mapa pokazuje Rzeczenicę w 1935 roku. Zaczynamy na północy i schodzimy do strzelnicy za wsią.
+
+### Cmentarz północny (Friedhof)
+
+Jeden z dwóch cmentarzy na mapie. Drugi leży na południu, pod lasem. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Nowe domy (Neubauten)
+
+Równy szereg jednakowych budynków przy drodze na północ. Na mapie wyglądają jak odbite z pieczątki. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Kościół katolicki (Katholische Kirche)
+
+Poświęcony w 1876 roku, stoi do dziś. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+
+### Strumień (Mühlenfließ)
+
+Wypływa ze stawu pośrodku wsi, między dwoma kościołami, i płynie przez łąki do jeziora. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Kościół ewangelicki (Evangelische Kirche)
+
+Budowano go po latach nabożeństw w szkole. Dziś nie istnieje. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+
+### Tartak (Sägewerk)
+
+Duży czarny budynek przy drodze do Czarnego. Po wojnie ruszył w styczniu 1946 roku. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+### Boiska (Spielplätze)
+
+Dwa boiska pod drzewami, zaznaczone już w 1935 roku. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+### Strzelnica (Schießstand)
+
+W lesie na południe od wsi. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
+
+## Stegers im Kreis Schlochau
+
+Rzeczenica, bis 1945 Stegers, ist heute Sitz einer Gemeinde im Kreis Człuchów (Schlochau). Am 25. März 1376 verlieh der Komtur Heinrich von Grobitz dem Schulzen Nickel Stegir 84 Hufen im Dorf Mergenow. Nach ihm heißt das Dorf Stegers. 1379 erhielt der Müller Hannus die Mühle für Mergenow und Förstenau. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+1664, nach dem Schwedenkrieg, waren von 27 Bauern nur drei Voll- und sieben Halbbauern übrig. 1721 kaufte Ertman Zegenhagen aus Peterswalde seinen Sohn für 40 Taler aus der Leibeigenschaft frei und erwarb für ihn einen wüsten Hof. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+1889 pflügte der Knecht Becker einen Bronzeschatz aus, der ins Provinzialmuseum nach Danzig kam. 1896 beschrieb der Lehrer Kollin einen kugelförmigen Funken an der Schulpumpe. Am 28. September 1903 wurde der jüdische Schriftsetzer Levy aus Warschau in einer Gastwirtschaft tödlich misshandelt. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245) [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230) [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
+
+Einwohner: 1871 im Jahr 1885, 2002 im Jahr 1895, 1932 im Jahr 1910, 2007 im Jahr 1939. Die katholische Kirche von 1876 steht noch, die evangelische ist verschwunden. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+
+Zur Familienforschung: Standesamt am Ort seit 1874. Evangelische Pfarrei seit dem 1. November 1894, vorher Elsenau. Katholisch lange Filiale von Förstenau. [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146) [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [F. W. Kasiski, Beschreibung der vaterländischen Alterthümer im Neustettiner und Schlochauer Kreise, Danzig 1881](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=84) · DE  
+   S. 70: dwa kopce grobowe na wschód od Stegers po lewej stronie szosy do Człuchowa i pięć między Stegers a Förstenau. Ten sam druk w archive.org: beschreibungder00kasigoog, obraz n82. — Odczyt ze skanu · XII 2026
+
+2. [Sprawozdanie Westpreußisches Provinzial-Museum w Gdańsku za 1889 rok, druk 1890](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245) · DE  
+   S. 13: skarb brązowy ze Stegers, wyorany w lipcu 1889 roku przez parobka Beckera na polu Joh. Schmidta; kupił go i podarował muzeum rendant kasy leśnej Schultz. — Tekst rozpoznany maszynowo · XII 2026
+
+3. [W. J. A. von Tettau, J. D. H. Temme, Die Volkssagen Ostpreußens, Litthauens und Westpreußens, Berlin 1837](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276) · DE  
+   S. 233–234, nr 248 „Die Schlangenberge”: ostatnie dwa olbrzymie węże na „spitzen Bergen” przy Stegers. — Odczyt ze skanu · XII 2026
+
+4. [P. Panske, Handfesten der Komturei Schlochau, Danzig 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   Nr 114, s. 129 (obraz 151): przywilej komtura Heinricha von Grobitz z 25 III 1376 dla sołtysa Nickela Stegira na 84 włóki we wsi Mergenow. — Odczyt ze skanu · XII 2026
+
+5. [P. Panske, Handfesten der Komturei Schlochau, Danzig 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   Nr 126, s. 138–139 (obrazy 160–161): przywilej młyna z 22 V 1379 dla Hannusa; przymus mielenia dla wsi Mergenow i Vurstenow. — Tekst rozpoznany maszynowo · XII 2026
+
+6. [P. Panske, Handfesten der Komturei Schlochau, Danzig 1921](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 211–213: owies „vrowenhabir” tylko w trzech wsiach: Gwieździn, Rzeczenica, Przechlewo. — Tekst rozpoznany maszynowo · XII 2026
+
+7. [K. Kasiske, Das deutsche Siedelwerk des Mittelalters in Pommerellen, 1937](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   S. 22: w 1392 roku chłopi z Förstenau i Stegers byli jeszcze winni zakonowi pomoc otrzymaną na zagospodarowanie. — Tekst rozpoznany maszynowo · XII 2026
+
+8. [Z. Lica, Nazwy miejscowości w gminie Rzeczenica w województwie pomorskim, 2023](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) · PL  
+   S. 164–166: trzy nazwy wsi (Mergenow, Stegers, Rzeczenica), zapisy od 1376 do 1696 i objaśnienia. — Opracowanie wtórne · odczyt XII 2026
+
+9. [I. T. Baranowski (wyd.), Prusy Królewskie, cz. I, rejestr poborowy 1570, Źródła dziejowe, t. XXIII (Prusy Królewskie), Warszawa 1911](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=243) · ŁAC  
+   S. 223–224: „Reczenicza villa in qua templum”, 80 włók, 4 plebana, 26 pustych, 50 osiadłych, 2 karczmy, rzemieślnik, młyn dziedziczny. — Tekst rozpoznany maszynowo · XII 2026
+
+10. [E. Bahr, 1938 (Zeitschrift des Westpreußischen Geschichtsvereins, z. 74)](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n155/mode/1up) · DE  
+   W 1617 roku parafia w Förstenau połączona z Kramskiem i Stegers. — Tekst rozpoznany maszynowo · XII 2026
+
+11. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w r. 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 159–160 (obrazy 177–178): „Wieś Stegry alias Rzecznica”, cały opis; s. 172 (obraz 190): smolnik w Lustingsgarcie; s. 175: „Młyn Stegierski”. — Odczyt ze skanu · XII 2026
+
+12. [Documenta Capitaneatus Slochoviensis, Toruń 1935 (Fontes TNT 28)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   Nr 113, s. 131: lustracja 1664, „Młyn Stegerski […] spustoszony i tama u niego przerwana”. — Tekst rozpoznany maszynowo · XII 2026
+
+13. [Documenta Capitaneatus Slochoviensis, Toruń 1935 (Fontes TNT 28)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   Nr 121, s. 137–138 (obrazy 159–160): kontrakt „Sztegrzanom na 10 lat dany”, Sztegry, 5 XI 1672. — Odczyt ze skanu · XII 2026
+
+14. [Documenta Capitaneatus Slochoviensis, Toruń 1935 (Fontes TNT 28)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   Nr 140, s. 159 (obraz 181): kontrakt trzyletni z 15 VII 1696. — Tekst rozpoznany maszynowo · XII 2026
+
+15. [Documenta Capitaneatus Slochoviensis, Toruń 1935 (Fontes TNT 28)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+   Nr 170 i 171, s. 194–197 (obrazy 216–219): przywilej Anny Radziwiłłowej dla Jerzego Cegenhagena, 24 IX 1721, i wykup z poddaństwa, 20 XI 1721. — Odczyt ze skanu · XII 2026
+
+16. [G. Schwengel, Apparatus pauper, ok. 1749](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) · ŁAC  
+   S. 469–470: „in Fürstenou cum filiabus Krambsk et Stegers”. — Tekst rozpoznany maszynowo · XII 2026
+
+17. [G. Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791) · DE  
+   Stegers największą z dwudziestu wsi, 402 mieszkańców w 1772 roku (za kroniką miasta Czarne). — Opracowanie wtórne · odczyt XII 2026
+
+18. [Atlas ewangelickiego Pomorza: Rzeczenica (Stegers), kościół ewangelicki, stan na 24 XII 2026](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) · PL  
+   Kataster 1773, Goldbeck, dane z lat 1818–1939, dwa wyznania, kościół, dzwony, pastorzy, szkoły; każdy fakt z odsyłaczem do źródła. — Opracowanie wtórne · odczyt XII 2026
+
+19. [Zeitschrift für die Criminal-Rechts-Pflege in den Preußischen Staaten, 1825](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455) · DE  
+   S. 441–475: sprawa Martina Wehnera ze Stegers, zabójstwo landreutera Geelhaara 2 II 1821. — Odczyt ze skanu · XII 2026
+
+20. [Amtsblatt der Regierung zu Marienwerder, 1822](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=683) · DE  
+   Nowy dom podleśniczego „Grunewald” przy Stegers. — Tekst rozpoznany maszynowo · XII 2026
+
+21. [Amtsblatt der Regierung zu Marienwerder, 1845](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=134) · DE  
+   Państwowe zasiłki dla gospodarzy, którzy po separacji przenieśli zagrody na pola. — Tekst rozpoznany maszynowo · XII 2026
+
+22. [Amtsblatt der Regierung zu Marienwerder, 1846](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=424) · DE  
+   Podział wspólnych gruntów (Gemeinheitstheilung) w Steegers. — Tekst rozpoznany maszynowo · XII 2026
+
+23. [Amtsblatt der Regierung zu Marienwerder, 1846](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838) · DE  
+   Ogłoszenie tkacza adamaszku Ferdinanda Longere, który od wiosny 1847 roku przenosił się do Stegers. — Odczyt ze skanu · XII 2026
+
+24. [Ogłoszenie pocztowe, 1851](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) · DE  
+   Poczta osobowa Rummelsburg–Baldenburg–Stegers–Schlochau. — Tekst rozpoznany maszynowo · XII 2026
+
+25. [Rozkład poczty, 1861](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) · DE  
+   Odjazd z Człuchowa 16.30, Stegers 18.30, Szczecinek 23.30. — Tekst rozpoznany maszynowo · XII 2026
+
+26. [Archiv für preußisches Strafrecht, t. 14, 1866, „Fünf Kapitalfälle” II](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764) · DE  
+   S. 742 i nast.: sprawa piekarza Augusta Blocka i śmierci siedmioletniego Hermanna Gansena 8 III 1863. — Odczyt ze skanu · XII 2026
+
+27. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, Danzig 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) · DE  
+   S. 144–145: 187 domów, 1584 mieszkańców, 529 ewangelików, 1003 katolików, 52 innych. — Opracowanie wtórne · odczyt XII 2026
+
+28. [Amtsblatt der Regierung zu Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
+   Urząd stanu cywilnego Stegers: sołtys Mausolf, zastępca Arndt. — Tekst rozpoznany maszynowo · XII 2026
+
+29. [Amtsblatt der Regierung zu Marienwerder, 1878](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404) · DE  
+   S. 446: otwarcie stacji telegrafu 16 VIII 1878. — Tekst rozpoznany maszynowo · XII 2026
+
+30. [J. Heise, Die Bau- und Kunstdenkmäler der Provinz Westpreußen, z. IV, Danzig 1887](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) · DE  
+   Kościół w Stegers: „m. 1876” (murowany, 1876). — Tekst rozpoznany maszynowo · XII 2026
+
+31. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885, Berlin 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+   S. 160–161 (obrazy 174–175), poz. 77: 1871 mieszkańców, 214 domów, 356 gospodarstw domowych, wyznania, grunty. — Odczyt ze skanu · XII 2026
+
+32. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895, Berlin 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+   Obrazy 174–175, wiersz Stegers: 2002 mieszkańców, 222 domy, wyznania, parafie. — Odczyt ze skanu · XII 2026
+
+33. [Das Wetter, r. 13, 1896](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230) · DE  
+   S. 216: nauczyciel Kollin o iskrze wielkości pięści, która 30 VII 1896 spłynęła z wodą ze szkolnej pompy do wiadra. — Odczyt ze skanu · XII 2026
+
+34. [Sprawozdanie Towarzystwa Gustawa Adolfa, 1892](https://www.digitale-sammlungen.de/de/view/bsb11621671?page=19) · DE  
+   Robotnica z Rzeczenicy: „lieber esse ich Sonntags kein Frühbrod”. — Tekst rozpoznany maszynowo · XII 2026
+
+35. [Doniesienie o diasporze, 1899](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) · DE  
+   „die Protestanten seit 10 Jahren auf der Schulbank sitzen”. — Tekst rozpoznany maszynowo · XII 2026
+
+36. [Meyers Konversations-Lexikon, 1897](https://www.digitale-sammlungen.de/de/view/bsb11807739?page=436) · DE  
+   Stegers: kościół katolicki, parowy młyn i tartak, 2006 mieszkańców (1895). — Tekst rozpoznany maszynowo · XII 2026
+
+37. [Doniesienie o zajściach antyżydowskich, 1900](https://www.digitale-sammlungen.de/de/view/bsb12059645?page=71) · DE  
+   „In Stegers sind die jüdischen Einwohner ebenfalls hart bedrängt worden.” — Tekst rozpoznany maszynowo · XII 2026
+
+38. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, r. 13, 1903](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326) · DE  
+   Obrazy 326, 332, 339: śmierć zecera Levy’ego 28 IX 1903. — Tekst rozpoznany maszynowo · XII 2026
+
+39. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, r. 14, 1904](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) · DE  
+   Obrazy 27–28: proces w Chojnicach 13 I 1904. — Odczyt ze skanu · XII 2026
+
+40. [Gemeindelexikon für das Königreich Preußen, z. II, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
+   S. 114–115, poz. 80: 1764 mieszkańców, wyznania i język, cztery przysiółki. — Odczyt ze skanu · XII 2026
+
+41. [Gemeindelexikon, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+   Obrazy n63–n64, poz. 80: 1932 mieszkańców, wyznania i język. — Odczyt ze skanu · XII 2026
+
+42. [Heimatkreis Schlochau: Stegers (tekst z 1976 roku)](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) · DE  
+   Obszar 3049 ha, 2007 mieszkańców, 470 gospodarstw domowych, części wsi, kopanie bursztynu, układ wsi. — Opracowanie wtórne · odczyt XII 2026
+
+43. [Spis szkół Marchii Granicznej, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) · DE  
+   S. 78, poz. 411–412: szkoła katolicka, 6 klas i 227 dzieci, i ewangelicka, 3 klasy i 83 dzieci. — Odczyt ze skanu · XII 2026
+
+44. [M. Fryda, Wspomnienia z lat 1945–1975 mieszkańca Rzeczenicy Jana Grugiela (1905–1976), „Zeszyty Chojnickie” 40, 2024](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) · PL  
+   S. 129–146: pełna edycja rękopisu z kwietnia 1975 roku z przypisami wydawcy. — Sprawdzono ze źródłem · XII 2026
+
+45. [R. Drozd, „Słupskie Studia Historyczne” 5, 1997](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) · PL  
+   Zestawienie ludności: 14 IX 1947, 267 rodzin polskich i 59 ukraińskich. — Opracowanie wtórne · odczyt XII 2026
+
+46. [Weekend FM: Rzeczenica, Gwieździn i Olszanowo świętują 650-lecie, 2026](https://weekendfm.pl/?n=125148&slug=rzeczenica-gwiezdzin-i-olszanowo-swietuja-650-lecie-obchody-zainaugurowaa-uroczysta-sesja-foto) · PL  
+   Sesja 25 III 2026 i kapsuła czasu. — Opracowanie wtórne · odczyt XII 2026
+
+47. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preußen, t. 2, Marienwerder 1789](https://archive.org/details/10000859bsb/page/n364/mode/1up) · DE  
+   S. 215: „Königl. Dorf mit einer kathol. Filial-Kirche von Fürstenau und einer Mühle”, 70 dymów. — Odczyt ze skanu · XII 2026
+
+48. [Messtischblatt 2269 (880) Förstenau, 1 : 25 000, zdjęcie 1921, wydanie 1922](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_(880)_Foerstenau_1922_UW.jpg) · MAPA  
+   Stegersmühle nad jeziorem Ziethener See, grodzisko na Schloßwerder. — Odczyt ze skanu · XII 2026
+
+49. [Messtischblatt 2268 Stegers, 1 : 25 000, pomiar 1930, wydanie 1934, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) · MAPA  
+   Wieś, dwa kościoły, staw, tartak, boiska, strzelnica, dwa cmentarze. — Odczyt ze skanu · XII 2026
+
+50. [Amtsblatt der Regierung zu Marienwerder, 1894, nr 44](https://archive.org/details/pbc.gda.pl.Nr_44_75146) · DE  
+   S. 352: akt utworzenia parafii ewangelickiej Stegers od 1 XI 1894 (dokumenty z 10 i 24 X 1894). — Tekst rozpoznany maszynowo · XII 2026
+
+51. [„Głos Słupski”, 24 II 1970, nr 55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   S. 5: kalendarz zajęcia miejscowości w 1945 roku; Rzeczenica pod datą 26 lutego. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [„Słowo Pomorskie”, 1 III 1945](https://polona.pl/preview/f6c64906-fdb0-4ac2-ba0c-07b8e6fd7a9d) · PL  
+   Komunikat o zajęciu miejscowości „Sztegrowy (Stegers)”. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [Szczeciński Dziennik Wojewódzki, 5 VIII 1948, nr 13](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+   Obraz 16: gmina wiejska Gwieździn, siedziba Rzeczenica; gromada Rzeczenica. — Tekst rozpoznany maszynowo · XII 2026
+
+54. [Dziennik Urzędowy WRN w Koszalinie, 27 XI 1954, nr 17](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+   Obraz 2: gromada Rzeczenica z siedzibą rady w Rzeczenicy. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [S. Żurawski, „Słupskie Studia Historyczne” 2, 1993](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) · PL  
+   Zmiany podziału na gminy i gromady w powiecie człuchowskim 1945–1973. — Opracowanie wtórne · odczyt XII 2026
+
+56. [Kronika Gwieździna, 2026](https://adamzorib.github.io/gwiezdzin/) · PL  
+   Wspólne dzieje obu wsi: parafia, młyn, urząd gminy, nauczyciele. — Opracowanie wtórne · odczyt XII 2026
+
+57. [„Głos Koszaliński”, 13 III 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66030) · PL  
+   Pracownice tartaku skarżą się na Dzień Kobiet. — Tekst rozpoznany maszynowo · XII 2026
+
+58. [„Głos Koszaliński”, 17 VI 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) · PL  
+   „Zaimponowała mi np. porządkiem Rzeczenica”. — Tekst rozpoznany maszynowo · XII 2026
+
+59. [„Głos Koszaliński”, 7 II 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499) · PL  
+   Fałszywy redaktor Jerzy Chrobociński zatrzymany w Rzeczenicy. — Tekst rozpoznany maszynowo · XII 2026
+
+60. [„Głos Koszaliński”, 10 VI 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72760) · PL  
+   I Wojewódzka Młodzieżowa Wystawa Filatelistyczna „Rzeczenica 73”. — Tekst rozpoznany maszynowo · XII 2026
+
+61. [„Głos Koszaliński”, 17 VI 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72788) · PL  
+   Wystawa „Rzeczenica 73”, 51 zbiorów. — Tekst rozpoznany maszynowo · XII 2026
+
+62. [„Dziennik Człuchowski”, 29 XII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) · PL  
+   Historia zespołu „itd”, od 1962 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+63. [„Dziennik Człuchowski”, 25 V 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592) · PL  
+   Marian Jaśkiewicz i jego „Kronika Rzeczenicy”. — Tekst rozpoznany maszynowo · XII 2026
+
+64. [„Dziennik Człuchowski”, 13 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) · PL  
+   „Panie czekają na pożar”: kobieca drużyna strażacka. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [„Dziennik Człuchowski”, 25 X 2002, nr 43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429) · PL  
+   S. 10 dodatku: „Harcerskie początki z kamieniem w tle”, wspomnienia nauczyciela Józefa Dworzeckiego. — Tekst rozpoznany maszynowo · XII 2026
+
+66. [„Dziennik Człuchowski”, 15 XI 2002, nr 46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67437) · PL  
+   „Brakuje tylko kółka różańcowego”: straż w Rzeczenicy. — Tekst rozpoznany maszynowo · XII 2026
+
+67. [„Dziennik Człuchowski”, 25 IV 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) · PL  
+   Wspomnienie o Marianie Jaśkiewiczu. — Tekst rozpoznany maszynowo · XII 2026
+
+68. [„Dziennik Człuchowski”, 25 II 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771) · PL  
+   „Krach Seeger Dach”: upadłość tartaku. — Tekst rozpoznany maszynowo · XII 2026
+
+69. [„Dziennik Człuchowski”, 19 VIII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) · PL  
+   Dalsze losy tartaku po upadłości. — Tekst rozpoznany maszynowo · XII 2026
+
+70. [„Dziennik Człuchowski”, 31 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
+   Dzieje parafii i kościoła katolickiego, lista proboszczów. — Tekst rozpoznany maszynowo · XII 2026
+
+71. [Inwentarz starostwa człuchowskiego, 1748](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) · PL  
+   S. 212 i 224: młyn Sztegierski. — Tekst rozpoznany maszynowo · XII 2026
+
+72. [Szczeciński Dziennik Wojewódzki, 14 I 1947, nr 1](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61) · PL  
+   S. 9, poz. 1084: tartak parowy Stegers, właściciel Fr. Austen, w zarządzie Lasów Państwowych. — Odczyt ze skanu · XII 2026
+
+73. [Raport o stanie Gminy Rzeczenica za 2025 rok](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) · PL  
+   S. 5–8: gmina w obecnych granicach od grudnia 1972 roku; liczba mieszkańców wsi, sołectw i gminy na 31 XII 2025. — Sprawdzono ze źródłem · XII 2026
+
+74. [Zajazd w Rzeczenicy, zdjęcie, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zajazd_Fenix_w_Rzeczenicy_-_panoramio.jpg) · PL  
+   Autor podpisany jako geo573, zdjęcie z serwisu Panoramio. Licencja CC BY 3.0. — Sprawdzono ze źródłem · XII 2026
+
+75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Wydarzenia z lat 1945–1947 znamy głównie ze wspomnień Jana Grugiela, spisanych trzydzieści lat później. Nazwisk dzisiejszych mieszkańców nie podajemy. Okładka to fragment zdjęcia z 22 kwietnia 2011 roku, autor podpisuje się geo573, Wikimedia Commons, licencja CC BY 3.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).

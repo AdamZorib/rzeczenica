@@ -1,0 +1,27 @@
+# Rzeczenica · Stegers
+
+Kronika wsi, gmina Rzeczenica, powiat człuchowski. Wydanie pierwsze z 24 grudnia 2026 r.
+
+## Czytanie
+
+Otwórz `index.html`. Kronika zawiera reprodukcje dokumentów, mapę z punktami, spacer po wsi, indeks osób i niemieckie streszczenie. Wybierz przypis, żeby przejść do opisu źródła. Krótszą wersję, opowiedzianą po kolei, otwiera plik `opowiesc.html`.
+
+Obie strony, ilustracje i kroje pisma działają lokalnie. Odsyłacze do bibliotek, archiwów i sąsiednich kronik wymagają internetu.
+
+Strona jest częścią serii [Ziemia Czarne](https://adamzorib.github.io/czarne/).
+
+## Późniejsze poprawki
+
+Edytuj teksty w `index.html` i `opowiesc.html`. Po zmianie faktów sprawdź oba. Kopie redakcyjne `Kronika.md` oraz `Zrodla.csv` powstają z głównej kroniki:
+
+```sh
+python3 narzedzia/eksport.py
+python3 narzedzia/sprawdz.py
+```
+
+Skrypty korzystają ze standardowej biblioteki Pythona 3.
+
+## Źródła i prawa do materiałów
+
+- Okładka: zdjęcie zajazdu, użytkownik geo573, Panoramio, Wikimedia Commons, 2011, licencja [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.pl), kadr przycięty, numer telefonu rozmyty.
+- Pochodzenie pozostałych materiałów podano w podpisach i wykazie źródeł. Przy dalszym wykorzystaniu zachowaj podpisy i sprawdź warunki właściwe dla danego materiału. Licencje krojów pisma znajdują się w katalogu `assets`.
