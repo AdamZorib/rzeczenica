@@ -204,6 +204,12 @@ W kwietniu 1945 roku przyjechał na rowerze Jan Grugiel, przed wojną urzędni
 
 Pisma sporządzał na odwrocie niemieckich papierów. Na poddaszu wywiesił polską flagę. Pierwszą pensję dostał dopiero w sierpniu. Trzydzieści lat później spisał wspomnienia i to dzięki nim wiemy, jak wyglądał tamten rok. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
+### Piekarz wraca do piekarni
+
+5 lipca 1945 roku Grugiel wiózł wozem rodzinę do Rzeczenicy. Zabrał też piekarza Edmunda Budzyńskiego. Ten znał już wieś. W czasie wojny trafił tu najpewniej jako jeniec i pracował u niemieckiego piekarza. Teraz przejął jego piekarnię. Kupił mąkę od radzieckiej komendantury i zaczął wypiekać chleb. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+Jesienią, najpewniej w 1946 roku, zgodził się odwieźć Niemców na stację w Czarnem. Trzy kilometry za wsią, w lesie pod [Breńskiem](https://adamzorib.github.io/brensk/#napad), napadła ich szajka. Bandyci zastrzelili konia, żeby zabrać to, co Niemcy mieli na wozie. Potem zajęła się nimi milicja. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
 ### Kto dostanie krowę
 
 Jeden z pierwszych osadników przyjechał z ledwo żywym koniem. Inny miał w kieszeni kromkę chleba i nic więcej. Pod koniec sierpnia wojsko radzieckie odchodziło i pozwoliło gminie zabrać ostatnie krowy, które trzymali jeszcze niemieccy gospodarze. Było ich trzynaście. Do tego jedna owca. „Był to wówczas cały majątek inwentarza żywego, który przypadł dla naszej wsi”, zapisał Grugiel. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
@@ -328,6 +334,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1945** — Przyjeżdża Jan Grugiel i organizuje urząd gminy. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
+**5 VII 1945** — Edmund Budzyński wraca do piekarni, w której pracował w czasie wojny. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
 **1 IX 1945** — Rusza polska szkoła, trzynaścioro uczniów. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
 **15 I 1946** — Rusza tartak. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
@@ -419,6 +427,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Max Hahn** — ślusarz, skazany w 1904 roku
 
 **Jeschke** — biskup pomocniczy
+
+**Edmund Budzyński** — piekarz, w 1945 roku przejął piekarnię, w której pracował w czasie wojny
 
 **Jan Grugiel** — urzędnik i autor wspomnień, 1905–1976
 
