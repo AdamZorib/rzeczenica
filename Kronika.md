@@ -42,7 +42,7 @@ Dokument w wydaniu Paula Panskego z 1921 roku. Wieś nazywa się w nim jeszc
 
 Osadnicy dostali siedem lat bez opłat. Później od każdej włóki płacili co roku na świętego Marcina pieniądze, korzec owsa i dwie kury, a do tego trzy dni pracowali dla zamku. Cztery włóki dostał kościół. Sołtys służył konno, a z opłat od karczmy, bud i ogrodów zatrzymywał jedną trzecią. Łąki zakon wolał zostawić sobie. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Owies z tej umowy nosił nazwę „vrowenhabir”, czyli niewieści. Płaciły go tylko trzy wsie w całym okręgu: Rzeczenica, Gwieździn i Przechlewo. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Co miał wspólnego z kobietami, opowiada [Kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/), bo Gwieździn dostał swój przywilej tego samego dnia. [56](https://adamzorib.github.io/gwiezdzin/)
+Owies z tej umowy nosił nazwę „vrowenhabir”, czyli niewieści. W zachowanych dokumentach okręgu wymienia się go tylko przy trzech wsiach. To Rzeczenica, Gwieździn i Przechlewo. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Co miał wspólnego z kobietami, opowiada [Kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/), bo Gwieździn dostał swój przywilej tego samego dnia. [56](https://adamzorib.github.io/gwiezdzin/)
 
 ### Jeden młyn dla dwóch wsi
 
@@ -72,7 +72,7 @@ Wieś jednak żyła. Miała trzech sołtysów, trzech karczmarzy, kowala, szewca
 
 ### Umowa, żeby nie uciekli
 
-Osiem lat później podstarości Stanisław Słupecki przyznał na piśmie, że mieszkańcy „nie mogąc już wytrzymać, musieliby z posiedlisk swoich uchodzić”. Zniszczyła ich wojna, przemarsze wojsk i podatki. 5 listopada 1672 roku dał im więc dziesięcioletnią umowę. Dwudziestu gospodarzy zwolnił z codziennej pańszczyzny za 24 złote rocznie. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Osiem lat później podstarości Stanisław Słupecki przyznał na piśmie, że mieszkańcy „nie mogąc już wytrzymać, musieliby z posiedlisk swoich uchodzić”. Zniszczyła ich wojna, przemarsze wojsk i podatki. 5 listopada 1672 roku dał im więc dziesięcioletnią umowę. Dwudziestu gospodarzy zwolnił z codziennej pańszczyzny. Każdy miał za to płacić 24 złote rocznie. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Zostało sporo obowiązków. Wieś woziła żyto aż do Gdańska, kosiła łąki i dawała do zamkowych sieci czterech chłopów „w botach ustawicznych”, pewnie po to, żeby mogli stać w wodzie. Budynki naprawiano wspólnie, a leniwym groziła kara. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W umowie z 1696 roku zapisano wprost: „jeden za wszystkich, a wszyscy za jednego”. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -82,7 +82,7 @@ Początek dziesięcioletniej umowy. Podstarości przyznaje, że bez ulg ludzie u
 
 ### Czterdzieści talarów za syna
 
-Jesienią 1721 roku na zamku w Człuchowie stanął Ertman Zegenhagen, rajca z [Cierzni](https://adamzorib.github.io/cierznie/). Przyprowadził dwóch świadków z Rzeczenicy. Chciał wykupić z poddaństwa syna Gergena i dać mu własną zagrodę. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Jesienią 1721 roku na zamku w Człuchowie stanął Ertman Zegenhagen, rajca z [Cierzni](https://adamzorib.github.io/cierznie/). Przyprowadził dwóch świadków z Rzeczenicy. Był już za stary na pańszczyznę i swoje gospodarstwo oddał komuś młodszemu. Chciał wykupić z poddaństwa syna Gergena i dać mu własną zagrodę. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 Wolność kosztowała 40 talarów, a zagroda po Martenie Urbanie 60. Ziemia była słaba, więc dołożono cztery morgi z boru, „bez szkody bartnickiej”, żeby nie skrzywdzić pszczelarzy. Gergen mógł bez opłat warzyć piwo na wesela, chrzciny i budowę domu. Na sprzedaż już nie, pod karą 20 talarów. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -96,7 +96,7 @@ W polskim akcie z tej samej jesieni starościna Anna Radziwiłłowa pozwalała
 
 ### Wieś rośnie czterokrotnie
 
-W 1772 roku mieszkało tu 402 osoby. [17](https://www.digitale-sammlungen.de/de/view/bsb00096791) W 1818 roku było ich 362, a w 1868 roku już 1584. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) Między tymi datami podzielono wspólne grunty. Kto przenosił zagrodę na własne pole, dostawał zasiłek. [21](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=134) [22](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=424) Na mapach do dziś widać samotne domy rozrzucone wokół wsi.
+W 1772 roku mieszkały tu 402 osoby. [17](https://www.digitale-sammlungen.de/de/view/bsb00096791) W 1818 roku było ich 362, a w 1868 roku już 1584. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) Między tymi datami podzielono wspólne grunty. Kto przenosił zagrodę na własne pole, dostawał zasiłek. [21](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=134) [22](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=424) Na mapach do dziś widać samotne domy rozrzucone wokół wsi.
 
 W 1789 roku była to wieś królewska z 70 domami, katolickim kościołem i młynem. [47](https://archive.org/details/10000859bsb/page/n364/mode/1up)
 
@@ -104,7 +104,7 @@ W 1789 roku była to wieś królewska z 70 domami, katolickim kościołem i 
 
 2 lutego 1821 roku, w święto Matki Boskiej Gromnicznej, do chałupy Martina Wehnera wszedł egzekutor Geelhaar. Przyniósł wezwanie, bo sołtys oskarżył Wehnera o zniewagę. Żona była w kościele. W sieni doszło do bójki i Wehner zabił przybysza. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455)
 
-Sąsiedzi opowiedzieli sądowi, że od dawna zachowywał się dziwnie. Kiedyś zatrzymał innego urzędnika okrzykiem: „Ja jestem śmierć!”. Chciał sprawdzić, czy śmierć potrafi zmusić króla. Skazano go na ścięcie. Potem jednak sprawę zbadali lekarze z Berlina. Uznali, że człowiek chory na umyśle nie odpowiada za czyn tak jak zdrowy. W 1822 roku wyrok wstrzymano i Wehnera „tymczasowo uwolniono”. Wieś prosiła, żeby nigdy do niej nie wracał. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455)
+Sąsiedzi zeznali, że dobrze gospodarzył i nie wyglądał na chorego. Złościł się tylko wtedy, gdy ktoś chciał od niego pieniędzy. Inny egzekutor opowiedział jednak, że Wehner zatrzymał go kiedyś w lesie okrzykiem: „Ja jestem śmierć!”. Chciał sprawdzić, czy śmierć potrafi zmusić króla. Skazano go na ścięcie. Potem jednak sprawę zbadali lekarze z Berlina. 20 sierpnia 1822 roku uznali, że w chwili czynu najpewniej nie panował nad sobą. Sąd „tymczasowo uniewinnił” go więc od zarzutu zabójstwa. Czy wyszedł na wolność, nie wiemy. Sołtysi już w śledztwie prosili, żeby nigdy nie wracał do wsi, bo się go boją. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455)
 
 ![Opinia berlińskich lekarzy](assets/wehner1825.webp)
 
@@ -112,11 +112,11 @@ Początek artykułu o sprawie Martina Wehnera. Lekarze mieli odpowiedzieć na p
 
 ### Obrusy z imionami
 
-W grudniu 1846 roku tkacz Ferdinand Longere ogłosił, że w następnym roku osiądzie w Rzeczenicy. Robił adamaszek, czyli drogą tkaninę ze wzorem widocznym pod światło. Obiecywał obrusy bez szwu, szerokie nawet na trzy łokcie, i serwetki do kompletu. Na życzenie wplatał „imiona, datę i herby”. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838) Ogłoszenie skierował do „wysokiej szlachty”. Czy naprawdę przyjechał i czy ktoś zamówił obrus, nie wiemy.
+W grudniu 1846 roku tkacz Ferdinand Longere ogłosił, że w następnym roku osiądzie w Rzeczenicy. Robił adamaszek, czyli drogą tkaninę ze wzorem widocznym pod światło. Obiecywał obrusy bez szwu, szerokie nawet na trzy łokcie, i serwetki do kompletu. Na życzenie wplatał „imiona, rok i herby”. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838) Ogłoszenie skierował do „wysokiej szlachty”. Czy naprawdę przyjechał i czy ktoś zamówił obrus, nie wiemy.
 
 ![Tkacz poleca się łaskawej pamięci](assets/tkacz1846.webp)
 
-Ogłoszenie Ferdinanda Longere. W szóstym wierszu obietnica: „wetkane imiona, data i herby”. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838)
+Ogłoszenie Ferdinanda Longere. W szóstym wierszu obietnica: „wetkane imiona, rok i herby”. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838)
 
 ### Dyliżans zamiast kolei
 
@@ -128,7 +128,7 @@ Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka pr
 
 ### Nowy kościół
 
-24 września 1876 roku biskup pomocniczy Jeschke poświęcił murowany kościół katolicki. Stoi do dziś na północ od stawu. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) [30](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Kilka lat wcześniej katolików było we wsi prawie dwa razy więcej niż ewangelików. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
+Od 1873 roku budowano murowany kościół katolicki. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) 24 września 1876 roku biskup pomocniczy Jeschke go poświęcił. Stoi do dziś na północ od stawu. [30](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Kilka lat wcześniej katolików było we wsi prawie dwa razy więcej niż ewangelików. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
 
 ## 1871–1918 · Iskra w wiadrze i noc w gospodzie
 
@@ -152,7 +152,7 @@ W 1895 roku Rzeczenica przekroczyła dwa tysiące. Naliczono 2002 osoby w 222
 
 Ewangelicy mieli dzwony, ale nie mieli kościoła. Oba odlano ze stali i poświęcono w 1884 roku. Kolejne lata nabożeństwa odbywały się w szkole. Izba mieściła sześćdziesiąt osób, a wiernych z dwóch wsi było osiemset. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
-Zbierano więc pieniądze. Pewna kobieta, pytana o składkę, miała odpowiedzieć: „Panie pastorze, już wolę w niedzielę nie jeść śniadania”. [34](https://www.digitale-sammlungen.de/de/view/bsb11621671?page=19) W 1899 roku pisano, że „ewangelicy od dziesięciu lat siedzą w szkolnych ławkach”. [35](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) Parafia powstała w 1894 roku, a poświęcenie kościoła zapowiadano na 26 września 1901 roku. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Tego kościoła już nie ma. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+Zbierano więc pieniądze. Pewna robotnica ledwo zarabiała na życie przędzeniem i robieniem na drutach. Pastor prosił, żeby zatrzymała swój grosz dla siebie. „Nie, panie pastorze”, odpowiedziała, „już wolę w niedzielę nie jeść śniadania”. [34](https://www.digitale-sammlungen.de/de/view/bsb11621671?page=19) W 1899 roku pisano, że „ewangelicy od dziesięciu lat siedzą w szkolnych ławkach”. [35](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) Parafia powstała w 1894 roku, a poświęcenie kościoła zapowiadano na 26 września 1901 roku. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Tego kościoła już nie ma. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
 ### Kula wielkości pięści
 
@@ -166,9 +166,9 @@ List do pisma o pogodzie, podpisany w Rzeczenicy 5 sierpnia 1896 roku. [33](h
 
 ### 28 września 1903 roku
 
-Trzy lata wcześniej w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici oskarżyli o to Żydów, bez żadnego dowodu. W Rzeczenicy też nękano wtedy żydowskich sąsiadów. [37](https://www.digitale-sammlungen.de/de/view/bsb12059645?page=71) W 1905 roku było ich we wsi dziewięcioro. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up)
+Trzy lata wcześniej w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici oskarżyli o to Żydów, bez żadnego dowodu. W Rzeczenicy też nękano wtedy żydowskich sąsiadów. [37](https://www.digitale-sammlungen.de/de/view/bsb12059645?page=71) W 1895 roku mieszkało ich we wsi 25, w 1905 roku dziewięcioro, w 1910 już tylko troje. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-Wieczorem przed świętem Jom Kipur zatrzymał się w gospodzie Schülkego podróżny. Był drukarzem i nazywał się Levy. Miał 58 lat, urodził się w Warszawie. Podpici goście zaczęli z niego drwić i wypytywać o Chojnice. Potem rzucili się na niego. Wrócił do pokoju i w nocy zmarł od pobicia. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326)
+Tuż przed świętem Jom Kipur zatrzymał się w gospodzie Schülkego podróżny. Nazywał się Abraham Levy, w gazetach także Berthold. Był zecerem, czyli układał czcionki w drukarni. Miał 58 lat, urodził się w Warszawie. Podpici goście zaczęli z niego drwić i wypytywać o Chojnice. Potem rzucili się na niego. Wrócił do pokoju i w nocy zmarł od pobicia. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326) Datę 28 września podał sąd. Pierwsze gazety pisały o nocy dwa, trzy dni późniejszej. [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326)
 
 13 stycznia 1904 roku sąd w Chojnicach skazał ślusarza Maxa Hahna na rok więzienia. Drugiego oskarżonego, stróża nocnego, uniewinnił. Jedynego Żyda wśród wylosowanych przysięgłych odrzuciła obrona. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Gdzie pochowano Levy’ego, nie wiemy. Warto, żeby chociaż w tej kronice miał swoje miejsce.
 
@@ -192,19 +192,19 @@ Mapa z lat trzydziestych pokazuje dwa kościoły po obu stronach stawu, tartak 
 
 ### Luty 1945 roku
 
-Według późniejszego kalendarza walk Armia Czerwona zajęła wieś 26 lutego 1945 roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) 1 marca toruńska gazeta wymieniła ją wśród zdobytych miejscowości jako Sztegrowy. [52](https://polona.pl/preview/f6c64906-fdb0-4ac2-ba0c-07b8e6fd7a9d) Nazwy Rzeczenica nikt tam jeszcze nie znał. Co działo się tego dnia na ulicach, żadne znane nam źródło nie mówi.
+Niemcy przygotowali wieś do obrony i zaminowali podejścia. [75](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Według późniejszego kalendarza walk Armia Czerwona zajęła ją 26 lutego 1945 roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Generał Chariton Chudałow, dowódca radzieckiej dywizji, zapamiętał z Rzeczenicy „niewielki domek”. Umieścił w nim sztab i po trzech dobach marszu zebrał tam oficerów na naradę. [75](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) 1 marca toruńska gazeta wymieniła ją wśród zdobytych miejscowości jako Sztegrowy. [52](https://polona.pl/preview/f6c64906-fdb0-4ac2-ba0c-07b8e6fd7a9d) Nazwy Rzeczenica nikt tam jeszcze nie znał. Co działo się tego dnia z mieszkańcami, żadne znane nam źródło nie mówi.
 
 ## Od 1945 · Trzynaście krów i bocian w kapsule
 
 ### Dwie noce w bufecie
 
-W kwietniu 1945 roku przyjechał z Tczewa Jan Grugiel. Miał zorganizować urząd gminy. Radziecki komendant wskazał mu dom ewangelickiego pastora. Był zupełnie pusty. Został tylko kredens ze słomą, więc Grugiel spał w nim dwie noce. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+W kwietniu 1945 roku przyjechał na rowerze Jan Grugiel, przed wojną urzędnik z Tczewa. W Człuchowie dostał zadanie: zorganizować urząd gminy. Pierwszy wójt zrezygnował prawie od razu. Komendant nie chciał mu przydzielić krowy i nie miał z czego utrzymać rodziny. Grugielowi komendant wskazał dom ewangelickiego pastora. W piwnicach stała woda, wszędzie leżały papiery i książki. Mebli nie było, został tylko kredens ze słomą, więc Grugiel spał w nim dwie noce. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
-Pisma sporządzał na odwrocie niemieckich papierów. Na dachu powiesił polską flagę. Pierwszą pensję dostał dopiero w sierpniu. Trzydzieści lat później spisał wspomnienia i to dzięki nim wiemy, jak wyglądał tamten rok. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+Pisma sporządzał na odwrocie niemieckich papierów. Na poddaszu wywiesił polską flagę. Pierwszą pensję dostał dopiero w sierpniu. Trzydzieści lat później spisał wspomnienia i to dzięki nim wiemy, jak wyglądał tamten rok. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
 ### Kto dostanie krowę
 
-Pierwszy osadnik przyjechał z jednym ledwo żywym koniem. Drugi miał tylko kromkę chleba. Pod koniec sierpnia wojsko radzieckie odchodziło i pozwoliło gminie zabrać ostatnie krowy, które trzymali jeszcze niemieccy gospodarze. Było ich trzynaście. Do tego jedna owca. „Był to wówczas cały majątek inwentarza żywego”, zapisał Grugiel. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+Jeden z pierwszych osadników przyjechał z ledwo żywym koniem. Inny miał w kieszeni kromkę chleba i nic więcej. Pod koniec sierpnia wojsko radzieckie odchodziło i pozwoliło gminie zabrać ostatnie krowy, które trzymali jeszcze niemieccy gospodarze. Było ich trzynaście. Do tego jedna owca. „Był to wówczas cały majątek inwentarza żywego, który przypadł dla naszej wsi”, zapisał Grugiel. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
 Zgłosiło się dwudziestu sześciu rolników. Grugiel wysłał po dwóch do każdej krowy. Przyprowadzili je na podwórze sołtysa i tam rozdzielono je tym, którzy mieli większe gospodarstwa. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) Dla niemieckich rodzin były to ostatnie krowy w obejściu.
 
@@ -216,37 +216,37 @@ Jesienią 1947 roku wieczorem zajechał do wsi samochód. Uzbrojeni ludzie szuk
 
 ### Harcerze bez namiotów
 
-Nauczyciel Józef Dworzecki przyjechał z Poznania w 1946 roku. Uczył prawie wszystkiego i prowadził chór. Latem 1947 roku zabrał harcerzy na dwa tygodnie w puszczę. Mieli jeden duży garnek. Nie mieli namiotów, jedzenia ani pieniędzy. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
+Nauczyciel Józef Dworzecki przyjechał z Poznania w 1946 roku. Uczył prawie wszystkiego i prowadził chór. Latem 1947 roku zabrał harcerzy na dwutygodniową wędrówkę przez Przechlewo, Swornegacie, Chojnice i Człuchów. Mieli jeden duży garnek. Nie mieli namiotów, jedzenia ani pieniędzy. Na jedzenie zarabiali pracą u gospodarzy i śpiewaniem na podwórkach. Spali na sianie albo na mchu. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67429)
 
 ### Czyja to gmina?
 
-Po wojnie gmina nazywała się Gwieździn, a jej urząd był w Rzeczenicy, bo tam znalazł się wolny dom. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) [53](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W 1947 roku w gminie mieszkało 267 rodzin polskich i 59 ukraińskich, przesiedlonych z południowego wschodu. [45](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) W 1954 roku powstała gromada Rzeczenica, a od 1973 roku jest gmina Rzeczenica. [54](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [55](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+Po wojnie gmina nazywała się Leśniewo, potem Gwieździn, a jej urząd był w Rzeczenicy, bo tam znalazł się wolny dom. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) [53](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) We wrześniu 1947 roku w samej Rzeczenicy mieszkało 267 rodzin polskich i 59 ukraińskich, przesiedlonych z południowego wschodu. [45](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) W 1954 roku powstała gromada Rzeczenica, a od 1973 roku jest gmina Rzeczenica. [54](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [55](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
 ### Dzień Kobiet w tartaku
 
-W marcu 1966 roku pracownice tartaku napisały do gazety. W Dzień Kobiet nie dość, że „nie zauważono ich istnienia”, to jeszcze koledzy potraktowali je „delikatnie mówiąc, obcesowo”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66030) Trzy miesiące później ważny działacz chwalił wieś w tej samej gazecie: „Zaimponowała mi porządkiem Rzeczenica”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) O paniach z tartaku nie wspomniał.
+W marcu 1966 roku pracownice tartaku napisały do gazety. W Dzień Kobiet nie dość, że „nie zauważono ich istnienia”, to jeszcze koledzy potraktowali je „delikatnie mówiąc, obcesowo”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66030) Trzy miesiące później ważny działacz chwalił wieś w tej samej gazecie: porządkiem zaimponowały mu Rzeczenica i kilka innych wsi. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) O paniach z tartaku nie wspomniał.
 
 ### Fałszywy redaktor i prawdziwa wystawa
 
-W lutym 1972 roku przyszedł do wsi elegancki pan. Przedstawił się jako redaktor naczelny młodzieżowego pisma. Przewodnicząca koła młodzieży już o nim słyszała. Poprosiła, żeby chwilę poczekał, wyszła i zadzwoniła na milicję. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
+Na początku 1972 roku przyjechał do wsi oszust, który od miesięcy krążył po kraju. Od młodzieży brał po 600–1000 złotych zaliczki na wycieczkę do Związku Radzieckiego i znikał. Przedstawił się jako redaktor naczelny młodzieżowego pisma. Przewodnicząca koła młodzieży już o nim słyszała. Poprosiła, żeby chwilę poczekał, wyszła i zadzwoniła na milicję. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
 
-Rok później wieś trafiła do gazet z lepszego powodu. Otwarto tu wystawę znaczków pocztowych zebranych przez młodzież ze wsi, 51 kolekcji. Gazeta zapewniała, że to pierwsza taka wystawa w Polsce. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72760) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72788)
+Rok później wieś trafiła do gazet z lepszego powodu. Otwarto tu wystawę znaczków, 51 zbiorów młodzieży wiejskiej z całego województwa. Najwyższą nagrodę dostał chłopak z Rzeczenicy. Gazeta zapewniała, że to pierwsza taka wystawa w Polsce. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72760) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72788)
 
 ### Gitara z deski
 
-W 1962 roku kilku chłopaków założyło zespół Melorytm, potem przemianowany na „itd”. Według gazety jeden z nich miał pierwszą gitarę elektryczną w powiecie. Zrobił ją z deski, a wzmacniacz z radia. Zdobyli wyróżnienie na przeglądzie zespołów wiejskich w Przemyślu. Grali do 1998 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+W 1962 roku kilku chłopaków założyło zespół Melorytm, potem przemianowany na „itd”. Według gazety jeden z nich miał pierwszą gitarę elektryczną w powiecie. Zrobił ją z deski, a wzmacniacz z radia. Bęben zbudowali z obręczy wykutych w kuźni i psiej skóry. Nową nazwę wzięli z okładki czasopisma. Zdobyli wyróżnienie na przeglądzie zespołów wiejskich w Przemyślu. Grali do 1998 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
 ### Człowiek, który pisał kronikę
 
-Marian Jaśkiewicz przez wiele lat kierował szkołą. Po godzinach spisywał dzieje wsi. Powstały dwa tomy „Kroniki Rzeczenicy”: od 1945 do 1970 roku i od 1971 do 2000. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592) Zmarł wiosną 2003 roku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) Do jego rękopisu nie dotarliśmy. Jeśli ktoś wie, gdzie leży, bardzo prosimy o wiadomość do szkoły albo gminy.
+Marian Jaśkiewicz kierował szkołą od 1951 do 1981 roku. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) Po godzinach spisywał dzieje wsi. Powstały dwa tomy „Kroniki Rzeczenicy”: od 1945 do 1970 roku i od 1971 do 2000. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592) Pierwszy ukazał się około 1971 roku, drugi w 2000. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592) Autor zmarł 19 kwietnia 2003 roku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) Z jego pracy korzystał później współautor książki „Dzieje Gminy Rzeczenica” z 2024 roku. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) My do tej pory „Kroniki” nie widzieliśmy.
 
 ### Panie czekają na pożar
 
-We wrześniu 2002 roku w straży pożarnej powstała drużyna kobiet. Gazeta dała tytuł: „Panie czekają na pożar”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Jesienią jednostka miała 59 czynnych strażaków. Rok wcześniej pomagali podczas powodzi w Gdańsku. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67437)
+Na przełomie sierpnia i września 2002 roku w straży pożarnej powstała drużyna kobiet. Gazeta dała tytuł: „Panie czekają na pożar”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Jesienią jednostka miała 59 czynnych strażaków. Rok wcześniej pomagali podczas powodzi w Gdańsku. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67437)
 
 ### Kurs funta
 
-W lutym 2005 roku upadł tartak, który sprzedawał drewniane wyroby głównie do Anglii. Pracę traciło 217 osób. Klienci płacili w funtach, a funt w ciągu roku staniał z 7,24 do 5,79 złotego. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771) Na złotówki zakład zarabiał więc coraz mniej. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771) Latem pisano o próbach ratunku. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949)
+W lutym 2005 roku ogłosiła upadłość firma, do której należał tartak. Sprzedawała drewniane wyroby głównie do Anglii. Pracę mogło stracić 217 osób. Klienci płacili w funtach, a funt w ciągu roku staniał z 7,24 do 5,79 złotego. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771) Na złotówki zakład zarabiał więc coraz mniej. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771) Skończyło się lepiej, niż się bano. W sierpniu gazeta napisała, że firmie „na szczęście” udało się przetrwać. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949)
 
 ![Zajazd przy głównej drodze](assets/zajazd.webp)
 
@@ -296,7 +296,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1874** — Własny urząd stanu cywilnego. [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
-**24 IX 1876** — Poświęcenie kościoła katolickiego. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
+**24 IX 1876** — Poświęcenie kościoła katolickiego. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
 **16 VIII 1878** — Telegraf. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404)
 
@@ -314,7 +314,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 IX 1901** — Zapowiedziane poświęcenie kościoła ewangelickiego. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
-**28 IX 1903** — Śmiertelne pobicie drukarza Levy’ego. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
+**28 IX 1903** — Śmiertelne pobicie zecera Abrahama Levy’ego. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
 
 **1 XII 1910** — Spis: 1932 mieszkańców. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
@@ -344,7 +344,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 2002** — Kobieca drużyna strażacka. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
-**II 2005** — Upadek tartaku, pracę traci 217 osób. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771)
+**II 2005** — Właściciel tartaku ogłasza upadłość, zagrożonych jest 217 miejsc pracy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771)
 
 **25 III 2026** — Uroczysta sesja na 650 lat i kapsuła czasu. [46](https://weekendfm.pl/?n=125148&slug=rzeczenica-gwiezdzin-i-olszanowo-swietuja-650-lecie-obchody-zainaugurowaa-uroczysta-sesja-foto)
 
@@ -405,7 +405,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Kollin** — nauczyciel
 
-**Levy** — drukarz z Warszawy, ofiara pobicia
+**Abraham Levy** — zecer z Warszawy, ofiara pobicia
 
 **Schülke** — właściciel gospody
 
@@ -419,19 +419,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Józef Dworzecki** — nauczyciel i harcerz
 
-**Marian Jaśkiewicz** — kierownik szkoły i kronikarz, zm. 2003
+**Marian Jaśkiewicz** — kierownik szkoły w latach 1951–1981 i kronikarz, zm. 2003
 
 ### Gdzie szukać śladów rodziny?
 
 W niemieckich wykazach szukaj zestawu *Stegers, Kreis Schlochau*, czasem zapisanego jako *Steegers*. Urząd stanu cywilnego działał na miejscu od 1874 roku. [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Części wsi miały własne nazwy: Auergrund, Grunewald, Moorhof, Neusorge, Rosenhof i Stegersmühle. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
 
-Katolicy długo należeli do parafii w Gwieździnie. W spisie z 1910 roku jest już osobna parafia katolicka w Rzeczenicy. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Ewangelicy należeli do Olszanowa, a od 1 listopada 1894 roku do parafii na miejscu. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
+Katolicy długo należeli do parafii w Gwieździnie. W spisie z 1910 roku jest już osobna parafia katolicka w Rzeczenicy. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Według gazety pełną parafią została 24 stycznia 1921 roku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) Ewangelicy należeli do Olszanowa, a od 1 listopada 1894 roku do parafii na miejscu. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
-Zdjęcie kościoła ewangelickiego, nagranie zespołu „itd”, pocztówkę ze starej Rzeczenicy albo fotografię harcerzy z 1947 roku. I przede wszystkim rękopis kroniki Mariana Jaśkiewicza.
+Zdjęcie kościoła ewangelickiego, nagranie zespołu „itd”, pocztówkę ze starej Rzeczenicy albo fotografię harcerzy z 1947 roku. I egzemplarz „Kroniki Rzeczenicy” Mariana Jaśkiewicza.
 
 ## Mapa okolicy
 
@@ -485,7 +485,7 @@ Równy szereg jednakowych budynków przy drodze na północ. Na mapie wyglądaj�
 
 ### Kościół katolicki (Katholische Kirche)
 
-Poświęcony w 1876 roku, stoi do dziś. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+Poświęcony w 1876 roku, stoi do dziś. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
 ### Strumień (Mühlenfließ)
 
@@ -513,7 +513,7 @@ Rzeczenica, bis 1945 Stegers, ist heute Sitz einer Gemeinde im Kreis Człuchów 
 
 1664, nach dem Schwedenkrieg, waren von 27 Bauern nur drei Voll- und sieben Halbbauern übrig. 1721 kaufte Ertman Zegenhagen aus Peterswalde seinen Sohn für 40 Taler aus der Leibeigenschaft frei und erwarb für ihn einen wüsten Hof. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-1889 pflügte der Knecht Becker einen Bronzeschatz aus, der ins Provinzialmuseum nach Danzig kam. 1896 beschrieb der Lehrer Kollin einen kugelförmigen Funken an der Schulpumpe. Am 28. September 1903 wurde der jüdische Schriftsetzer Levy aus Warschau in einer Gastwirtschaft tödlich misshandelt. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245) [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230) [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
+1889 pflügte der Knecht Becker einen Bronzeschatz aus, der ins Provinzialmuseum nach Danzig kam. 1896 beschrieb der Lehrer Kollin einen kugelförmigen Funken an der Schulpumpe. Am 28. September 1903 wurde der jüdische Schriftsetzer Abraham Levy aus Warschau in einer Gastwirtschaft tödlich misshandelt. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245) [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230) [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
 
 Einwohner: 1871 im Jahr 1885, 2002 im Jahr 1895, 1932 im Jahr 1910, 2007 im Jahr 1939. Die katholische Kirche von 1876 steht noch, die evangelische ist verschwunden. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
@@ -728,7 +728,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    „Krach Seeger Dach”: upadłość tartaku. — Tekst rozpoznany maszynowo · XII 2026
 
 69. [„Dziennik Człuchowski”, 19 VIII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) · PL  
-   Dalsze losy tartaku po upadłości. — Tekst rozpoznany maszynowo · XII 2026
+   Firmie, do której należał tartak, „na szczęście” udało się przetrwać. — Tekst rozpoznany maszynowo · XII 2026
 
 70. [„Dziennik Człuchowski”, 31 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
    Dzieje parafii i kościoła katolickiego, lista proboszczów. — Tekst rozpoznany maszynowo · XII 2026
@@ -745,7 +745,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 74. [Zajazd w Rzeczenicy, zdjęcie, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zajazd_Fenix_w_Rzeczenicy_-_panoramio.jpg) · PL  
    Autor podpisany jako geo573, zdjęcie z serwisu Panoramio. Licencja CC BY 3.0. — Sprawdzono ze źródłem · XII 2026
 
-75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+75. [Ch. Chudałow, U kromki kontinienta, Moskwa 1974](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
+   S. 213–222. Relacja dowódcy 10. Gwardyjskiej Dywizji Strzeleckiej: Rzeczenica przygotowana do obrony, potem sztab dywizji. — Sprawdzono ze źródłem · XII 2026
+
+76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
