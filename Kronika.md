@@ -92,11 +92,11 @@ Zapis z zamku w Człuchowie z 20 listopada 1721 roku: zagroda ze słabą zie
 
 W polskim akcie z tej samej jesieni starościna Anna Radziwiłłowa pozwalała mu „gdziekolwiek mu się podobać będzie, żenić się”, budować i mieszkać. Był tylko jeden warunek. Nie wolno mu było opuścić starostwa. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-## 1772–1871 · Od czterystu do półtora tysiąca
+## 1772–1871 · Od czterystu do tysiąca siedmiuset
 
 ### Wieś rośnie czterokrotnie
 
-W 1772 roku mieszkały tu 402 osoby. [17](https://www.digitale-sammlungen.de/de/view/bsb00096791) W 1818 roku było ich 362, a w 1868 roku już 1584. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) Między tymi datami podzielono wspólne grunty. Kto przenosił zagrodę na własne pole, dostawał zasiłek. [21](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=134) [22](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=424) Na mapach do dziś widać samotne domy rozrzucone wokół wsi.
+W 1772 roku mieszkały tu 402 osoby. [17](https://www.digitale-sammlungen.de/de/view/bsb00096791) W 1818 roku było ich 362, a w grudniu 1867 roku już 1699. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Między tymi datami podzielono wspólne grunty. Kto przenosił zagrodę na własne pole, dostawał zasiłek. [21](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=134) [22](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=424) Na mapach do dziś widać samotne domy rozrzucone wokół wsi.
 
 W 1789 roku była to wieś królewska z 70 domami, katolickim kościołem i młynem. [47](https://archive.org/details/10000859bsb/page/n364/mode/1up)
 
@@ -128,7 +128,7 @@ Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka pr
 
 ### Nowy kościół
 
-Od 1873 roku budowano murowany kościół katolicki. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) 24 września 1876 roku biskup pomocniczy Jeschke go poświęcił. Stoi do dziś na północ od stawu. [30](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Kilka lat wcześniej katolików było we wsi prawie dwa razy więcej niż ewangelików. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
+Od 1873 roku budowano murowany kościół katolicki. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) 24 września 1876 roku biskup pomocniczy Jeschke go poświęcił. Stoi do dziś na północ od stawu. [30](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) W 1871 roku katolików było we wsi prawie dwa razy więcej niż ewangelików. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
 ## 1871–1918 · Iskra w wiadrze i noc w gospodzie
 
@@ -292,7 +292,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 III 1863** — Śmierć siedmioletniego Hermanna Gansena. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764)
 
-**1868** — 187 domów i 1584 mieszkańców. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ)
+**1871** — 188 domów i 1685 mieszkańców. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
 **1874** — Własny urząd stanu cywilnego. [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
@@ -358,7 +358,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1772 | 402 | Najwięcej z dwudziestu wsi porównanych przez badacza Dabinnusa. [17](https://www.digitale-sammlungen.de/de/view/bsb00096791) |
 | 1818 | 362 | 65 domów. W młynie dodatkowo 12 osób. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) |
-| 1868 | 1584 | 187 domów. Data wydania książki, liczby są trochę starsze. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
+| przed 1867 | 1584 | 187 domów. Druk z 1868 roku. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
+| 1867 | 1699 | Spis powszechny. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 1685 | 188 domów. Na odległych zagrodach Neusorge, Rosenhof i Mohrhof 38 osób. 1088 katolików, 573 ewangelików, 12 Żydów. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 1871 | 214 domów. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1890 | 1923 | Za Atlasem dziedzictwa Poewangelicku. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) |
 | 1895 | 2002 | 222 domy. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
@@ -427,7 +429,7 @@ W niemieckich wykazach szukaj zestawu *Stegers, Kreis Schlochau*, czasem zapisa
 
 Katolicy długo należeli do parafii w Gwieździnie. W spisie z 1910 roku jest już osobna parafia katolicka w Rzeczenicy. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Według gazety pełną parafią została 24 stycznia 1921 roku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) Ewangelicy należeli do Olszanowa, a od 1 listopada 1894 roku do parafii na miejscu. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -469,7 +471,7 @@ W 1664 roku smolnik wypalał smołę w miejscu zwanym Lustingsgart. Nazwa zos
 
 W 1822 roku nowy dom podleśniczego nazwano Grunewald, zielony las. [20](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=683) [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
 
-**Kroniki okolicy** [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Łoża](https://adamzorib.github.io/loza/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Łoża](https://adamzorib.github.io/loza/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 
@@ -748,7 +750,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 75. [Ch. Chudałow, U kromki kontinienta, Moskwa 1974](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
    S. 213–222. Relacja dowódcy 10. Gwardyjskiej Dywizji Strzeleckiej: Rzeczenica przygotowana do obrony, potem sztab dywizji. — Sprawdzono ze źródłem · XII 2026
 
-76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+76. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+   S. 486–487, nr 87 „Stegers”: 1685 osób, 188 domów, 1165 urodzonych na miejscu, 1088 katolików, 573 ewangelików; w 1867 roku 1699 osób. — Odczyt ze skanu · XII 2026
+
+77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
