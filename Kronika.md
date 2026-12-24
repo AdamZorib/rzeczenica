@@ -136,6 +136,8 @@ Od 1873 roku budowano murowany kościół katolicki. [70](https://bibliotekacyf
 
 W 1895 roku Rzeczenica przekroczyła dwa tysiące. Naliczono 2002 osoby w 222 domach. Dziesięć lat później było ich o 238 mniej, a w 1910 roku znów 1932. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Prawie wszyscy mówili po niemiecku. Po polsku w 1910 roku tylko czternaście osób. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Działał młyn parowy, tartak i urząd stanu cywilnego. [36](https://www.digitale-sammlungen.de/de/view/bsb11807739?page=436) [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
+Szkoły były dwie. W 1887 roku do katolickiej chodziło 255 dzieci. Uczyli je Joseph Kinzel, Andreas Dobrindt i Johann Chudzinski. Do ewangelickiej, u Karla Kollina i Karla Kolmseego, chodziło 150. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up) O Kollinie będzie jeszcze mowa.
+
 ![Spis z 1885 roku](assets/g1885.webp)
 
 1871 mieszkańców, 214 domów i ponad trzy tysiące hektarów. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
@@ -367,11 +369,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 1764 | 228 domów. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 1932 | 252 domy. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 1706 | 1268 katolików i 438 ewangelików. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) |
-| 1933 | 1947 | Spis powszechny. Cała gmina. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 1947 | Spis powszechny. Cała gmina. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 2007 | 470 gospodarstw domowych. Najwięcej w znanych nam źródłach. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) |
 | ok. 1975 | 1628 | Według wspomnień Jana Grugiela. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) |
-| 2002 | 1533 | Spis powszechny. [78](https://www.polskawliczbach.pl/wies_Rzeczenica) |
-| 2021 | 1457 | Spis powszechny. [78](https://www.polskawliczbach.pl/wies_Rzeczenica) |
+| 2002 | 1533 | Spis powszechny. [79](https://www.polskawliczbach.pl/wies_Rzeczenica) |
+| 2021 | 1457 | Spis powszechny. [79](https://www.polskawliczbach.pl/wies_Rzeczenica) |
 | 2025 | 1441 | Stan na 31 grudnia, sama wieś. [73](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) |
 
 ### Imiona i nazwiska
@@ -432,7 +434,7 @@ W niemieckich wykazach szukaj zestawu *Stegers, Kreis Schlochau*, czasem zapisa
 
 Katolicy długo należeli do parafii w Gwieździnie. W spisie z 1910 roku jest już osobna parafia katolicka w Rzeczenicy. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Według gazety pełną parafią została 24 stycznia 1921 roku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) Ewangelicy należeli do Olszanowa, a od 1 listopada 1894 roku do parafii na miejscu. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [80](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -756,13 +758,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 76. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 87 „Stegers”: 1685 osób, 188 domów, 1165 urodzonych na miejscu, 1088 katolików, 573 ewangelików; w 1867 roku 1699 osób. — Odczyt ze skanu · XII 2026
 
-77. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+77. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up) · DE  
+   S. 126, nr 42 i 43: szkoła ewangelicka (Karl Kollin i Karl Kolmsee, 150 uczniów) i katolicka (Joseph Kinzel, Andreas Dobrindt i Johann Chudzinski, 255 uczniów). — Odczyt ze skanu · XII 2026
+
+78. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Stegers: 1925: 1714, 1933: 1947, 1939: 2013. — Sprawdzono ze źródłem · XII 2026
 
-78. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Rzeczenica) · PL  
+79. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Rzeczenica) · PL  
    Mieszkańcy w spisach powszechnych: 1533 w 2002 roku i 1457 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-79. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+80. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
