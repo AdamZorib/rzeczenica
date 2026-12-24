@@ -367,6 +367,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 1764 | 228 domów. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 1932 | 252 domy. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 1706 | 1268 katolików i 438 ewangelików. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) |
+| 1933 | 1947 | Spis powszechny. Cała gmina. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 2007 | 470 gospodarstw domowych. Najwięcej w znanych nam źródłach. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) |
 | ok. 1975 | 1628 | Według wspomnień Jana Grugiela. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) |
 | 2025 | 1441 | Stan na 31 grudnia, sama wieś. [73](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) |
@@ -429,7 +430,7 @@ W niemieckich wykazach szukaj zestawu *Stegers, Kreis Schlochau*, czasem zapisa
 
 Katolicy długo należeli do parafii w Gwieździnie. W spisie z 1910 roku jest już osobna parafia katolicka w Rzeczenicy. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Według gazety pełną parafią została 24 stycznia 1921 roku. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) Ewangelicy należeli do Olszanowa, a od 1 listopada 1894 roku do parafii na miejscu. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [78](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -753,7 +754,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 76. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 87 „Stegers”: 1685 osób, 188 domów, 1165 urodzonych na miejscu, 1088 katolików, 573 ewangelików; w 1867 roku 1699 osób. — Odczyt ze skanu · XII 2026
 
-77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+77. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Stegers: 1925: 1714, 1933: 1947, 1939: 2013. — Sprawdzono ze źródłem · XII 2026
+
+78. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
