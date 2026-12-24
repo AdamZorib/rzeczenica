@@ -486,7 +486,7 @@ W 1664 roku smolnik wypalał smołę w miejscu zwanym Lustingsgart. Nazwa zos
 
 W 1822 roku nowy dom podleśniczego nazwano Grunewald, zielony las. [20](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=683) [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
 
-**Kroniki okolicy** [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Łoża](https://adamzorib.github.io/loza/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Łoża](https://adamzorib.github.io/loza/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 
