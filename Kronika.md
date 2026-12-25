@@ -110,6 +110,12 @@ Sąsiedzi zeznali, że dobrze gospodarzył i nie wyglądał na chorego. Złośc
 
 Początek artykułu o sprawie Martina Wehnera. Lekarze mieli odpowiedzieć na pytanie, czy wiedział, co robi. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Stegers”, czyli szkoła wiejska w Rzeczenicy. [94](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) To najstarszy ślad szkoły we wsi, jaki mamy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [94](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Obrusy z imionami
 
 W grudniu 1846 roku tkacz Ferdinand Longere ogłosił, że w następnym roku osiądzie w Rzeczenicy. Robił adamaszek, czyli drogą tkaninę ze wzorem widocznym pod światło. Obiecywał obrusy bez szwu, szerokie nawet na trzy łokcie, i serwetki do kompletu. Na życzenie wplatał „imiona, rok i herby”. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838) Ogłoszenie skierował do „wysokiej szlachty”. Czy naprawdę przyjechał i czy ktoś zamówił obrus, nie wiemy.
@@ -153,6 +159,16 @@ Szkoły były dwie. W 1887 roku do katolickiej chodziło 255 dzieci. Uczyli je
 ![Spis z 1910 roku](assets/g1910.webp)
 
 1932 mieszkańców. Po niemiecku mówi 1915, po polsku 14. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+### Szóstka z Rzeczenicy
+
+Jesienią 1873 roku landrat von Oven z Człuchowa chciał zostać posłem do pruskiego sejmu. Posłów nie wybierali wtedy zwykli wyborcy, tylko elektorzy, których wskazały wsie. Rzeczenica miała ich sześciu. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
+
+Po wyborach do Berlina przyszły skargi, że urzędnicy kusili elektorów obietnicami. [Koczale](https://adamzorib.github.io/koczala/#glosy) obiecywano pieniądze na nauczyciela. „Podobne obietnice i upomnienia” miały dostać [Brzezie](https://adamzorib.github.io/brzezie/) i Rzeczenica. Komisja sejmowa sprawdziła listy. Głosowano 4 listopada w Chojnicach i cała szóstka z Rzeczenicy nie poparła landrata. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425) Co im obiecano i kim byli, druk nie mówi.
+
+![I tak nie zagłosowali](assets/nie-posluchali-1874.webp)
+
+Druk pruskiego sejmu. W drugim wierszu „Eickfiehr und Stegers”, czyli Brzezie i Rzeczenica. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
 ### Ewangelicy w szkolnych ławkach
 
@@ -318,6 +334,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 II 1821** — Śmierć egzekutora Geelhaara w chałupie Wehnera. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455)
 
+**1823** — Szkoła w Rzeczenicy zamawia kronikę wydaną w Królewcu. [94](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37)
+
 **1844–1846** — Podział wspólnych gruntów. [21](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=134) [22](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=424)
 
 **15 XII 1846** — Ogłoszenie tkacza Ferdinanda Longere. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838)
@@ -327,6 +345,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 III 1863** — Śmierć siedmioletniego Hermanna Gansena. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764)
 
 **1871** — 188 domów i 1685 mieszkańców. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+
+**4 XI 1873** — Sześciu elektorów nie popiera landrata. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
 **1874** — Własny urząd stanu cywilnego. [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
@@ -847,6 +867,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 92. [Tomasz Łabuszewski, Oddziały partyzanckie 5 Brygady Wileńskiej AK na Pomorzu, Warmii i Mazurach 1945–1947, Instytut Pamięci Narodowej, Warszawa–Jedwabno 2017](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) · PL  
    S. 13–15: ciężarówka zdobyta 30 IV 1946 roku i awaria za Rzeczenicą. — Opracowanie historyka · odczyt XII 2026
+
+93. [Verhandlungen des Hauses der Abgeordneten, sesja 1873–1874, druk nr 220 (23 I 1874)](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425) · DE  
+   S. 3: obietnice i upomnienia dla gmin Eickfiehr i Stegers; sześciu elektorów z Rzeczenicy nie poparło landrata. — Odczyt ze skanu · XII 2026
+
+94. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
+   S. XXXI: „Die Dorfschule zu Stegers”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
