@@ -188,6 +188,10 @@ Zbierano więc pieniądze. Pewna robotnica ledwo zarabiała na życie przędzeni
 
 Pastorem był w Rzeczenicy Georg Janke. Przyszedł w 1888 roku, jeszcze przed założeniem parafii. Pracował tu także w 1907 roku. [85](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n50)
 
+### Harfa w nowej sali
+
+Jesienią 1895 roku gazeta nazwała Rzeczenicę „rozkwitającą” miejscowością. Gehrke zbudował właśnie salę. W niedzielę 27 października miał się w niej odbyć wieczór muzyki i teatru, a dochód przeznaczono na dobry cel. Zapowiadano śpiew, solistów i Friedę Girod, która grała na harfie. Na koniec miała być sztuka pod tytułem „Urodzinowe radości”. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5) Jak wieczór się udał, nie wiemy.
+
 ### Kula wielkości pięści
 
 30 lipca 1896 roku po dusznym dniu przyszła burza. Około szóstej wydawało się, że już minęła. Nauczyciel Kollin poszedł do szkolnej pompy po wodę. Poruszył kilka razy dźwignią i zobaczył, jak ze strumieniem wody spływa powoli do wiadra iskra „wielka niemal jak pięść, w kształcie kuli”. Chwilę potem zagrzmiało. Nauczyciel nic nie poczuł. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
@@ -401,6 +405,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1889** — Parobek Becker wyoruje skarb z epoki brązu. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245)
 
 **1 XI 1894** — Powstaje parafia ewangelicka. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
+
+**27 X 1895** — Zapowiedziany wieczór muzyki w nowej sali Gehrkego. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5)
 
 **2 XII 1895** — Spis: 2002 mieszkańców. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
@@ -953,6 +959,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 104. [Thorner Zeitung, 28 II 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599150/page/n1) · DE  
    Wiadomość z Człuchowa o śnieżycy: poczta do Stegers utknęła, pociągi stanęły. — Odczyt ze skanu · XII 2026
+
+105. [„Der Gesellige”, Grudziądz, nr 249, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5) · DE  
+   Wiadomość z powiatu człuchowskiego z 20 października: wieczór muzyki w Rzeczenicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
