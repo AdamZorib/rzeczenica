@@ -196,6 +196,8 @@ Mapa z lat trzydziestych pokazuje dwa kościoły po obu stronach stawu, tartak 
 
 Niemcy przygotowali wieś do obrony i zaminowali podejścia. [75](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Według późniejszego kalendarza walk Armia Czerwona zajęła ją 26 lutego 1945 roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Generał Chariton Chudałow, dowódca radzieckiej dywizji, zapamiętał z Rzeczenicy „niewielki domek”. Umieścił w nim sztab i po trzech dobach marszu zebrał tam oficerów na naradę. [75](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) 1 marca toruńska gazeta wymieniła ją wśród zdobytych miejscowości jako Sztegrowy. [52](https://polona.pl/preview/f6c64906-fdb0-4ac2-ba0c-07b8e6fd7a9d) Nazwy Rzeczenica nikt tam jeszcze nie znał. Co działo się tego dnia z mieszkańcami, żadne znane nam źródło nie mówi.
 
+Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej czterej mężczyźni z Rzeczenicy, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny: rolnicy Paul Blank i Franz Hoffmann, obaj z rocznika 1904, i dwaj robotnicy leśni po pięćdziesiątce, Franz Rudnick i Otto Strömer. Ślad po Strömerze urywa się w styczniu 1945 roku aż w Gołdapi. [81](https://archive.org/details/vc-vermiss/page/n4)
+
 ## Od 1945 · Trzynaście krów i bocian w kapsule
 
 ### Dwie noce w bufecie
@@ -779,6 +781,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+81. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Blank (n3), Hoffmann i Rudnick (n4), Strömer (n5), wszyscy ze Stegers. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
