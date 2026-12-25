@@ -16,7 +16,7 @@ Miejscowy urzędnik leśny Schultz zrozumiał, co ma przed sobą. Kupił znalezi
 
 Sprawozdanie gdańskiego muzeum za 1889 rok. W środku fragment o naczelniku Schultzu, który „poznał się na wielkiej wartości” znaleziska. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245)
 
-Ślady dawnych ludzi widać było też na powierzchni. W 1881 roku major Kasiski zapisał dwa kopce grobowe na wschód od wsi, przy szosie do Człuchowa, i pięć dalszych w stronę Gwieździna. [1](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=84)
+Ślady dawnych ludzi widać było też na powierzchni. W 1881 roku major Kasiski zapisał dwa kopce grobowe na wschód od wsi, przy szosie do [Człuchowa](https://adamzorib.github.io/czluchow/), i pięć dalszych w stronę Gwieździna. [1](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=84)
 
 ![Lista kopców grobowych](assets/kopce1881.webp)
 
