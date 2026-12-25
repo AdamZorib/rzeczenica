@@ -126,6 +126,10 @@ Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka pr
 
 8 marca 1863 roku w domu piekarza Augusta Blocka znaleziono martwego siedmioletniego pasierba, Hermanna Gansena. Rodzice mówili o wypadku. Sprawa mogła się na tym skończyć. Kilku mieszkańców nie uwierzyło i napisało do prokuratury list bez podpisu. Śledztwo wykazało, że piekarz był zadłużony, a chłopiec miał spadek po ojcu. Sąd przysięgłych w Chojnicach skazał Blocka na śmierć. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764) Czy wyrok wykonano, nie wiadomo.
 
+### Trzej proboszczowie
+
+Latem 1850 roku maturę w Chojnicach zdało dwóch chłopaków z Rzeczenicy, Nathanael Fritz i Martin Meier. Obaj mieli po dwadzieścia jeden lat i obaj pojechali do Wrocławia uczyć się teologii. [82](https://archive.org/details/kpbc.umk.pl.545_konitz_jahresberichtuber_1850_001_212500/page/n46) Trzy lata wcześniej zrobił to samo Franz Gehrke z młyna pod wsią. Wszyscy trzej zostali proboszczami. [83](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n106) [84](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32)
+
 ### Nowy kościół
 
 Od 1873 roku budowano murowany kościół katolicki. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) 24 września 1876 roku biskup pomocniczy Jeschke go poświęcił. Stoi do dziś na północ od stawu. [30](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) W 1871 roku katolików było we wsi prawie dwa razy więcej niż ewangelików. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
@@ -134,7 +138,7 @@ Od 1873 roku budowano murowany kościół katolicki. [70](https://bibliotekacyf
 
 ### Dwa tysiące mieszkańców
 
-W 1895 roku Rzeczenica przekroczyła dwa tysiące. Naliczono 2002 osoby w 222 domach. Dziesięć lat później było ich o 238 mniej, a w 1910 roku znów 1932. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Prawie wszyscy mówili po niemiecku. Po polsku w 1910 roku tylko czternaście osób. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Działał młyn parowy, tartak i urząd stanu cywilnego. [36](https://www.digitale-sammlungen.de/de/view/bsb11807739?page=436) [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+W 1895 roku Rzeczenica przekroczyła dwa tysiące. Naliczono 2002 osoby w 222 domach. Dziesięć lat później było ich o 238 mniej, a w 1910 roku znów 1932. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Prawie wszyscy mówili po niemiecku. Po polsku w 1910 roku tylko czternaście osób. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Prawie trzy czwarte mieszkańców to byli katolicy mówiący po niemiecku. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) Działał młyn parowy, tartak i urząd stanu cywilnego. [36](https://www.digitale-sammlungen.de/de/view/bsb11807739?page=436) [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 Szkoły były dwie. W 1887 roku do katolickiej chodziło 255 dzieci. Uczyli je Joseph Kinzel, Andreas Dobrindt i Johann Chudzinski. Do ewangelickiej, u Karla Kollina i Karla Kolmseego, chodziło 150. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up) O Kollinie będzie jeszcze mowa.
 
@@ -156,6 +160,8 @@ Ewangelicy mieli dzwony, ale nie mieli kościoła. Oba odlano ze stali i poświ
 
 Zbierano więc pieniądze. Pewna robotnica ledwo zarabiała na życie przędzeniem i robieniem na drutach. Pastor prosił, żeby zatrzymała swój grosz dla siebie. „Nie, panie pastorze”, odpowiedziała, „już wolę w niedzielę nie jeść śniadania”. [34](https://www.digitale-sammlungen.de/de/view/bsb11621671?page=19) W 1899 roku pisano, że „ewangelicy od dziesięciu lat siedzą w szkolnych ławkach”. [35](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) Parafia powstała w 1894 roku, a poświęcenie kościoła zapowiadano na 26 września 1901 roku. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Tego kościoła już nie ma. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
+Pastorem był w Rzeczenicy Georg Janke. Przyszedł w 1888 roku, jeszcze przed założeniem parafii. Pracował tu także w 1907 roku. [85](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n50)
+
 ### Kula wielkości pięści
 
 30 lipca 1896 roku po dusznym dniu przyszła burza. Około szóstej wydawało się, że już minęła. Nauczyciel Kollin poszedł do szkolnej pompy po wodę. Poruszył kilka razy dźwignią i zobaczył, jak ze strumieniem wody spływa powoli do wiadra iskra „wielka niemal jak pięść, w kształcie kuli”. Chwilę potem zagrzmiało. Nauczyciel nic nie poczuł. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
@@ -165,6 +171,12 @@ Opisał wszystko i wysłał do pisma o pogodzie. Dziś powiedzielibyśmy, że 
 ![List nauczyciela Kollina](assets/iskra1896.webp)
 
 List do pisma o pogodzie, podpisany w Rzeczenicy 5 sierpnia 1896 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
+
+### Syn kupca Zandera
+
+Louis Zander, syn żydowskiego kupca, urodził się w Rzeczenicy w grudniu 1865 roku. W 1884 roku zdał egzamin końcowy w [Debrznie](https://adamzorib.github.io/debrzno/), a dwa lata później maturę w Chojnicach. Chciał być lekarzem. [86](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) [87](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n79)
+
+Z młyna pod wsią wyszli Heliodor i Martin Goerke. Heliodor zdał maturę w 1889 roku i wybrał pracę w banku, Martin dziesięć lat później teologię. [88](https://archive.org/details/kpbc.umk.pl.577_konitz_konigliches_1890_210156/page/n39) [89](https://archive.org/details/kpbc.umk.pl.585_konitz_konigliches_1899_001_211660/page/n40)
 
 ### 28 września 1903 roku
 
@@ -784,6 +796,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
    Volkssturm powiatu Schlochau: Blank (n3), Hoffmann i Rudnick (n4), Strömer (n5), wszyscy ze Stegers. — Odczyt ze skanu · XII 2026
+
+82. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1850](https://archive.org/details/kpbc.umk.pl.545_konitz_jahresberichtuber_1850_001_212500/page/n46) · DE  
+   S. 45: maturzyści z lata 1850 roku. — Odczyt ze skanu · XII 2026
+
+83. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1847](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n106) · DE  
+   S. 17: tabela maturzystów z sierpnia 1847. — Odczyt ze skanu · XII 2026
+
+84. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) · DE  
+   S. 33: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
+
+85. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n50) · DE  
+   S. 49: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+86. [Program progimnazjum w Debrznie (Pr. Friedland), 1884](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) · DE  
+   S. 18: tabela egzaminu końcowego, Wielkanoc 1884. — Odczyt ze skanu · XII 2026
+
+87. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n79) · DE  
+   S. 85: dalszy ciąg tabeli maturzystów z marca 1886. — Odczyt ze skanu · XII 2026
+
+88. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1890](https://archive.org/details/kpbc.umk.pl.577_konitz_konigliches_1890_210156/page/n39) · DE  
+   S. 40: maturzyści, jesień 1889 i Wielkanoc 1890. — Odczyt ze skanu · XII 2026
+
+89. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1899](https://archive.org/details/kpbc.umk.pl.585_konitz_konigliches_1899_001_211660/page/n40) · DE  
+   S. 41: maturzyści, 3 marca 1899. — Odczyt ze skanu · XII 2026
+
+90. [Deutsche und Polen der Provinz Westpreußen im Lichte der Statistik, Berlin, około 1913](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) · DE  
+   S. VI: wśród gmin wiejskich Prus Zachodnich powyżej 1000 mieszkańców niemieckojęzyczni katolicy najliczniejsi w Eickfier, 89,45 procent; Königlich Pollnitz 65,03 procent (spis z 1 XII 1910). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
