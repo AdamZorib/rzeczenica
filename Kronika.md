@@ -102,7 +102,7 @@ W 1789 roku była to wieś królewska z 70 domami, katolickim kościołem i 
 
 ### Sprawa Martina Wehnera
 
-2 lutego 1821 roku, w święto Matki Boskiej Gromnicznej, do chałupy Martina Wehnera wszedł egzekutor Geelhaar. Przyniósł wezwanie, bo sołtys oskarżył Wehnera o zniewagę. Żona była w kościele. W sieni doszło do bójki i Wehner zabił przybysza. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455)
+2 lutego 1821 roku, w święto Matki Boskiej Gromnicznej, do chałupy Martina Wehnera wszedł egzekutor Geelhaar. Przyniósł wezwanie, bo sołtys oskarżył Wehnera o zniewagę. Żona była w kościele. W sieni doszło do bójki i Wehner zabił przybysza. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455) Mówił potem, że poszło o opłatę za doręczenie, na którą nie miał pieniędzy. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455)
 
 Sąsiedzi zeznali, że dobrze gospodarzył i nie wyglądał na chorego. Złościł się tylko wtedy, gdy ktoś chciał od niego pieniędzy. Inny egzekutor opowiedział jednak, że Wehner zatrzymał go kiedyś w lesie okrzykiem: „Ja jestem śmierć!”. Chciał sprawdzić, czy śmierć potrafi zmusić króla. Skazano go na ścięcie. Potem jednak sprawę zbadali lekarze z Berlina. 20 sierpnia 1822 roku uznali, że w chwili czynu najpewniej nie panował nad sobą. Sąd „tymczasowo uniewinnił” go więc od zarzutu zabójstwa. Czy wyszedł na wolność, nie wiemy. Sołtysi już w śledztwie prosili, żeby nigdy nie wracał do wsi, bo się go boją. [19](https://www.digitale-sammlungen.de/de/view/bsb10394649?page=455)
 
@@ -486,7 +486,7 @@ W 1664 roku smolnik wypalał smołę w miejscu zwanym Lustingsgart. Nazwa zos
 
 W 1822 roku nowy dom podleśniczego nazwano Grunewald, zielony las. [20](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=683) [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
 
-**Kroniki okolicy** [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Łoża](https://adamzorib.github.io/loza/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Łoża](https://adamzorib.github.io/loza/) · [Międzybórz](https://adamzorib.github.io/miedzyborz/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po wsi z mapy
 
