@@ -188,13 +188,21 @@ Wiadomość z powiatu, 15 czerwca 1888 roku. W drugim wierszu nazwa Stegers, 
 
 Ewangelicy mieli dzwony, ale nie mieli kościoła. Oba odlano ze stali i poświęcono w 1884 roku. Kolejne lata nabożeństwa odbywały się w szkole. Izba mieściła sześćdziesiąt osób, a wiernych z dwóch wsi było osiemset. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
-Zbierano więc pieniądze. Pewna robotnica ledwo zarabiała na życie przędzeniem i robieniem na drutach. Pastor prosił, żeby zatrzymała swój grosz dla siebie. „Nie, panie pastorze”, odpowiedziała, „już wolę w niedzielę nie jeść śniadania”. [34](https://www.digitale-sammlungen.de/de/view/bsb11621671?page=19) O pieniądze proszono też daleko stąd. We wrześniu 1896 roku na zjeździe w Dessau mówca opowiedział o karczmarzu z Rzeczenicy, ewangeliku, któremu spłonął dom. Sąsiad katolik nie przyjął go pod dach. Miał powiedzieć, że proboszcz zabronił mieszkać razem z ewangelikami. Mówca widział w tym dowód, że „ludność polska” nienawidzi tu niemieckich ewangelików. [97](https://www.digitale-sammlungen.de/de/view/bsb11810817?page=206) Tymczasem spis z 1910 roku znalazł we wsi tylko czternaście osób mówiących po polsku. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Prawie wszyscy tutejsi katolicy mówili po niemiecku. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) W 1899 roku pisano, że „ewangelicy od dziesięciu lat siedzą w szkolnych ławkach”. [35](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) Parafia powstała w 1894 roku, a poświęcenie kościoła zapowiadano na 26 września 1901 roku. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Tego kościoła już nie ma. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+Zbierano więc pieniądze. Pewna robotnica ledwo zarabiała na życie przędzeniem i robieniem na drutach. Pastor prosił, żeby zatrzymała swój grosz dla siebie. „Nie, panie pastorze”, odpowiedziała, „już wolę w niedzielę nie jeść śniadania”. [34](https://www.digitale-sammlungen.de/de/view/bsb11621671?page=19) O pieniądze proszono też daleko stąd. We wrześniu 1896 roku na zjeździe w Dessau mówca opowiedział o karczmarzu z Rzeczenicy, ewangeliku, któremu spłonął dom. Sąsiad katolik nie przyjął go pod dach. Miał powiedzieć, że proboszcz zabronił mieszkać razem z ewangelikami. Mówca widział w tym dowód, że „ludność polska” nienawidzi tu niemieckich ewangelików. [97](https://www.digitale-sammlungen.de/de/view/bsb11810817?page=206) Tymczasem spis z 1910 roku znalazł we wsi tylko czternaście osób mówiących po polsku. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Prawie wszyscy tutejsi katolicy mówili po niemiecku. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) Na początku 1896 roku budowę ewangelickiego kościoła liczono na 27 tysięcy marek. Zebrano już 15 tysięcy, a 10 tysięcy parafia chciała pożyczyć. Na resztę pozwolono jej zebrać składkę w kościołach całej prowincji. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1) W 1899 roku pisano, że „ewangelicy od dziesięciu lat siedzą w szkolnych ławkach”. [35](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) Parafia powstała w 1894 roku, a poświęcenie kościoła zapowiadano na 26 września 1901 roku. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Tego kościoła już nie ma. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
 Pastorem był w Rzeczenicy Georg Janke. Przyszedł w 1888 roku, jeszcze przed założeniem parafii. Pracował tu także w 1907 roku. [85](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n50)
 
 ### Harfa w nowej sali
 
 Jesienią 1895 roku gazeta nazwała Rzeczenicę „rozkwitającą” miejscowością. Gehrke zbudował właśnie salę. W niedzielę 27 października miał się w niej odbyć wieczór muzyki i teatru, a dochód przeznaczono na dobry cel. Zapowiadano śpiew, solistów i Friedę Girod, która grała na harfie. Na koniec miała być sztuka pod tytułem „Urodzinowe radości”. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5) Jak wieczór się udał, nie wiemy.
+
+### Straż bez wody
+
+5 lutego 1896 roku wieczorem w stajni gospodarza Streya wybuchł ogień. Wiał silny wiatr. Do straży w Czarnem wysłano telegram. Strażacy przyjechali, ale niewiele mogli zrobić, bo brakowało wody. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_033_257452/page/n4) [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_034_257459/page/n1)
+
+Zagrody stracili piekarz Kluck, karczmarz Reisner i gospodarz Below. U Streya i u kołodzieja Buchholza spłonęły stodoły i stajnie. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_034_257459/page/n1) Inna wiadomość mówi nawet o ośmiu spalonych zagrodach. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_033_257452/page/n4) Część pogorzelców była ubezpieczona bardzo nisko. Podejrzewano podpalenie. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_034_257459/page/n1)
+
+Pół roku później w Dessau opowiadano o karczmarzu z Rzeczenicy, któremu spłonął dom. [97](https://www.digitale-sammlungen.de/de/view/bsb11810817?page=206) Najpewniej chodziło o Reisnera.
 
 ### Kula wielkości pięści
 
@@ -421,6 +429,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **27 X 1895** — Zapowiedziany wieczór muzyki w nowej sali Gehrkego. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5)
 
 **2 XII 1895** — Spis: 2002 mieszkańców. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
+
+**5 II 1896** — Wielki pożar. Straży brakuje wody. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_033_257452/page/n4)
 
 **30 VII 1896** — Kula światła ze szkolnej pompy. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
 
@@ -988,6 +998,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+110. [„Der Gesellige”, Grudziądz, nr 33, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_033_257452/page/n4) · DE  
+   Wiadomość z Czarnego z 6 lutego: wielki pożar w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+111. [„Der Gesellige”, Grudziądz, nr 34, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_034_257459/page/n1) · DE  
+   Wiadomość z Człuchowa z 7 lutego: kto stracił dom w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+112. [„Der Gesellige”, Grudziądz, nr 66, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1) · DE  
+   Zgoda na składkę na kościół w Rzeczenicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
