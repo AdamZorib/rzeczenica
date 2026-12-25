@@ -120,7 +120,7 @@ Ogłoszenie Ferdinanda Longere. W szóstym wierszu obietnica: „wetkane imiona
 
 ### Dyliżans zamiast kolei
 
-Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez Biały Bór do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404)
+Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez [Biały Bór](https://adamzorib.github.io/bialy-bor/) do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404)
 
 ### Rok 1863
 
