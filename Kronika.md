@@ -224,6 +224,10 @@ Tuż przed świętem Jom Kipur zatrzymał się w gospodzie Schülkego podróżn
 
 Początek relacji z sądu w Chojnicach. Wydrukowało ją pismo stowarzyszenia, które walczyło z antysemityzmem. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
 
+### Poczta w śniegu
+
+Pod koniec lutego 1907 roku przyszła śnieżyca. Poczta jadąca do Rzeczenicy utknęła w śniegu. Pocztylion wrócił sam, z listami i końmi, więc wóz najpewniej został w zaspie. W powiecie zaspy miały od dwóch do pięciu metrów. W Klausfelde, dziś Jaromierzu, niektóre domy osadników były zasypane aż po dach. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599150/page/n1)
+
 ### Zioła z ulicy
 
 W lipcu 1907 roku w Rzeczenicy zatrzymał się Fritz Römer, nauczyciel z Połczyna. Stąd i z [Międzyborza](https://adamzorib.github.io/miedzyborz/#romer) chodził po państwowych lasach i spisywał rośliny. Obejrzał też wiejską ulicę. Oprócz ziół, które rosły w każdej wsi, zapisał na niej dwadzieścia pięć roślin. Były wśród nich ślaz, mydlnica, wrotycz i trzy gatunki dziewanny. Dwa z nich się skrzyżowały i mieszaniec też trafił na listę. [91](https://archive.org/details/jahresbericht00veregoog/page/n140)
@@ -409,6 +413,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 IX 1901** — Zapowiedziane poświęcenie kościoła ewangelickiego. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
 **28 IX 1903** — Śmiertelne pobicie zecera Abrahama Levy’ego. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
+
+**II 1907** — Poczta do Rzeczenicy utknęła w śniegu. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599150/page/n1)
 
 **VII 1907** — Fritz Römer spisuje rośliny z wiejskiej ulicy. [91](https://archive.org/details/jahresbericht00veregoog/page/n140)
 
@@ -944,6 +950,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2274–2277 i 2284](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) · DE  
    Sprawozdanie komisji sejmu: 259 do 253, potem remis, na końcu 258 do 254. Na s. 2284 wyjaśnienia barona von Zedlitza. — Odczyt ze skanu · XII 2026
+
+104. [Thorner Zeitung, 28 II 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599150/page/n1) · DE  
+   Wiadomość z Człuchowa o śnieżycy: poczta do Stegers utknęła, pociągi stanęły. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
