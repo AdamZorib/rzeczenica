@@ -126,7 +126,7 @@ Ogłoszenie Ferdinanda Longere. W szóstym wierszu obietnica: „wetkane imiona
 
 ### Dyliżans zamiast kolei
 
-Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez [Biały Bór](https://adamzorib.github.io/bialy-bor/) do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404)
+Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez [Biały Bór](https://adamzorib.github.io/bialy-bor/) do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404) W 1898 roku z poczty można już było także zadzwonić, na przykład do Człuchowa albo [Debrzna](https://adamzorib.github.io/debrzno/). Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 ### Rok 1863
 
@@ -180,6 +180,10 @@ Od 1 lipca 1888 roku chłopcom przed szesnastymi urodzinami nie wolno było w 
 
 Wiadomość z powiatu, 15 czerwca 1888 roku. W drugim wierszu nazwa Stegers, czyli Rzeczenica. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_141_153709/page/n2)
 
+### W samo południe
+
+14 maja 1894 roku w południe, w wielkim upale, zapaliło się u gospodarza Mausolfa. Prowadził też we wsi pocztę. Spłonęły wszystkie jego stodoły i obory, a z nimi sąsiednie budynki gospodarza Arendta. Zginęły dwa konie. Dwa źrebięta i jeden mężczyzna zostali ciężko poparzeni albo ranni. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_112_246884/page/n2)
+
 ### Ewangelicy w szkolnych ławkach
 
 Ewangelicy mieli dzwony, ale nie mieli kościoła. Oba odlano ze stali i poświęcono w 1884 roku. Kolejne lata nabożeństwa odbywały się w szkole. Izba mieściła sześćdziesiąt osób, a wiernych z dwóch wsi było osiemset. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
@@ -196,6 +200,8 @@ Jesienią 1895 roku gazeta nazwała Rzeczenicę „rozkwitającą” miejscowo�
 
 30 lipca 1896 roku po dusznym dniu przyszła burza. Około szóstej wydawało się, że już minęła. Nauczyciel Kollin poszedł do szkolnej pompy po wodę. Poruszył kilka razy dźwignią i zobaczył, jak ze strumieniem wody spływa powoli do wiadra iskra „wielka niemal jak pięść, w kształcie kuli”. Chwilę potem zagrzmiało. Nauczyciel nic nie poczuł. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
 
+Kollina znano w okolicy. W styczniu 1891 roku wolne stowarzyszenie nauczycieli z Czarnego i okolicy wybrało go na przewodniczącego. Należało do niego dwudziestu nauczycieli. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_028_245439/page/n1)
+
 Opisał wszystko i wysłał do pisma o pogodzie. Dziś powiedzielibyśmy, że mógł widzieć piorun kulisty. Naukowcy wciąż nie są zgodni, czym on właściwie jest.
 
 ![List nauczyciela Kollina](assets/iskra1896.webp)
@@ -204,9 +210,13 @@ List do pisma o pogodzie, podpisany w Rzeczenicy 5 sierpnia 1896 roku. [33](h
 
 ### Syn kupca Zandera
 
-Louis Zander, syn żydowskiego kupca, urodził się w Rzeczenicy w grudniu 1865 roku. W 1884 roku zdał egzamin końcowy w [Debrznie](https://adamzorib.github.io/debrzno/), a dwa lata później maturę w Chojnicach. Chciał być lekarzem. [86](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) [87](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n79)
+Louis Zander, syn żydowskiego kupca, urodził się w Rzeczenicy w grudniu 1865 roku. W 1884 roku zdał egzamin końcowy w Debrznie, a dwa lata później maturę w Chojnicach. Chciał być lekarzem. [86](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) [87](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n79)
 
 Z młyna pod wsią wyszli Heliodor i Martin Goerke. Heliodor zdał maturę w 1889 roku i wybrał pracę w banku, Martin dziesięć lat później teologię. [88](https://archive.org/details/kpbc.umk.pl.577_konitz_konigliches_1890_210156/page/n39) [89](https://archive.org/details/kpbc.umk.pl.585_konitz_konigliches_1899_001_211660/page/n40)
+
+### Wyścig na szosie
+
+Wieczorem w trzeci dzień Zielonych Świąt 1898 roku kilku młodych gospodarzy i parobków ścigało się wozami na szosie z Rzeczenicy do Czarnego. Syn chałupnika z Rzeczenicy chciał wyprzedzić innych. Za bardzo zjechał na drugą stronę szosy i potrącił robotnika, który szedł tam pieszo. Robotnik umarł po kilku dniach. Woźnica dostał dziewięć miesięcy więzienia. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_168_259224/page/n1)
 
 ### No, to teraz liczcie
 
@@ -404,6 +414,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1889** — Parobek Becker wyoruje skarb z epoki brązu. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245)
 
+**14 V 1894** — Pożar u Mausolfa i Arendta. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_112_246884/page/n2)
+
 **1 XI 1894** — Powstaje parafia ewangelicka. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
 
 **27 X 1895** — Zapowiedziany wieczór muzyki w nowej sali Gehrkego. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5)
@@ -411,6 +423,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2 XII 1895** — Spis: 2002 mieszkańców. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
 **30 VII 1896** — Kula światła ze szkolnej pompy. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
+
+**31 V 1898** — Wyścig wozów na szosie kończy się śmiercią robotnika. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_168_259224/page/n1)
 
 **3 XI 1898** — Skreślono ośmiu elektorów z Rzeczenicy. Komisja w Berlinie uznała potem, że niesłusznie. [99](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17)
 
@@ -962,6 +976,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [„Der Gesellige”, Grudziądz, nr 249, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5) · DE  
    Wiadomość z powiatu człuchowskiego z 20 października: wieczór muzyki w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+106. [„Der Gesellige”, Grudziądz, nr 112, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_112_246884/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 15 maja: pożar u Mausolfa i Arendta — Odczyt ze skanu · XII 2026
+
+107. [„Der Gesellige”, Grudziądz, nr 28, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_028_245439/page/n1) · DE  
+   Wiadomość z Hammersteinu z 30 stycznia: stowarzyszenie nauczycieli — Odczyt ze skanu · XII 2026
+
+108. [„Der Gesellige”, Grudziądz, nr 168, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_168_259224/page/n1) · DE  
+   Wyrok w sprawie wyścigu na szosie z Rzeczenicy do Czarnego — Odczyt ze skanu · XII 2026
+
+109. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
