@@ -118,7 +118,7 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [94](https://w
 
 ### Obrusy z imionami
 
-W grudniu 1846 roku tkacz Ferdinand Longere ogłosił, że w następnym roku osiądzie w Rzeczenicy. Robił adamaszek, czyli drogą tkaninę ze wzorem widocznym pod światło. Obiecywał obrusy bez szwu, szerokie nawet na trzy łokcie, i serwetki do kompletu. Na życzenie wplatał „imiona, rok i herby”. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838) Ogłoszenie skierował do „wysokiej szlachty”. Czy naprawdę przyjechał i czy ktoś zamówił obrus, nie wiemy.
+W grudniu 1846 roku tkacz Ferdinand Longere ogłosił, że w następnym roku osiądzie w Rzeczenicy. Robił adamaszek, czyli drogą tkaninę ze wzorem widocznym pod światło. Obiecywał obrusy bez szwu, szerokie nawet na trzy łokcie, i serwetki do kompletu. Na życzenie wplatał „imiona, rok i herby”. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838) Ogłoszenie skierował do „wysokiej szlachty”. Najpewniej naprawdę przyjechał, bo w 1898 roku jednym z elektorów z Rzeczenicy był Emil Longere. [99](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) Czy ktoś zamówił obrus, nie wiemy.
 
 ![Tkacz poleca się łaskawej pamięci](assets/tkacz1846.webp)
 
@@ -170,11 +170,21 @@ Po wyborach do Berlina przyszły skargi, że urzędnicy kusili elektorów obietn
 
 Druk pruskiego sejmu. W drugim wierszu „Eickfiehr und Stegers”, czyli Brzezie i Rzeczenica. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
+W 1898 roku wieś wybrała już ośmiu elektorów. Sześciu należało do katolickiej partii Centrum. Na wniosek barona von Zedlitza, który kierował wyborami, unieważniono całą ósemkę. Powód: wieś miała dwa obwody, a zrobiono jedną listę wyborców. [99](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) Mimo to w Chojnicach ogłoszono najpierw 259 głosów dla księdza Gehrta i 253 dla landrata Kerstena. Potem policzono je jeszcze raz i wyszedł remis. Zarządzono nowe głosowanie, ale zabrakło pięciu elektorów, którzy przedtem głosowali na księdza. Skarga mówiła, że poszli, bo myśleli, że to koniec. Baron von Zedlitz twierdził, że uciekli, bo znajomi robili im wyrzuty. Kersten wygrał 258 do 254. [103](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) Zwolennicy księdza napisali skargę do Berlina. W marcu 1899 roku komisja sejmu orzekła jednogłośnie, że powód był błahy, a ośmiu elektorów z Rzeczenicy wybrano ważnie. Bez takich skreśleń, tu i w innych wsiach, wygrałby ksiądz. [99](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) 21 marca sejm unieważnił wybór landrata. W czerwcu Kerstena wybrano jednak znowu. [100](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34)
+
+### Ani na siedząco, ani na stojąco
+
+Od 1 lipca 1888 roku chłopcom przed szesnastymi urodzinami nie wolno było w Rzeczenicy pić wódki w karczmie, „ani na siedząco, ani na stojąco”. Nie wolno im też było palić: w karczmie, na ulicy ani na podwórzu. Groziła za to kara do trzech marek albo areszt. Karczmarz, który na to pozwalał, mógł zapłacić do piętnastu marek. Gazeta z Torunia nazwała przepis „bardzo mądrym”. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_141_153709/page/n2)
+
+![„Bardzo mądry przepis”](assets/u_palenie1888.webp)
+
+Wiadomość z powiatu, 15 czerwca 1888 roku. W drugim wierszu nazwa Stegers, czyli Rzeczenica. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_141_153709/page/n2)
+
 ### Ewangelicy w szkolnych ławkach
 
 Ewangelicy mieli dzwony, ale nie mieli kościoła. Oba odlano ze stali i poświęcono w 1884 roku. Kolejne lata nabożeństwa odbywały się w szkole. Izba mieściła sześćdziesiąt osób, a wiernych z dwóch wsi było osiemset. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
-Zbierano więc pieniądze. Pewna robotnica ledwo zarabiała na życie przędzeniem i robieniem na drutach. Pastor prosił, żeby zatrzymała swój grosz dla siebie. „Nie, panie pastorze”, odpowiedziała, „już wolę w niedzielę nie jeść śniadania”. [34](https://www.digitale-sammlungen.de/de/view/bsb11621671?page=19) W 1899 roku pisano, że „ewangelicy od dziesięciu lat siedzą w szkolnych ławkach”. [35](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) Parafia powstała w 1894 roku, a poświęcenie kościoła zapowiadano na 26 września 1901 roku. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Tego kościoła już nie ma. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+Zbierano więc pieniądze. Pewna robotnica ledwo zarabiała na życie przędzeniem i robieniem na drutach. Pastor prosił, żeby zatrzymała swój grosz dla siebie. „Nie, panie pastorze”, odpowiedziała, „już wolę w niedzielę nie jeść śniadania”. [34](https://www.digitale-sammlungen.de/de/view/bsb11621671?page=19) O pieniądze proszono też daleko stąd. We wrześniu 1896 roku na zjeździe w Dessau mówca opowiedział o karczmarzu z Rzeczenicy, ewangeliku, któremu spłonął dom. Sąsiad katolik nie przyjął go pod dach. Miał powiedzieć, że proboszcz zabronił mieszkać razem z ewangelikami. Mówca widział w tym dowód, że „ludność polska” nienawidzi tu niemieckich ewangelików. [97](https://www.digitale-sammlungen.de/de/view/bsb11810817?page=206) Tymczasem spis z 1910 roku znalazł we wsi tylko czternaście osób mówiących po polsku. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Prawie wszyscy tutejsi katolicy mówili po niemiecku. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) W 1899 roku pisano, że „ewangelicy od dziesięciu lat siedzą w szkolnych ławkach”. [35](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) Parafia powstała w 1894 roku, a poświęcenie kościoła zapowiadano na 26 września 1901 roku. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Tego kościoła już nie ma. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
 Pastorem był w Rzeczenicy Georg Janke. Przyszedł w 1888 roku, jeszcze przed założeniem parafii. Pracował tu także w 1907 roku. [85](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n50)
 
@@ -193,6 +203,14 @@ List do pisma o pogodzie, podpisany w Rzeczenicy 5 sierpnia 1896 roku. [33](h
 Louis Zander, syn żydowskiego kupca, urodził się w Rzeczenicy w grudniu 1865 roku. W 1884 roku zdał egzamin końcowy w [Debrznie](https://adamzorib.github.io/debrzno/), a dwa lata później maturę w Chojnicach. Chciał być lekarzem. [86](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) [87](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n79)
 
 Z młyna pod wsią wyszli Heliodor i Martin Goerke. Heliodor zdał maturę w 1889 roku i wybrał pracę w banku, Martin dziesięć lat później teologię. [88](https://archive.org/details/kpbc.umk.pl.577_konitz_konigliches_1890_210156/page/n39) [89](https://archive.org/details/kpbc.umk.pl.585_konitz_konigliches_1899_001_211660/page/n40)
+
+### No, to teraz liczcie
+
+W grudniu 1900 roku liczono w Prusach drzewa owocowe. Pewien gospodarz z Rzeczenicy od razu nabrał podejrzeń. Uznał, że chodzi o jedno: żeby płacił jeszcze większe podatki. Długo nie myślał. Chwycił siekierę i ściął wszystkie swoje drzewa. „No, to teraz liczcie!”, tak kończy się ta historia w gdańskiej gazecie. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2) Gazeta nazwała go „mądrym człowiekiem ze wsi”. Nazwiska nie podała.
+
+![„So, nun zählt sie!”](assets/u_jablonie1900.webp)
+
+Gazeta z Gdańska o gospodarzu z Rzeczenicy, który ściął wszystkie drzewa owocowe. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2)
 
 ### 28 września 1903 roku
 
@@ -216,15 +234,31 @@ Na wysypisku na wschód od wsi rósł trujący szczwół. [91](https://archive.o
 
 ### Trzystu dziesięciu uczniów
 
-Po pierwszej wojnie światowej wieś została w Niemczech. W 1927 roku działały dwie szkoły. Do katolickiej chodziło 227 dzieci, do ewangelickiej 83. Uczyło ich ośmioro nauczycieli. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+Po pierwszej wojnie światowej wieś została w Niemczech. W 1927 roku działały dwie szkoły. Do katolickiej chodziło 227 dzieci, do ewangelickiej 83. Uczyło ich ośmioro nauczycieli. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) Sześćdziesiąt lat wcześniej, w 1867 roku, do katolickiej szkoły chodziło prawie tyle samo dzieci: 225. Miała wtedy dwie klasy. [101](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9)
 
 ![Dwie szkoły](assets/szk1927.webp)
 
 Wiersz 411 to szkoła katolicka, 412 ewangelicka. W drugiej uczył się też jeden chłopiec żydowski. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
+### Handlarz Hopp
+
+W grudniu 1931 roku, dwadzieścia osiem lat po śmierci Abrahama Levy’ego, w Rzeczenicy znów napadnięto Żyda. Handlarz Hopp miał bardzo dobrą opinię. Jego konkurent, też handlarz, był gorliwym nazistą. Zajmował się bardziej partią niż własnymi sprawami i interes szedł mu coraz gorzej. Zaczął więc na Hoppa donosić i go oczerniać. [95](https://archive.org/details/JudischeEcho)
+
+Pewnego dnia spotkał go samego na ciemnej wiejskiej ulicy. Zatrzymał go w sieni jednego z domów, powiedział „Mam cię, przeklęty Żydzie” i uderzył. Hopp stracił przytomność. Umarł w Berlinie wskutek pobicia. [95](https://archive.org/details/JudischeEcho)
+
+![Wyrok](assets/u_hopp1932.webp)
+
+Początek wiadomości o procesie. Nagłówek mówi: „Kara za śmierć żydowskiego handlarza Hoppa”. [95](https://archive.org/details/JudischeEcho)
+
+18 lipca 1932 roku sąd w Pile skazał sprawcę na trzy lata więzienia. Na rozprawę przyszedł w brunatnej koszuli i ze swastyką. Prokurator nazwał jego czyn „nieniemieckim i nikczemnym”. [95](https://archive.org/details/JudischeEcho) Pół roku później naziści rządzili Niemcami. Imienia Hoppa nie znamy.
+
 ### Wieś na mapie
 
-Mapa z lat trzydziestych pokazuje dwa kościoły po obu stronach stawu, tartak przy drodze do Czarnego, boiska pod lasem i strzelnicę. Na północy powstał szereg jednakowych nowych domów. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) W 1939 roku mieszkało tu 2007 osób. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) Był lekarz, dentysta, dwa hotele, cztery kuźnie, młyn parowy i sklepy. Tak zapamiętał to pierwszy polski urzędnik, który zastał po wojnie to, co zostało. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+Mapa z lat trzydziestych pokazuje dwa kościoły po obu stronach stawu, tartak przy drodze do Czarnego, boiska pod lasem i strzelnicę. Na północy powstał szereg jednakowych nowych domów. [49](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) Najpewniej to te same, które w 1931 roku pokazano na zdjęciu w książce o budowaniu w Prusach. Podpis mówi, że to domy na własność dla robotników rolnych. [102](https://archive.org/details/dbc.wroc.pl.006719/page/n118) W 1939 roku mieszkało tu 2007 osób. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) Był lekarz, dentysta, dwa hotele, cztery kuźnie, młyn parowy i sklepy. Tak zapamiętał to pierwszy polski urzędnik, który zastał po wojnie to, co zostało. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+![Nowe domy](assets/u_domy1931.webp)
+
+Domy robotników rolnych w Rzeczenicy na zdjęciu z książki wydanej w 1931 roku. [102](https://archive.org/details/dbc.wroc.pl.006719/page/n118)
 
 ### Luty 1945 roku
 
@@ -358,6 +392,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1885** — Spis: 1871 mieszkańców. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
 
+**1 VII 1888** — Zakaz picia i palenia dla chłopców przed szesnastką. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_141_153709/page/n2)
+
 **VII 1889** — Parobek Becker wyoruje skarb z epoki brązu. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245)
 
 **1 XI 1894** — Powstaje parafia ewangelicka. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
@@ -365,6 +401,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2 XII 1895** — Spis: 2002 mieszkańców. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
 **30 VII 1896** — Kula światła ze szkolnej pompy. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
+
+**3 XI 1898** — Skreślono ośmiu elektorów z Rzeczenicy. Komisja w Berlinie uznała potem, że niesłusznie. [99](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17)
+
+**XII 1900** — Gospodarz ścina drzewa, żeby ich nie policzono. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2)
 
 **26 IX 1901** — Zapowiedziane poświęcenie kościoła ewangelickiego. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
@@ -375,6 +415,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1910** — Spis: 1932 mieszkańców. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 **1927** — Dwie szkoły i 310 dzieci. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+**XII 1931** — Śmiertelne pobicie żydowskiego handlarza Hoppa. [95](https://archive.org/details/JudischeEcho)
 
 **1939** — 2007 mieszkańców. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
 
@@ -471,6 +513,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Kollin** — nauczyciel
 
 **Abraham Levy** — zecer z Warszawy, ofiara pobicia
+
+**Hopp** — handlarz, śmiertelnie pobity w 1931 roku
 
 **Schülke** — właściciel gospody
 
@@ -873,6 +917,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=37) · DE  
    S. XXXI: „Die Dorfschule zu Stegers”. — Odczyt ze skanu · XII 2026
+
+95. [„Das Jüdische Echo”, Monachium, nr 31, 29 lipca 1932, s. 248](https://archive.org/details/JudischeEcho) · DE  
+   Wyrok sądu w Pile za śmierć żydowskiego handlarza Hoppa, pobitego w Rzeczenicy w grudniu 1931 roku. Plik „Jg. 19, Nr. 31 (1932)”. — Odczyt ze skanu · XII 2026
+
+96. [„Danziger Courier”, 9 grudnia 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2) · DE  
+   Anegdota o liczeniu drzew owocowych w Rzeczenicy. — Odczyt ze skanu · XII 2026
+
+97. [Bericht über die 49. Hauptversammlung des Evangelischen Vereins der Gustav Adolf-Stiftung, Dessau 1896, s. 202](https://www.digitale-sammlungen.de/de/view/bsb11810817?page=206) · DE  
+   Przemowa o ewangelikach w Rzeczenicy i o karczmarzu po pożarze. Tekst stronniczy. — Odczyt ze skanu · XII 2026
+
+98. [„Thorner Presse”, nr 141, 1888, wiadomość z 15 czerwca](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_141_153709/page/n2) · DE  
+   Zakaz palenia i picia dla chłopców poniżej szesnastu lat w Rzeczenicy. — Odczyt ze skanu · XII 2026
+
+99. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2275, 2277 i 2280](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) · DE  
+   Protest po wyborach z 3 listopada 1898 roku i orzeczenie komisji: elektorzy z Rzeczenicy i Koczały wybrani ważnie. Na s. 2277 ich nazwiska. — Odczyt ze skanu · XII 2026
+
+100. [Stenogramy pruskiej Izby Poselskiej, 1899, t. 1, spis posłów, s. XXX](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34) · DE  
+   Landrat Kersten: wybór unieważniony 21 marca 1899 roku, wybrany ponownie 5 czerwca. — Odczyt ze skanu · XII 2026
+
+101. [Obraz katolickich szkół elementarnych…, 1867, s. 68](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9) · PL  
+   Dwuklasowa szkoła katolicka w Stegers, 225 dzieci. — Odczyt ze skanu · XII 2026
+
+102. [Heinrich Hirtsiefer, Heimstättenbau in Preußen, 1931, s. 115](https://archive.org/details/dbc.wroc.pl.006719/page/n118) · DE  
+   Zdjęcie domów na własność dla robotników rolnych w Rzeczenicy. — Odczyt ze skanu · XII 2026
+
+103. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2274–2277 i 2284](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) · DE  
+   Sprawozdanie komisji sejmu: 259 do 253, potem remis, na końcu 258 do 254. Na s. 2284 wyjaśnienia barona von Zedlitza. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
