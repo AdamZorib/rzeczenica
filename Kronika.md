@@ -42,7 +42,7 @@ Dokument w wydaniu Paula Panskego z 1921 roku. Wieś nazywa się w nim jeszc
 
 Osadnicy dostali siedem lat bez opłat. Później od każdej włóki płacili co roku na świętego Marcina pieniądze, korzec owsa i dwie kury, a do tego trzy dni pracowali dla zamku. Cztery włóki dostał kościół. Sołtys służył konno, a z opłat od karczmy, bud i ogrodów zatrzymywał jedną trzecią. Łąki zakon wolał zostawić sobie. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Owies z tej umowy nosił nazwę „vrowenhabir”, czyli niewieści. W zachowanych dokumentach okręgu wymienia się go tylko przy trzech wsiach. To Rzeczenica, Gwieździn i [Przechlewo](https://adamzorib.github.io/przechlewo/). [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Co miał wspólnego z kobietami, opowiada [Kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/), bo Gwieździn dostał swój przywilej tego samego dnia. [56](https://adamzorib.github.io/gwiezdzin/)
+Owies z tej umowy nosił nazwę „vrowenhabir”, czyli niewieści. W zachowanych dokumentach okręgu wymienia się go tylko przy trzech wsiach. To Rzeczenica, Gwieździn i Przechlewo. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Co miał wspólnego z kobietami, opowiada [Kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/), bo Gwieździn dostał swój przywilej tego samego dnia. [56](https://adamzorib.github.io/gwiezdzin/)
 
 ### Jeden młyn dla dwóch wsi
 
@@ -190,6 +190,12 @@ Tuż przed świętem Jom Kipur zatrzymał się w gospodzie Schülkego podróżn
 
 Początek relacji z sądu w Chojnicach. Wydrukowało ją pismo stowarzyszenia, które walczyło z antysemityzmem. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
 
+### Zioła z ulicy
+
+W lipcu 1907 roku w Rzeczenicy zatrzymał się Fritz Römer, nauczyciel z Połczyna. Stąd i z [Międzyborza](https://adamzorib.github.io/miedzyborz/#romer) chodził po państwowych lasach i spisywał rośliny. Obejrzał też wiejską ulicę. Oprócz ziół, które rosły w każdej wsi, zapisał na niej dwadzieścia pięć roślin. Były wśród nich ślaz, mydlnica, wrotycz i trzy gatunki dziewanny. Dwa z nich się skrzyżowały i mieszaniec też trafił na listę. [91](https://archive.org/details/jahresbericht00veregoog/page/n140)
+
+Na wysypisku na wschód od wsi rósł trujący szczwół. [91](https://archive.org/details/jahresbericht00veregoog/page/n140)
+
 ## 1918–1945 · Lekarz, dwa hotele i dwie szkoły
 
 ### Trzystu dziesięciu uczniów
@@ -231,6 +237,12 @@ Jeden z pierwszych osadników przyjechał z ledwo żywym koniem. Inny miał w�
 Zgłosiło się dwudziestu sześciu rolników. Grugiel wysłał po dwóch do każdej krowy. Przyprowadzili je na podwórze sołtysa i tam rozdzielono je tym, którzy mieli większe gospodarstwa. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) Dla niemieckich rodzin były to ostatnie krowy w obejściu.
 
 1 września 1945 roku ruszyła szkoła. Pierwszą nauczycielką była Jadwiga Kłosowa, a uczniów było trzynaścioro. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) W styczniu 1946 roku uruchomiono tartak. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) [72](https://polona.pl/preview/d45a56ea-fbcd-4fd8-b06d-86f0a49bba61)
+
+### Ciężarówka na poboczu
+
+30 kwietnia 1946 roku tuż za Rzeczenicą stanęła zepsuta ciężarówka. Naprawiano ją prawie godzinę. Obok czekali młodzi ludzie z bronią, w różnych mundurach. Przejeżdżał szef człuchowskiego Urzędu Bezpieczeństwa. Wydali mu się podejrzani, ale ich nie sprawdził. W meldunku przyznał, że bał się o życie. [92](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+
+Byli to partyzanci majora Zygmunta Szendzielarza „Łupaszki”. Walczyli z władzą komunistyczną. Rano pod Bobolicami zabrali ciężarówkę dwóm radzieckim żołnierzom. Zaprowadzili ich do pustego domu i tam do nich strzelili. Kierowca zginął, drugi żołnierz był ranny. W Bobolicach wóz szybko przemalowano. Po naprawie pojechali boczną drogą w stronę [Przechlewa](https://adamzorib.github.io/przechlewo/#maj1946). [92](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 ### Wójt w ziemniakach
 
@@ -338,6 +350,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 IX 1903** — Śmiertelne pobicie zecera Abrahama Levy’ego. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
 
+**VII 1907** — Fritz Römer spisuje rośliny z wiejskiej ulicy. [91](https://archive.org/details/jahresbericht00veregoog/page/n140)
+
 **1 XII 1910** — Spis: 1932 mieszkańców. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 **1927** — Dwie szkoły i 310 dzieci. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
@@ -353,6 +367,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 IX 1945** — Rusza polska szkoła, trzynaścioro uczniów. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
 **15 I 1946** — Rusza tartak. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+**30 IV 1946** — Ciężarówka partyzantów psuje się za Rzeczenicą. [92](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
 **jesień 1947** — Napad na posterunek i sklep. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
@@ -439,6 +455,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Schülke** — właściciel gospody
 
 **Max Hahn** — ślusarz, skazany w 1904 roku
+
+**Fritz Römer** — nauczyciel i botanik, 1907 rok
 
 **Jeschke** — biskup pomocniczy
 
@@ -823,6 +841,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [Deutsche und Polen der Provinz Westpreußen im Lichte der Statistik, Berlin, około 1913](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) · DE  
    S. VI: wśród gmin wiejskich Prus Zachodnich powyżej 1000 mieszkańców niemieckojęzyczni katolicy najliczniejsi w Eickfier, 89,45 procent; Königlich Pollnitz 65,03 procent (spis z 1 XII 1910). — Odczyt ze skanu · XII 2026
+
+91. [F. Römer, Bericht über floristische Untersuchungen im Kreise Schlochau im Juli 1907, w: Jahres-Bericht des Preußischen Botanischen Vereins](https://archive.org/details/jahresbericht00veregoog/page/n140) · DE  
+   S. 57: rośliny na ulicy w Stegers i na wysypisku na wschód od wsi. S. 53: badania z Wehnershof i Stegers. — Odczyt ze skanu · XII 2026
+
+92. [Tomasz Łabuszewski, Oddziały partyzanckie 5 Brygady Wileńskiej AK na Pomorzu, Warmii i Mazurach 1945–1947, Instytut Pamięci Narodowej, Warszawa–Jedwabno 2017](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf) · PL  
+   S. 13–15: ciężarówka zdobyta 30 IV 1946 roku i awaria za Rzeczenicą. — Opracowanie historyka · odczyt XII 2026
 
 ## O opracowaniu
 
