@@ -450,6 +450,12 @@ Mapa z lat trzydziestych pokazuje dwa kościoły po obu stronach stawu, tartak 
 
 Domy robotników rolnych w Rzeczenicy na zdjęciu z książki wydanej w 1931 roku. [102](https://archive.org/details/dbc.wroc.pl.006719/page/n118)
 
+### Max, Jenny i Emma
+
+Max Hirsch urodził się w Rzeczenicy 7 grudnia 1865 roku. Jenny Lefevre i Emma Wolff były jego siostrami. Rodzice całej trójki to Wolff Hirsch i Friederike z domu Neumann. Przy obu siostrach lista podaje jako miejsce urodzenia pobliskie [Czarne](https://adamzorib.github.io/czarne/miasto/). Jenny miała się urodzić dzień po Maksie. Byli więc bliźniętami albo jedną z dat zapisano z błędem. [182](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+
+Na starość wszyscy troje mieszkali w Stargardzie. 13 lutego 1940 roku zabrano ich i wywieziono pod Lublin. Trafili do getta w Bełżycach. Max zmarł tam już 28 lutego. Miał 74 lata. Jenny zmarła 8 czerwca 1941 roku, a Emma 4 lipca. [182](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+
 ### Luty 1945 roku
 
 Niemcy przygotowali wieś do obrony i zaminowali podejścia. [75](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Według późniejszego kalendarza walk Armia Czerwona zajęła ją 26 lutego 1945 roku. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Generał Chariton Chudałow, dowódca radzieckiej dywizji, zapamiętał z Rzeczenicy „niewielki domek”. Umieścił w nim sztab i po trzech dobach marszu zebrał tam oficerów na naradę. [75](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) 1 marca toruńska gazeta wymieniła ją wśród zdobytych miejscowości jako Sztegrowy. [52](https://polona.pl/preview/f6c64906-fdb0-4ac2-ba0c-07b8e6fd7a9d) Nazwy Rzeczenica gazeta jeszcze nie używała. Co działo się tego dnia z mieszkańcami, żadne znane nam źródło nie mówi.
@@ -694,6 +700,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1939** — 2007 mieszkańców. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
 
+**13 II 1940** — Max Hirsch, urodzony w Rzeczenicy, i jego dwie siostry wywiezieni ze Stargardu pod Lublin. [182](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+
 **26 II 1945** — Wieś zajmuje Armia Czerwona. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **IV 1945** — Przyjeżdża Jan Grugiel i organizuje urząd gminy. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
@@ -801,6 +809,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Abraham Levy** — zecer z Warszawy, ofiara pobicia
 
 **Hopp** — handlarz, śmiertelnie pobity w 1931 roku
+
+**Max Hirsch, Jenny Lefevre, Emma Wolff** — rodzeństwo wywiezione w 1940 roku pod Lublin, zmarli w getcie w Bełżycach
 
 **Schülke** — właściciel gospody
 
@@ -1464,6 +1474,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 181. [„Die Presse”, Toruń, nr 241, 13 X 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_241_163833/page/n4) · DE  
    Wiadomość z Chojnic z 10 października: życie fabrykanta Dahmsa, którego ojciec mieszka w Rzeczenicy. Przedruk z gazety z Gdańska — Odczyt ze skanu · XII 2026
+
+182. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
+   poz. 404, 543 i 1077: Max Hirsch, Jenny Lefevre i Emma Wolff; spisy zmarłych — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
