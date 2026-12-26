@@ -522,9 +522,17 @@ W 1962 roku kilku chłopaków założyło zespół Melorytm, potem przemianowa
 
 Marian Jaśkiewicz kierował szkołą od 1951 do 1981 roku. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) Po godzinach spisywał dzieje wsi. Powstały dwa tomy „Kroniki Rzeczenicy”: od 1945 do 1970 roku i od 1971 do 2000. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592) Pierwszy ukazał się około 1971 roku, drugi w 2000. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592) Autor zmarł 19 kwietnia 2003 roku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) Z jego pracy korzystał później współautor książki „Dzieje Gminy Rzeczenica” z 2024 roku. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) My do tej pory „Kroniki” nie widzieliśmy.
 
+### Piosenki puszczane wstecz
+
+Rzewnica to osada, która należy do Rzeczenicy. Miała popularny ośrodek wypoczynkowy. [177](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) W sierpniu 2001 roku gazeta opisała tamtejszy niedzielny festyn. Urządzano go trzeci rok, razem z Radiem Reja. Dzieci szukały reklamówki ze słodyczami i znalazły ją „w rekordowym tempie”. W konkursie muzycznym trzeba było rozpoznać piosenki, także puszczane wstecz. Zwycięzcę wyłoniono dopiero po sześciu seriach dogrywki. Był to wczasowicz ze Świnoujścia. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
+
+Przez pewien czas Rzewnicy urzędowo nie było. Kiedy ludzie chcieli tam zamieszkać i potrzebowali adresu, dołączono ją do Rzeczenicy jako osadę. [177](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) Więcej o tym, o obozach, działkach i planach rozbudowy ośrodka pisze [kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/#rzewnica).
+
 ### Panie czekają na pożar
 
 Na przełomie sierpnia i września 2002 roku w straży pożarnej powstała drużyna kobiet. Gazeta dała tytuł: „Panie czekają na pożar”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Jesienią jednostka miała 59 czynnych strażaków. Rok wcześniej pomagali podczas powodzi w Gdańsku. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67437)
+
+W sierpniu 2005 roku gazeta opisała zawody strażaków z całej gminy. Wygrali strażacy z Rzeczenicy. Jedyna drużyna kobiet też była stąd, a pomagała jej jedna łodzianka. Zdobyła tyle samo punktów co strażacy z [Gwieździna](https://adamzorib.github.io/gwiezdzin/). [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) Jesienią strażacy z Rzeczenicy wygrali też zawody powiatu, pierwszy raz od kilkudziesięciu lat. Przyjechali na nie prosto z pożaru stodoły, który gasili całą noc. [179](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
 
 ### Kurs funta
 
@@ -702,9 +710,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 IX 1973** — W lasach nadleśnictwa pada rekordowy jeleń. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72773)
 
+**VIII 2001** — Gazeta o festynie w Rzewnicy i piosenkach puszczanych wstecz. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
+
 **IX 2002** — Kobieca drużyna strażacka. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
 **II 2005** — Właściciel tartaku ogłasza upadłość, zagrożonych jest 217 miejsc pracy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771)
+
+**VIII 2005** — Gazeta: strażacy z Rzeczenicy wygrywają zawody gminy. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949)
 
 **25 III 2026** — Uroczysta sesja na 650 lat i kapsuła czasu. [46](https://weekendfm.pl/?n=125148&slug=rzeczenica-gwiezdzin-i-olszanowo-swietuja-650-lecie-obchody-zainaugurowaa-uroczysta-sesja-foto)
 
@@ -1418,6 +1430,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 175. [Głos Koszaliński, 7 X 1972, nr 281 (6402)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72023) · PL  
    S. 6–7: reportaż o domu kultury w Rzeczenicy: teatr „Socjodrama”, andrzejki, zespoły, amfiteatr. — Tekst rozpoznany maszynowo · XII 2026
+
+176. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 VIII 2001, nr 33 (146)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605) · PL  
+   S. 2: festyn z Radiem Reja w ośrodku w Rzewnicy, konkurs muzyczny „Złota Piątka”. — Tekst rozpoznany maszynowo · XII 2026
+
+177. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) · PL  
+   S. 3: wójt Lech Jabłoński o Rzewnicy, której nie było w spisie miejscowości. — Tekst rozpoznany maszynowo · XII 2026
+
+178. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 VIII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) · PL  
+   S. 6: gminne zawody straży ochotniczych w Rzewnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+179. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) · PL  
+   S. 9: straż z Rzeczenicy wygrywa zawody powiatowe. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
