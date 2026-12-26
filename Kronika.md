@@ -126,7 +126,19 @@ Ogłoszenie Ferdinanda Longere. W szóstym wierszu obietnica: „wetkane imiona
 
 ### Dyliżans zamiast kolei
 
-Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez [Biały Bór](https://adamzorib.github.io/bialy-bor/) do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404) W 1898 roku z poczty można już było także zadzwonić, na przykład do Człuchowa albo [Debrzna](https://adamzorib.github.io/debrzno/). Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez Biały Bór do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404) W 1898 roku z poczty można już było także zadzwonić, na przykład do Człuchowa albo [Debrzna](https://adamzorib.github.io/debrzno/). Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
+### Krowa albo chociaż koza
+
+W listopadzie 1851 roku berlińska gazeta wydrukowała list Neumanna, urzędnika z [Białego Boru](https://adamzorib.github.io/bialy-bor/). Zbierał w nim pieniądze dla wdowy po krawcu Semrau z Rzeczenicy. Pisał, że kobieta od czternastu lat leży sparaliżowana. Rusza tylko głową i dwoma palcami lewej ręki. Karmi ją córka, która zarabia na życie przędzeniem i prostymi robotami ręcznymi, półtora do dwóch srebrnych groszy dziennie. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H6RD4JSKEYHAJUVNTRFMOAIXOIISUPSP?issuepage=4)
+
+![Do szlachetnych ludzi](assets/u_wdowa1851.webp)
+
+Początek prośby o pomoc dla wdowy Semrau. „Im Dorfe Stegers” znaczy „we wsi Rzeczenica”. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H6RD4JSKEYHAJUVNTRFMOAIXOIISUPSP?issuepage=4)
+
+Matka marzyła o krowie albo kozie, bo brakowało jej mleka. Córka latami na to odkładała. Potem sama zachorowała na półtora roku i oszczędności przepadły. Gmina dawała chorej pięć srebrnych groszy miesięcznie. Neumann prosił czytelników o krowę albo chociaż o kozę. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H6RD4JSKEYHAJUVNTRFMOAIXOIISUPSP?issuepage=4)
+
+Na początku grudnia redakcja podała wynik: 187 talarów. Pieniądze wysłano Neumannowi. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KYNDAZHY7TT4OH6DKHIP2FEMM7CYHPE4?issuepage=4) W styczniu doszło jeszcze pięć rubli w banknotach. List miał stempel „Groyec”, więc przyszedł najpewniej z Grójca pod Warszawą. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YLKB3FHEV53IEJKOAPQCQFH5KXVDG2G6?issuepage=4) Gazeta nie podaje powiatu, ale Neumann pracował w Białym Borze, więc chodzi o naszą wieś. Czy w oborze stanęła krowa, nie wiemy.
 
 ### Siedemnaście osób ze 168
 
@@ -181,6 +193,16 @@ Po wyborach do Berlina przyszły skargi, że urzędnicy kusili elektorów obietn
 Druk pruskiego sejmu. W drugim wierszu „Eickfiehr und Stegers”, czyli Brzezie i Rzeczenica. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
 W 1898 roku wieś wybrała już ośmiu elektorów. Sześciu należało do katolickiej partii Centrum. Na wniosek barona von Zedlitza, który kierował wyborami, unieważniono całą ósemkę. Powód: wieś miała dwa obwody, a zrobiono jedną listę wyborców. [99](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) Mimo to w Chojnicach ogłoszono najpierw 259 głosów dla księdza Gehrta i 253 dla landrata Kerstena. Potem policzono je jeszcze raz i wyszedł remis. Zarządzono nowe głosowanie, ale zabrakło pięciu elektorów, którzy przedtem głosowali na księdza. Skarga mówiła, że poszli, bo myśleli, że to koniec. Baron von Zedlitz twierdził, że uciekli, bo znajomi robili im wyrzuty. Kersten wygrał 258 do 254. [103](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) Zwolennicy księdza napisali skargę do Berlina. W marcu 1899 roku komisja sejmu orzekła jednogłośnie, że powód był błahy, a ośmiu elektorów z Rzeczenicy wybrano ważnie. Bez takich skreśleń, tu i w innych wsiach, wygrałby ksiądz. [99](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) 21 marca sejm unieważnił wybór landrata. W czerwcu Kerstena wybrano jednak znowu. [100](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34)
+
+### Dwie prośby do obcych
+
+28 maja 1878 roku ogień w trzy godziny zniszczył w Rzeczenicy dwanaście domów i jedenaście stajni. Bez dachu zostały 24 rodziny, około stu osób. Byli to głównie biedni ludzie. Jedni nie mieli ubezpieczenia, inni mieli bardzo niskie. O pomoc poprosili w gazetach z Berlina i Królewca landrat, proboszcz Fiebag z [Gwieździna](https://adamzorib.github.io/gwiezdzin/) i naczelnik okręgu Penzhorn z Rzeczenicy. Przyjmowali pieniądze, jedzenie i ubrania. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JIUKOD3NLEOKG6IZZEG4AEV4N3PDO7SW?issuepage=7) [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KD5YMEEO5N63LSTMTKX5GUCPFRNOWS67?issuepage=3)
+
+Sześć lat później Penzhorn znowu zbierał datki. 19 maja i 9 czerwca 1884 roku grad i wichura zniszczyły całe żyto we wsi i w okolicy. Przewróciły się dwie stodoły. Szkodę liczono na co najmniej 30 tysięcy marek. Dotknęła 97 osób, prawie samych biednych. Nie byli ubezpieczeni od gradu, bo nie było ich na to stać. Tak napisali urzędnicy i duchowni, którzy podpisali prośbę. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XMB5RBBRKEKTKW7KIKYYZL7VO6JPNOX3?issuepage=3) Ile zebrano za pierwszym i za drugim razem, nie wiemy.
+
+![Grad i wichura](assets/u_grad1884.webp)
+
+Prośba o pomoc w gazecie z Królewca. Datki zbierał Penzhorn z Rzeczenicy. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XMB5RBBRKEKTKW7KIKYYZL7VO6JPNOX3?issuepage=3)
 
 ### Ani na siedząco, ani na stojąco
 
@@ -302,13 +324,31 @@ We wsi była także królewska kasa leśna. Kto na przykład w lutym 1897 roku
 
 W 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici oskarżyli o to Żydów, bez żadnego dowodu. W Rzeczenicy też nękano wtedy żydowskich sąsiadów. [37](https://www.digitale-sammlungen.de/de/view/bsb12059645?page=71) W 1895 roku mieszkało ich we wsi 25, w 1905 roku dziewięcioro, w 1910 już tylko troje. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
-Tuż przed świętem Jom Kipur zatrzymał się w gospodzie Schülkego podróżny. Nazywał się Abraham Levy, w gazetach także Berthold. Był zecerem, czyli układał czcionki w drukarni. Miał 58 lat, urodził się w Warszawie. Podpici goście zaczęli z niego drwić i wypytywać o Chojnice. Potem rzucili się na niego. Wrócił do pokoju i w nocy zmarł od pobicia. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326) Datę 28 września podał sąd. Pierwsze gazety pisały o nocy dwa, trzy dni późniejszej. [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326)
+Tuż przed świętem Jom Kipur zatrzymał się w gospodzie Schülkego podróżny. Nazywał się Abraham Levy, w gazetach także Berthold. Był zecerem, czyli układał czcionki w drukarni. Miał 58 lat, urodził się w Warszawie. Podpici goście zaczęli z niego drwić i wypytywać o Chojnice. Potem rzucili się na niego. Wrócił do pokoju i zmarł od pobicia. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326) Datę 28 września podał sąd. Pierwsze gazety pisały o nocy dwa, trzy dni późniejszej. [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326)
 
-13 stycznia 1904 roku sąd w Chojnicach skazał ślusarza Maxa Hahna na rok więzienia. Drugiego oskarżonego, stróża nocnego, uniewinnił. Jedynego Żyda wśród wylosowanych przysięgłych odrzuciła obrona. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Gdzie pochowano Levy’ego, nie wiemy. Warto, żeby chociaż w tej kronice miał swoje miejsce.
+18 stycznia 1904 roku sąd w Chojnicach skazał ślusarza Maxa Hahna na rok więzienia za pobicie. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6) Drugiego oskarżonego, stróża nocnego, uniewinnił. Jedynego Żyda wśród wylosowanych przysięgłych odrzuciła obrona. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Gdzie pochowano Levy’ego, nie wiemy. Warto, żeby chociaż w tej kronice miał swoje miejsce.
 
 ![Sprawozdanie z procesu](assets/proces1904.webp)
 
-Początek relacji z sądu w Chojnicach. Wydrukowało ją pismo stowarzyszenia, które walczyło z antysemityzmem. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
+Początek relacji z sądu w Chojnicach. Wydrukowało ją pismo stowarzyszenia, które walczyło z antysemityzmem. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) W druku stoi 13 stycznia, ale dzienniki podały 18. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6)
+
+### Co gazety zrobiły ze śmierci Levy’ego
+
+Antysemici mieli wtedy w powiecie własnego posła, Otto Böcklera, i własną gazetę w Berlinie. Już w lutym 1900 roku ich mówcy przyjechali do Rzeczenicy na zebranie w gospodzie Reisenera. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSCQXRJ3PA7CMDHFBO2CU2RFFZVXBIPR?issuepage=7) Po śmierci Abrahama Levy’ego ta sama gazeta pisała o „Judenkrawall”, czyli o zamieszkach przeciw Żydom. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LYVWZVJH5G6LXAE332BR4T7XPI7M3A5S?issuepage=1) Zamieszek nie było. Pobito jednego podróżnego i ten człowiek umarł.
+
+Böckler napisał, że w opis pobicia trudno mu uwierzyć. Winą obarczał Żydów, którzy mieli „prowokować”. Obwiniał więc tych, których napadano. Przy okazji skarżył się, że przed wyborami nie dostał w Rzeczenicy sali. Przyznał też, że miał tu mało głosów. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LYVWZVJH5G6LXAE332BR4T7XPI7M3A5S?issuepage=1) Kilka dni później gazeta poszła dalej i wydrukowała zdanie: „winę ponoszą Żydzi”. To było kłamstwo. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2WVKY3ZVNBOURYY55QEEDL7ASHUKK4CK?issuepage=3) Odpowiedziała jej gazeta socjaldemokratów. Jej artykuł miał tytuł „Antysemickie usprawiedliwianie mordu”. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NEEWXOP6DPHH5U4DHM3TNEWCOTPEXKN?issuepage=2) Na zjeździe partii Böckler mówił jeszcze o „kłamstwach żydowskiej prasy”. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XA5E5OWTOXLJQIN6CQRLZBX3XLKJ7L24?issuepage=1) Trzy miesiące później sąd potwierdził, że Levy’ego pobito. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6)
+
+Więcej wiadomo z procesu w Chojnicach. 18 stycznia 1904 roku przyszło na salę dużo ludzi. Oskarżony Hahn przyznał, że szarpał Levy’ego i pytał, czy Żydom potrzebna jest krew chrześcijan i dlaczego zabili Wintera. Powtarzał więc to samo kłamstwo, które od trzech lat drukowały gazety antysemitów. Przyznał także, że bił go kijem. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6)
+
+Rano gospodarz zajrzał do pokoju. Levy leżał i nie odpowiadał. Goście poradzili, żeby go zostawić, a gospodarz uznał, że jest zmęczony. Wieczorem, około dziewiątej, przyszedł znowu i znalazł go martwego. Ten sam gospodarz zeznał, że Hahn był znany jako zawzięty antysemita. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JT3Z5VIPPO2EJZHI5OMYIWGZJAOQPPJC?issuepage=4)
+
+Lekarze powiedzieli w sądzie, że Levy umarł od pobicia. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Przysięgli uznali, że Hahn pobił go niebezpiecznym narzędziem. Na pytanie, czy pobicie było przyczyną śmierci, odpowiedzieli jednak „nie”. Prokurator żądał półtora roku więzienia. Sąd dał rok. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JT3Z5VIPPO2EJZHI5OMYIWGZJAOQPPJC?issuepage=4)
+
+Oskarżeni mówili, że Levy obraził ich wiarę. On sam nie mógł już na to odpowiedzieć. Jeden z obrońców, adwokat Gebauer, kierował w Chojnicach komitetem, który powstał po śmierci Wintera. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6) To on odrzucił jedynego Żyda wylosowanego na przysięgłego. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Stróż nocny zaprzeczał, że bił. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6) Inna relacja mówi, że przyznał się do kilku uderzeń. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Przysięgli uznali, że nie jest winny. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6)
+
+### Gałązki za dziesięć fenigów
+
+Wiosną 1905 roku kilka niemieckich gazet napisało o starym gospodarzu z Rzeczenicy. Miał 72 lata i żył już na dożywociu. Wziął z lasu gałązki sosnowe warte dziesięć fenigów. Sąd w Chojnicach skazał go za to na trzy miesiące więzienia. Mężczyzna był już wcześniej karany za kradzież, a prawo nie pozwalało wtedy na niższą karę. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G36AUWGYZ6Z7FNKZW7UAN2NNYEIFPPCL?issuepage=2) Jedna z gazet dała tej wiadomości tytuł „Niech żyje sprawiedliwość!”. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CECYDRNNN5UD4KNU6XBKG7SVJ5STJXDK?issuepage=6)
 
 ### Poczta w śniegu
 
@@ -319,6 +359,12 @@ Pod koniec lutego 1907 roku przyszła śnieżyca. Poczta jadąca do Rzeczenicy 
 W lipcu 1907 roku w Rzeczenicy zatrzymał się Fritz Römer, nauczyciel z Połczyna. Stąd i z [Międzyborza](https://adamzorib.github.io/miedzyborz/#romer) chodził po państwowych lasach i spisywał rośliny. Obejrzał też wiejską ulicę. Oprócz ziół, które rosły w każdej wsi, zapisał na niej dwadzieścia pięć roślin. Były wśród nich ślaz, mydlnica, wrotycz i trzy gatunki dziewanny. Dwa z nich się skrzyżowały i mieszaniec też trafił na listę. [91](https://archive.org/details/jahresbericht00veregoog/page/n140)
 
 Na wysypisku na wschód od wsi rósł trujący szczwół. [91](https://archive.org/details/jahresbericht00veregoog/page/n140)
+
+### Listy pastora Lüpkego
+
+Pastor Hans Lüpke prosił o pomoc dla parafian czytelników ewangelickiej gazety z Berlina. W marcu 1910 roku zbierał dla dwóch rodzin robotników, które straciły w pożarze wszystko. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SP274KMF2CUGQ7MXJOYZCHXI7XV3YS2H?issuepage=4) W grudniu 1912 roku pisał o biednej, 71-letniej wdowie. [154](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5MWVRCXC2YAOV3CTANICDJ7Q62XYH2Z3?issuepage=6) Po czterech tygodniach podziękował i wydrukował listę wpłat. Największa miała pięć marek, najmniejsza pięćdziesiąt fenigów. [155](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AHUXPIFPY7TJ75L3TOMOWO7BYB2OZJLA?issuepage=4) W maju 1917 roku zbierał dla czterech małych gospodarzy. Ogień zabrał im domy, stodoły i ziarno na siew. Bydło udało się w większości uratować. [156](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JRVNXOPACDHS7IWV536ZA6O3XBEEPY7?issuepage=4) Parafia obejmowała kilka wsi, więc nie wiemy, czy paliło się w samej Rzeczenicy.
+
+W marcu 1918 roku podano, że Lüpke odchodzi do innej parafii. [157](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LND35773KXDPBYV43GFS4JVMRALCNFWG?issuepage=5) Następcy szukano jeszcze jesienią. Ogłoszenie zachwalało całkiem nową plebanię. Parafia miała trzy kościoły i 1500 wiernych. Przyjęłaby nawet emeryta albo misjonarza. [158](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZKZX6XCMR3BK7IPSQQVKRBXFFVMAR6Y7?issuepage=4)
 
 ### Auto po chorego świadka
 
@@ -340,6 +386,12 @@ Paul Trabandt trafił na listy pięć razy, zawsze jako ranny. Cztery razy, od k
 
 ## 1918–1945 · Lekarz, dwa hotele i dwie szkoły
 
+### Spółdzielnia „Alamantho”
+
+W maju 1920 roku sąd w [Czarnem](https://adamzorib.github.io/czarne/) wpisał do rejestru spółdzielnię z Rzeczenicy o dziwnej nazwie „Alamantho”. To skrót niemieckich słów, które znaczą „wspólnota pracy, ziomkowie, Toruń”. Spółdzielnia przyjmowała wszelkie roboty na wspólny rachunek. Udział kosztował tysiąc marek. W zarządzie byli rolnik, magazynier i kupiec. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B5ZMODFDIJ5EMJ7FEOG5OHEWY2EBKON3?issuepage=35) Toruń kilka miesięcy wcześniej wrócił do Polski. Założyciele to więc najpewniej Niemcy, którzy stamtąd wyjechali. Rejestr tego nie mówi.
+
+We wsi działała też spółdzielnia spożywców. Na jej udziałach widać, jak pieniądz tracił wartość. Wiosną 1922 roku udział kosztował 300 marek. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WMZ646SJQMRDY6NWNTNNGXFHSV23KYA3?issuepage=31) W kwietniu 1923 roku podniesiono go z dwóch na trzydzieści tysięcy. [161](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JW2UVAHZ4NYXESHLXAXIZOJRJXSA3U7?issuepage=39) We wrześniu z pięciu na trzydzieści milionów. [162](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FP6OCCZDPSSHQQQMAOWVYJAR2FPEUCBD?issuepage=36) Spółdzielnię wykreślono z rejestru w listopadzie 1929 roku. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSXQYKTQVTTKHZMJ44FPN4Z7KM5YJ7J5?issuepage=18)
+
 ### Trzystu dziesięciu uczniów
 
 Po pierwszej wojnie światowej wieś została w Niemczech. W 1927 roku działały dwie szkoły. Do katolickiej chodziło 227 dzieci, do ewangelickiej 83. Uczyło ich ośmioro nauczycieli. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) Sześćdziesiąt lat wcześniej, w 1867 roku, do katolickiej szkoły chodziło prawie tyle samo dzieci: 225. Miała wtedy dwie klasy. [101](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9)
@@ -347,6 +399,14 @@ Po pierwszej wojnie światowej wieś została w Niemczech. W 1927 roku dział
 ![Dwie szkoły](assets/szk1927.webp)
 
 Wiersz 411 to szkoła katolicka, 412 ewangelicka. W drugiej uczył się też jeden chłopiec żydowski. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+### Kartofle, których nikt nie chciał
+
+W lutym 1930 roku gazeta z Westfalii wydrukowała wspomnienie z wakacji w Rzeczenicy. Autor podpisał się Marquardt. Przyjechał na początku sierpnia, najpewniej 1929 roku, do krewnych. Byli to Niemcy, którzy wyjechali z Polski i zostali tu rolnikami. Spędził u nich prawie całe wakacje. Naliczył około dwóch tysięcy mieszkańców, kilka gospód, sklepy, szkoły, dwa kościoły, lekarza i dentystę. [165](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KVTGIIBIMSALSJ73QRWQPADCQTVEPTKK?issuepage=5)
+
+Zapamiętał przede wszystkim kłopoty małych gospodarzy. Jesienią 1928 roku kartofle obrodziły, ale nikt nie kupował ich nawet po dwie marki za cetnar. Wiosną nie chciano ich i po osiemdziesiąt fenigów. Większość zjadło bydło. Rolnik z sąsiedniej gminy wysłał dwa wagony kartofli do Saksonii. Na miejscu ich nie przyjęto i poszły na licytację. Po odjęciu kosztów zostało mu trzydzieści fenigów za cetnar. [165](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KVTGIIBIMSALSJ73QRWQPADCQTVEPTKK?issuepage=5)
+
+Latem 1929 roku nad jeziorem koło wsi znaleziono balonik z Zagłębia Ruhry. Wypuściła go Anni Junghenn na święcie dzieci, które urządził Czerwony Krzyż. Ze wszystkich baloników ten poleciał najdalej. [164](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4NE3HFIGMD2MOG4JQMWQUIJWBZ5XC24C?issuepage=13)
 
 ### Handlarz Hopp
 
@@ -359,6 +419,14 @@ Pewnego dnia spotkał go samego na ciemnej wiejskiej ulicy. Zatrzymał go w sie
 Początek wiadomości o procesie. Nagłówek mówi: „Kara za śmierć żydowskiego handlarza Hoppa”. [95](https://archive.org/details/JudischeEcho)
 
 18 lipca 1932 roku sąd w Pile skazał sprawcę na trzy lata więzienia. Na rozprawę przyszedł w brunatnej koszuli i ze swastyką. Prokurator nazwał jego czyn „nieniemieckim i nikczemnym”. [95](https://archive.org/details/JudischeEcho) Pół roku później naziści rządzili Niemcami. Imienia Hoppa nie znamy.
+
+Mało brakowało, a procesu by nie było. Napad zdarzył się w nocy z 7 na 8 grudnia 1931 roku. Już 16 grudnia prokuratura w Pile odpisała, że nie wniesie oskarżenia, bo „brak interesu publicznego”. Hopp żył jeszcze dwa miesiące i umarł w połowie lutego. W sprawę włączyła się organizacja z Berlina, która przyjmowała skargi na urzędników. Wtedy wyższy prokurator przyznał, że odmowa była nierzetelna i w żaden sposób nie do przyjęcia. [166](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GE6MN36OOB7Z7MD3KJPF7UQE6T2EIJYB?issuepage=2)
+
+Inna gazeta napisała, że o ukaranie sprawcy prosiła wdowa po Hoppie i że odmówiono jej w Człuchowie. Śledztwo ruszyło, kiedy zaczęła o tym pisać prasa. Obrońca, nazista ze Złotowa, chciał z pobicia zrobić sprawę polityczną. Gazeta domyślała się, że chodziło mu o amnestię. Sąd się na to nie zgodził. [167](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KK3CJQ3ZRL3C2SIZZSI4S7II3UG4EX6Y?issuepage=2) Obie gazety były po stronie socjaldemokratów i walczyły z nazistami.
+
+### Dziewiętnaście budynków
+
+W środę, 15 czerwca 1932 roku, zapaliło się na podwórzu murarza Michela. Wiał silny wiatr. Po krótkim czasie płonęło dziewiętnaście budynków. Przepadły sprzęty i zwierzęta. Szkodę liczono na około sto tysięcy marek. Pogorzelcy nie mieli ubezpieczenia albo mieli bardzo niskie. Przyczyny nie znano. [168](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IN5HWCP2LZHRJTSDTXR6GP2LG43NWAAM?issuepage=9)
 
 ### Wieś na mapie
 
@@ -488,6 +556,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1851** — Rusza poczta z Miastka do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380)
 
+**XI 1851** — Zbiórka na krowę dla sparaliżowanej wdowy Semrau. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H6RD4JSKEYHAJUVNTRFMOAIXOIISUPSP?issuepage=4)
+
 **koniec 1861** — Siedemnaście osób ze wsi należy do zboru baptystów w Czarnem. [118](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
 
 **8 III 1863** — Śmierć siedmioletniego Hermanna Gansena. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764)
@@ -502,7 +572,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 IX 1876** — Poświęcenie kościoła katolickiego. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
+**28 V 1878** — Pożar dwunastu domów. Około stu osób bez dachu. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JIUKOD3NLEOKG6IZZEG4AEV4N3PDO7SW?issuepage=7)
+
 **16 VIII 1878** — Telegraf. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404)
+
+**9 VI 1884** — Drugi grad w ciągu trzech tygodni. Przepada całe żyto. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XMB5RBBRKEKTKW7KIKYYZL7VO6JPNOX3?issuepage=3)
 
 **22 VI 1884** — Poświęcenie dwóch dzwonów ewangelickich. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
@@ -548,9 +622,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 IX 1903** — Śmiertelne pobicie zecera Abrahama Levy’ego. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
 
+**18 I 1904** — Proces w Chojnicach. Max Hahn dostaje rok więzienia za pobicie Levy’ego. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6)
+
+**III 1905** — Trzy miesiące więzienia za gałązki warte dziesięć fenigów. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G36AUWGYZ6Z7FNKZW7UAN2NNYEIFPPCL?issuepage=2)
+
 **II 1907** — Poczta do Rzeczenicy utknęła w śniegu. [104](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599150/page/n1)
 
 **VII 1907** — Fritz Römer spisuje rośliny z wiejskiej ulicy. [91](https://archive.org/details/jahresbericht00veregoog/page/n140)
+
+**III 1910** — Pastor Lüpke zbiera pieniądze dla dwóch rodzin po pożarze. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SP274KMF2CUGQ7MXJOYZCHXI7XV3YS2H?issuepage=4)
 
 **1 XII 1910** — Spis: 1932 mieszkańców. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
@@ -558,9 +638,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 51 nazwiskach słowo „nie żyje”. [116](https://doi.org/10.5281/zenodo.18330751)
 
+**V 1920** — W rejestrze sądu pojawia się spółdzielnia „Alamantho”. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B5ZMODFDIJ5EMJ7FEOG5OHEWY2EBKON3?issuepage=35)
+
+**24 IX 1923** — Udział w spółdzielni spożywców rośnie do trzydziestu milionów marek. [162](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FP6OCCZDPSSHQQQMAOWVYJAR2FPEUCBD?issuepage=36)
+
 **1927** — Dwie szkoły i 310 dzieci. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
+**lato 1929** — Koło wsi ląduje balonik z Zagłębia Ruhry. [164](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4NE3HFIGMD2MOG4JQMWQUIJWBZ5XC24C?issuepage=13)
+
 **XII 1931** — Śmiertelne pobicie żydowskiego handlarza Hoppa. [95](https://archive.org/details/JudischeEcho)
+
+**15 VI 1932** — Pożar dziewiętnastu budynków. [168](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IN5HWCP2LZHRJTSDTXR6GP2LG43NWAAM?issuepage=9)
 
 **1939** — 2007 mieszkańców. [42](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
 
@@ -897,7 +985,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Obrazy 326, 332, 339: śmierć zecera Levy’ego 28 IX 1903. — Tekst rozpoznany maszynowo · XII 2026
 
 39. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, r. 14, 1904](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) · DE  
-   Obrazy 27–28: proces w Chojnicach 13 I 1904. — Odczyt ze skanu · XII 2026
+   Obrazy 27–28: proces w Chojnicach w styczniu 1904 roku. Pismo drukuje datę 13 stycznia, dzienniki podają 18 stycznia. — Odczyt ze skanu · XII 2026
 
 40. [Gemeindelexikon für das Königreich Preußen, z. II, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
    S. 114–115, poz. 80: 1764 mieszkańców, wyznania i język, cztery przysiółki. — Odczyt ze skanu · XII 2026
@@ -1192,6 +1280,99 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 137. [„Der Gesellige”, Grudziądz, nr 156, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_156_245898/page/n4) · DE  
    Wiadomość z 5 lipca: narada nauczycieli w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+138. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 12 XI 1851](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H6RD4JSKEYHAJUVNTRFMOAIXOIISUPSP?issuepage=4) · DE  
+   S. 4: prośba Neumanna z Białego Boru o pomoc dla wdowy Semrau z Rzeczenicy — Odczyt ze skanu · XII 2026
+
+139. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 5 XII 1851](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KYNDAZHY7TT4OH6DKHIP2FEMM7CYHPE4?issuepage=4) · DE  
+   S. 4: suma zebranych datków dla wdowy Semrau — Odczyt ze skanu · XII 2026
+
+140. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 7 I 1852](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YLKB3FHEV53IEJKOAPQCQFH5KXVDG2G6?issuepage=4) · DE  
+   S. 4: pięć srebrnych rubli dla wdowy Semrau — Odczyt ze skanu · XII 2026
+
+141. [National-Zeitung, 18 VI 1878](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JIUKOD3NLEOKG6IZZEG4AEV4N3PDO7SW?issuepage=7) · DE  
+   S. 7: prośba o pomoc dla pogorzelców z Rzeczenicy, podpisana 5 czerwca 1878 roku — Odczyt ze skanu · XII 2026
+
+142. [Königsberger Hartungsche Zeitung, 16 VI 1878](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KD5YMEEO5N63LSTMTKX5GUCPFRNOWS67?issuepage=3) · DE  
+   S. 3: ta sama prośba o pomoc dla pogorzelców z Rzeczenicy — Odczyt ze skanu · XII 2026
+
+143. [Königsberger Hartungsche Zeitung, 8 VII 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XMB5RBBRKEKTKW7KIKYYZL7VO6JPNOX3?issuepage=3) · DE  
+   S. 3: prośba o pomoc po gradzie i wichurze w Rzeczenicy, podpisana 14 czerwca 1884 roku — Odczyt ze skanu · XII 2026
+
+144. [Staatsbürger-Zeitung, 9 II 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSCQXRJ3PA7CMDHFBO2CU2RFFZVXBIPR?issuepage=7) · DE  
+   S. 7: wiadomość z 6 lutego o zebraniu antysemitów w Rzeczenicy. Gazeta należała do antysemitów — Odczyt ze skanu · XII 2026
+
+145. [Staatsbürger-Zeitung, 9 X 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LYVWZVJH5G6LXAE332BR4T7XPI7M3A5S?issuepage=1) · DE  
+   S. 1: „Ein Judenkrawall im Kreise Schlochau”, list posła Böcklera. Gazeta należała do antysemitów — Odczyt ze skanu · XII 2026
+
+146. [Staatsbürger-Zeitung, 13 X 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2WVKY3ZVNBOURYY55QEEDL7ASHUKK4CK?issuepage=3) · DE  
+   S. 3: „Judenkrawall in Stegers”. Gazeta antysemitów obwinia zabitego i Żydów — Odczyt ze skanu · XII 2026
+
+147. [Vorwärts, 15 X 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NEEWXOP6DPHH5U4DHM3TNEWCOTPEXKN?issuepage=2) · DE  
+   S. 2: „Antisemitische Mordentschuldigung”, odpowiedź gazety socjaldemokratów — Odczyt ze skanu · XII 2026
+
+148. [Staatsbürger-Zeitung, 20 X 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XA5E5OWTOXLJQIN6CQRLZBX3XLKJ7L24?issuepage=1) · DE  
+   S. 1: przemówienie posła Böcklera na zjeździe partii antysemitów — Odczyt ze skanu · XII 2026
+
+149. [Berliner Tageblatt, 19 I 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6) · DE  
+   S. 6: wyrok i sprawozdanie z procesu w Chojnicach 18 stycznia 1904 roku — Odczyt ze skanu · XII 2026
+
+150. [Dortmunder Zeitung, 20 I 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JT3Z5VIPPO2EJZHI5OMYIWGZJAOQPPJC?issuepage=4) · DE  
+   S. 4: dalszy ciąg procesu: zeznania gospodarza Schülkego, pytania do przysięgłych i wyrok — Odczyt ze skanu · XII 2026
+
+151. [Berliner Morgen-Zeitung, 30 III 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/G36AUWGYZ6Z7FNKZW7UAN2NNYEIFPPCL?issuepage=2) · DE  
+   S. 2: wyrok za gałązki sosnowe — Odczyt ze skanu · XII 2026
+
+152. [Mitteldeutsche Sonntags-Zeitung, 9 IV 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CECYDRNNN5UD4KNU6XBKG7SVJ5STJXDK?issuepage=6) · DE  
+   S. 6: ta sama wiadomość pod tytułem „Es lebe die Gerechtigkeit!” — Tekst rozpoznany maszynowo · XII 2026
+
+153. [Der Reichsbote, 24 III 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SP274KMF2CUGQ7MXJOYZCHXI7XV3YS2H?issuepage=4) · DE  
+   S. 4: prośba pastora Lüpkego o pomoc dla dwóch rodzin po pożarze — Odczyt ze skanu · XII 2026
+
+154. [Der Reichsbote, 10 XII 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5MWVRCXC2YAOV3CTANICDJ7Q62XYH2Z3?issuepage=6) · DE  
+   S. 6: adwentowa prośba pastora Lüpkego o pomoc dla wdowy — Odczyt ze skanu · XII 2026
+
+155. [Der Reichsbote, 8 I 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AHUXPIFPY7TJ75L3TOMOWO7BYB2OZJLA?issuepage=4) · DE  
+   S. 4: podziękowanie i lista wpłat dla wdowy — Odczyt ze skanu · XII 2026
+
+156. [Der Reichsbote, 29 V 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6JRVNXOPACDHS7IWV536ZA6O3XBEEPY7?issuepage=4) · DE  
+   S. 4: prośba pastora Lüpkego o pomoc dla czterech gospodarzy po pożarze — Odczyt ze skanu · XII 2026
+
+157. [Der Tag, 9 III 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LND35773KXDPBYV43GFS4JVMRALCNFWG?issuepage=5) · DE  
+   S. 5: zmiany na stanowiskach pastorów: Lüpke odchodzi z Rzeczenicy — Odczyt ze skanu · XII 2026
+
+158. [Der Reichsbote, 3 X 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZKZX6XCMR3BK7IPSQQVKRBXFFVMAR6Y7?issuepage=4) · DE  
+   S. 4: ogłoszenie o wolnym miejscu pastora w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+159. [Deutscher Reichsanzeiger, 25 V 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B5ZMODFDIJ5EMJ7FEOG5OHEWY2EBKON3?issuepage=35) · DE  
+   S. 35: wpis spółdzielni „Alamantho” do rejestru sądu w Czarnem — Odczyt ze skanu · XII 2026
+
+160. [Deutscher Reichsanzeiger, 25 III 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WMZ646SJQMRDY6NWNTNNGXFHSV23KYA3?issuepage=31) · DE  
+   S. 31: udział w spółdzielni spożywców w Rzeczenicy: 300 marek — Odczyt ze skanu · XII 2026
+
+161. [Deutscher Reichsanzeiger, 2 VII 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JW2UVAHZ4NYXESHLXAXIZOJRJXSA3U7?issuepage=39) · DE  
+   S. 39: podniesienie udziału z 2000 na 30 000 marek — Odczyt ze skanu · XII 2026
+
+162. [Deutscher Reichsanzeiger, 6 XII 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FP6OCCZDPSSHQQQMAOWVYJAR2FPEUCBD?issuepage=36) · DE  
+   S. 36: podniesienie udziału z 5 na 30 milionów marek — Odczyt ze skanu · XII 2026
+
+163. [Deutscher Reichsanzeiger, 3 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSXQYKTQVTTKHZMJ44FPN4Z7KM5YJ7J5?issuepage=18) · DE  
+   S. 18: wykreślenie spółdzielni spożywców w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+164. [Bochumer Anzeiger, 24 VII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4NE3HFIGMD2MOG4JQMWQUIJWBZ5XC24C?issuepage=13) · DE  
+   S. 13: balonik z Röhlinghausen znaleziony koło Rzeczenicy — Odczyt ze skanu · XII 2026
+
+165. [Schwerter Zeitung, 8 II 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KVTGIIBIMSALSJ73QRWQPADCQTVEPTKK?issuepage=5) · DE  
+   S. 5: Marquardt, wrażenia z podróży na wschód — Odczyt ze skanu · XII 2026
+
+166. [Vorwärts, 4 III 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GE6MN36OOB7Z7MD3KJPF7UQE6T2EIJYB?issuepage=2) · DE  
+   S. 2: „Kein öffentliches Interesse”, o odmowie prokuratury w sprawie Hoppa — Odczyt ze skanu · XII 2026
+
+167. [Bergedorf-Sander Volksblatt, 23 VII 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KK3CJQ3ZRL3C2SIZZSI4S7II3UG4EX6Y?issuepage=2) · DE  
+   S. 2: „Verurteilter Nazi-Mörder”, wyrok w sprawie Hoppa — Odczyt ze skanu · XII 2026
+
+168. [Sächsische Dorfzeitung und Elbgaupresse, 16 VI 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IN5HWCP2LZHRJTSDTXR6GP2LG43NWAAM?issuepage=9) · DE  
+   S. 9: pożar dziewiętnastu budynków w Rzeczenicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
