@@ -208,6 +208,12 @@ Sześć lat później Penzhorn znowu zbierał datki. 19 maja i 9 czerwca 1884 
 
 Prośba o pomoc w gazecie z Królewca. Datki zbierał Penzhorn z Rzeczenicy. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XMB5RBBRKEKTKW7KIKYYZL7VO6JPNOX3?issuepage=3)
 
+### Kasa po gradzie
+
+22 sierpnia 1884 roku, niewiele ponad dwa miesiące po drugim gradzie, w Rzeczenicy założono kasę pożyczkową. Przyjmowała oszczędności i pożyczała na procent. Członkowie razem ręczyli za jej długi. [183](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IVJQ4TL7A4FOGSODAGL66M2VX3NZQUZZ?issuepage=14)
+
+Na czele stanął naczelnik okręgu Franz Penzhorn, najpewniej ten sam, który zbierał datki dla poszkodowanych. Zastępcą był naczelnik gminy Johann Mausolf. W zarządzie byli jeszcze gospodarze Johann Sülz, Johann Vergin i Wilhelm Helwig, a rachunki prowadził nauczyciel Otto Buth. [183](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IVJQ4TL7A4FOGSODAGL66M2VX3NZQUZZ?issuepage=14) Czy kasa miała pomóc po gradzie, druk nie mówi.
+
 ### Syn kupca Zandera
 
 Louis Zander, syn żydowskiego kupca, urodził się w Rzeczenicy w grudniu 1865 roku. W 1884 roku zdał egzamin końcowy w Debrznie, a dwa lata później maturę w Chojnicach. Chciał być lekarzem. [86](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) [87](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n79)
@@ -318,7 +324,7 @@ Gazeta z Gdańska o gospodarzu z Rzeczenicy, który ściął wszystkie drzewa
 
 W Rzeczenicy pracował tartak na parę. 17 marca 1887 roku przed południem koło w tartaku porwało jego właściciela. Zmarł od ran. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_069_152520/page/n2) Nazwiska gazeta nie podała.
 
-W 1894 roku młyn parowy szukał żonatego młynarza, który umie też ciąć drewno. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_107_246879/page/n6) Trzy lata później wystawiono na sprzedaż młyn parowy, najpewniej ten sam. Należał do spadkobierców Albertine Lüder. Mełł zboże i ciął drewno. Czy należał do niego tartak z 1887 roku, nie wiemy. Ogłoszenie zachwalało najnowsze maszyny, „pański” dom z ogrodem i wielki plac na drewno. Chętni mieli przyjść 29 listopada 1897 roku o jedenastej do gospody Reisenera. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_247_264772/page/n6) Młyn stał przy szosie do dworca w Czarnem. Czy ktoś przyszedł, nie wiemy. 16 listopada 1900 roku w południe sąd w Czarnem ogłosił upadłość braci Alfreda i Oskara Lüderów z Rzeczenicy i ich firmy. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_272_260964/page/n5) Czy byli spadkobiercami Albertine Lüder i czy mieli ten młyn, nie wiemy.
+W 1894 roku młyn parowy szukał żonatego młynarza, który umie też ciąć drewno. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_107_246879/page/n6) Trzy lata później wystawiono na sprzedaż młyn parowy, najpewniej ten sam. Należał do spadkobierców Albertine Lüder. Mełł zboże i ciął drewno. Czy należał do niego tartak z 1887 roku, nie wiemy. Ogłoszenie zachwalało najnowsze maszyny, „pański” dom z ogrodem i wielki plac na drewno. Chętni mieli przyjść 29 listopada 1897 roku o jedenastej do gospody Reisenera. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_247_264772/page/n6) Młyn stał przy szosie do dworca w Czarnem. Czy ktoś przyszedł, nie wiemy. 16 listopada 1900 roku w południe sąd w Czarnem ogłosił upadłość braci Alfreda i Oskara Lüderów z Rzeczenicy i ich firmy. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_272_260964/page/n5) Czy byli spadkobiercami Albertine Lüder i czy mieli ten młyn, nie wiemy. W lipcu 1898 roku właścicielką firmy „F. G. Lüder” z Rzeczenicy została panna Hedwig Lüder. [184](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KLVJMZ32O7ERGWWQVZXATDDK3H7NDP4X?issuepage=14) Firmę wykreślono miesiąc po ogłoszeniu upadłości. [185](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3G7PGXEEPL66NVL6RKJJ36IKRK2ZXA73?issuepage=28) W czerwcu 1904 roku wpisano firmę Bernharda Austena, właściciela młyna parowego w Rzeczenicy. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2KX5VT7SM5Z6JQUJS6K3AE3VEFPK6QYL?issuepage=33) W lipcu 1919 roku przejął ją jego syn Bruno. [187](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VH4UG5LECKBHURVDKVVZ2VZDXPK2SNPM?issuepage=13) Czy to ten sam młyn, nie wiemy.
 
 ![„Mühlengrundstücks-Verkauf”](assets/u_mlyn1897.webp)
 
@@ -406,6 +412,10 @@ W maju 1920 roku sąd w [Czarnem](https://adamzorib.github.io/czarne/) wpisał
 
 We wsi działała też spółdzielnia spożywców. Na jej udziałach widać, jak pieniądz tracił wartość. Wiosną 1922 roku udział kosztował 300 marek. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WMZ646SJQMRDY6NWNTNNGXFHSV23KYA3?issuepage=31) W kwietniu 1923 roku podniesiono go z dwóch na trzydzieści tysięcy. [161](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JW2UVAHZ4NYXESHLXAXIZOJRJXSA3U7?issuepage=39) We wrześniu z pięciu na trzydzieści milionów. [162](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FP6OCCZDPSSHQQQMAOWVYJAR2FPEUCBD?issuepage=36) Spółdzielnię wykreślono z rejestru w listopadzie 1929 roku. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSXQYKTQVTTKHZMJ44FPN4Z7KM5YJ7J5?issuepage=18)
 
+### Prąd na spółkę
+
+Spółdzielnia elektryczna w Rzeczenicy miała statut z 23 sierpnia 1920 roku. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVKGRVWMXSL2M5ZV6ZTNF4IAYXOCABRQ?issuepage=24) W styczniu 1922 roku w zarządzie gospodarza Gustava Schachta zastąpił Johannes Mausolf. [189](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YDV7BYZBAIK46Z2U3UUNJ3CC6NCITWFV?issuepage=15) Po wielkiej inflacji, w listopadzie 1924 roku, udział ustalono na dziesięć marek w złocie. [191](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4SW4S2RWJDYHROYUJLPX5UORDEJ4WSYQ?issuepage=19) W zarządzie zasiadała też kobieta, gospodyni Anna Semrau. W lutym 1927 roku na jej miejsce wszedł August Rook. [190](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6WZVAC74B77EPL44ION2GDM76H5BODVE?issuepage=25) Od kiedy we wsi był prąd, nie wiemy.
+
 ### Trzystu dziesięciu uczniów
 
 Po pierwszej wojnie światowej wieś została w Niemczech. W 1927 roku działały dwie szkoły. Do katolickiej chodziło 227 dzieci, do ewangelickiej 83. Uczyło ich ośmioro nauczycieli. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) Sześćdziesiąt lat wcześniej, w 1867 roku, do katolickiej szkoły chodziło prawie tyle samo dzieci: 225. Miała wtedy dwie klasy. [101](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9)
@@ -413,6 +423,10 @@ Po pierwszej wojnie światowej wieś została w Niemczech. W 1927 roku dział
 ![Dwie szkoły](assets/szk1927.webp)
 
 Wiersz 411 to szkoła katolicka, 412 ewangelicka. W drugiej uczył się też jeden chłopiec żydowski. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+### Następca Bauma
+
+W listopadzie 1926 roku w Rzeczenicy wpisano do rejestru firmę „G. Baum Nachfolger”, czyli „następca G. Bauma”. Miała nowego właściciela. [192](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XOWI5S7R6V4L6BNOUMJDVGMPOJEBP35O?issuepage=14) Już 19 lipca 1927 roku sąd w [Czarnem](https://adamzorib.github.io/czarne/miasto/) ogłosił jego upadłość. [193](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FCKIK3MBARZTEHBO7MU2U65UTRC5C7X?issuepage=19) Dwa lata później firmę przejęła jego żona. Zapisano, że nie bierze na siebie dawnych długów, a mąż może podpisywać umowy. [194](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SKWIP7EXVL3EWZG5R6XV5B3GBGPTOAZQ?issuepage=10) W lipcu 1931 roku firmę wykreślono. [195](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3BMOCFVBLDO4ACPTNDA6DXTG57RZ6EV?issuepage=13) Powodu rejestr nie podaje. Nazwiska kupca nie wymieniamy.
 
 ### Kartofle, których nikt nie chciał
 
@@ -626,6 +640,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 VI 1884** — Poświęcenie dwóch dzwonów ewangelickich. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
+**22 VIII 1884** — Powstaje kasa pożyczkowa. [183](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IVJQ4TL7A4FOGSODAGL66M2VX3NZQUZZ?issuepage=14)
+
 **1 XII 1885** — Spis: 1871 mieszkańców. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
 
 **17 III 1887** — Wypadek w tartaku parowym. Właściciel umarł potem od ran. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_069_152520/page/n2)
@@ -688,9 +704,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1920** — W rejestrze sądu pojawia się spółdzielnia „Alamantho”. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B5ZMODFDIJ5EMJ7FEOG5OHEWY2EBKON3?issuepage=35)
 
+**23 VIII 1920** — Statut spółdzielni elektrycznej. [188](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVKGRVWMXSL2M5ZV6ZTNF4IAYXOCABRQ?issuepage=24)
+
 **24 IX 1923** — Udział w spółdzielni spożywców rośnie do trzydziestu milionów marek. [162](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FP6OCCZDPSSHQQQMAOWVYJAR2FPEUCBD?issuepage=36)
 
 **1927** — Dwie szkoły i 310 dzieci. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
+
+**19 VII 1927** — Upadłość właściciela firmy „G. Baum Nachfolger”. [193](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FCKIK3MBARZTEHBO7MU2U65UTRC5C7X?issuepage=19)
 
 **lato 1929** — Koło wsi ląduje balonik z Zagłębia Ruhry. [164](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4NE3HFIGMD2MOG4JQMWQUIJWBZ5XC24C?issuepage=13)
 
@@ -1477,6 +1497,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 182. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
    poz. 404, 543 i 1077: Max Hirsch, Jenny Lefevre i Emma Wolff; spisy zmarłych — Odczyt ze skanu · XII 2026
+
+183. [Deutscher Reichsanzeiger, 27 IX 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IVJQ4TL7A4FOGSODAGL66M2VX3NZQUZZ?issuepage=14) · DE  
+   S. 14: wpis kasy pożyczkowej w Rzeczenicy, założenie, zarząd, rachmistrz. — Odczyt ze skanu · XII 2026
+
+184. [Deutscher Reichsanzeiger, 22 VII 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KLVJMZ32O7ERGWWQVZXATDDK3H7NDP4X?issuepage=14) · DE  
+   S. 14, sąd w Czarnem, 15 VII 1898: właścicielką firmy „F. G. Lüder” z Rzeczenicy została Hedwig Lüder. — Odczyt ze skanu · XII 2026
+
+185. [Deutscher Reichsanzeiger, 22 I 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3G7PGXEEPL66NVL6RKJJ36IKRK2ZXA73?issuepage=28) · DE  
+   S. 28, sąd w Czarnem, 17 XII 1900: firma „F. G. Lüder” wykreślona. — Odczyt ze skanu · XII 2026
+
+186. [Deutscher Reichsanzeiger, 1 VII 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2KX5VT7SM5Z6JQUJS6K3AE3VEFPK6QYL?issuepage=33) · DE  
+   S. 33, sąd w Czarnem, 25 VI 1904: firma Bernharda Austena, właściciela młyna parowego w Rzeczenicy. — Odczyt ze skanu · XII 2026
+
+187. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 VIII 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VH4UG5LECKBHURVDKVVZ2VZDXPK2SNPM?issuepage=13) · DE  
+   S. 13, sąd w Czarnem, 10 VII 1919: firmę przejął syn, Bruno Austen. — Odczyt ze skanu · XII 2026
+
+188. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 20 X 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVKGRVWMXSL2M5ZV6ZTNF4IAYXOCABRQ?issuepage=24) · DE  
+   S. 24, rejestr spółdzielni sądu w Czarnem, 30 VIII 1923: spółdzielnia elektryczna zastępuje statut z 23 VIII 1920 nowym. — Odczyt ze skanu · XII 2026
+
+189. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 II 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YDV7BYZBAIK46Z2U3UUNJ3CC6NCITWFV?issuepage=15) · DE  
+   S. 15, rejestr spółdzielni sądu w Czarnem, 28 I 1922: Gustava Schachta zastąpił Johannes Mausolf. — Odczyt ze skanu · XII 2026
+
+190. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 5 III 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6WZVAC74B77EPL44ION2GDM76H5BODVE?issuepage=25) · DE  
+   S. 25, rejestr spółdzielni sądu w Czarnem, 21 II 1927: gospodynię Annę Semrau zastąpił August Rook. — Odczyt ze skanu · XII 2026
+
+191. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 24 X 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4SW4S2RWJDYHROYUJLPX5UORDEJ4WSYQ?issuepage=19) · DE  
+   S. 19, rejestr spółdzielni sądu w Czarnem, 17 X 1928: uchwała z 5 XI 1924 o udziale w markach w złocie. — Odczyt ze skanu · XII 2026
+
+192. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 8 XII 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XOWI5S7R6V4L6BNOUMJDVGMPOJEBP35O?issuepage=14) · DE  
+   S. 14, sąd w Czarnem, 24 XI 1926: w Rzeczenicy wpisano firmę „G. Baum Nachfolger” z nowym właścicielem. — Odczyt ze skanu · XII 2026
+
+193. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 22 VII 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FCKIK3MBARZTEHBO7MU2U65UTRC5C7X?issuepage=19) · DE  
+   S. 19, sąd w Czarnem: 19 VII 1927 upadłość właściciela firmy „G. Baum Nachfolger”. — Odczyt ze skanu · XII 2026
+
+194. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 6 IX 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SKWIP7EXVL3EWZG5R6XV5B3GBGPTOAZQ?issuepage=10) · DE  
+   S. 10, sąd w Czarnem, 30 VIII 1929: firmę „G. Baum Nachfolger” przejęła żona kupca, bez jego długów. — Odczyt ze skanu · XII 2026
+
+195. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 VIII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3BMOCFVBLDO4ACPTNDA6DXTG57RZ6EV?issuepage=13) · DE  
+   S. 13, sąd w Czarnem, 31 VII 1931: firma „G. Baum Nachfolger” wykreślona. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
