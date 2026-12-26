@@ -270,6 +270,14 @@ Po polsku: świadek z Rzeczenicy. Wiadomość z sądu w Chojnicach z 18 list
 
 W sierpniu tego samego roku Ludwig Zemke z Rzeczenicy i jego żona obchodzili złote gody. Od cesarza dostali pięćdziesiąt marek. [114](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_183_166668/page/n5)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 322 wpisy z miejscem Stegers w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Steegers. To 245 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 51 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [116](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Paul Strey. Z 1915 roku: Albert Hasse, Erich Borriß, Albert Arndt, Albert Sprafke, Johann Becker IV, Otto Rohde, Ernst Reddies, Franz Rook, Paul Albrecht, Johannes Dahlke, Wilhelm Pankow. Z 1916 roku: Karl Koltermann, Johannes Spors, Martin Schmidt, Hugo Krüger, Fritz Schroeder, Ernst Karl Koltermann, Wilhelm Groß, Franz Molkentin, Johann Ziegenhagen, Johann Lemanczyk, Johann Michalke, Gustav Voß, Albert Michalke. Z 1917 roku: Friedrich Meyer, Johann Meyer, Albinus Kanthak, Hermann Krüger I, Friedrich Will, Bernhard Schnase, Paul Lutz, Paul Seligmann, Paul Freitag, Hermann Lüdtke, Franz Janke, Johann Schütt, Robert Hoffmann. Z 1918 roku: Franz Gohr, Robert Werner, Johann Strey, Franz Hoffmann, Johannes Kolz, Albert Damske, Ernst Pagel, Paul Arndt, Julius Beß, Martin Spors, Markus Karau, Paul Robert Sieg. Z 1919 roku: Bruno Ladwig. Przy nazwisku Paul Arndt późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. [116](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Paul Trabandt trafił na listy pięć razy, zawsze jako ranny. Cztery razy, od kwietnia 1915 do lipca 1916 roku, podano ten sam 9. pułk artylerii pieszej. [116](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Lekarz, dwa hotele i dwie szkoły
 
 ### Trzystu dziesięciu uczniów
@@ -467,6 +475,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1910** — Spis: 1932 mieszkańców. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 **XI 1912** — Sąd wysyła auto po świadka. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_274_166772/page/n1)
+
+**1914–1919** — Listy strat z wojny. Przy 51 nazwiskach słowo „nie żyje”. [116](https://doi.org/10.5281/zenodo.18330751)
 
 **1927** — Dwie szkoły i 310 dzieci. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
@@ -1034,6 +1044,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 115. [„Die Presse”, Toruń, nr 274, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_274_166772/page/n1) · DE  
    Wiadomość z Chojnic z 18 listopada: auto po świadka z Rzeczenicy — Odczyt ze skanu · XII 2026
+
+116. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 322 wpisy z miejscem Stegers, Kreis Schlochau, 245 różnych nazwisk z imieniem, 51 ze słowem „tot”. Także z przekręconą nazwą, na przykład Steegers. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
