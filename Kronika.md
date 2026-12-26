@@ -774,7 +774,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1772 | 402 | Najwięcej z dwudziestu wsi porównanych przez badacza Dabinnusa. [17](https://www.digitale-sammlungen.de/de/view/bsb00096791) |
 | 1818 | 362 | 65 domów. W młynie dodatkowo 12 osób. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) |
-| przed 1867 | 1584 | 187 domów. Druk z 1868 roku. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
+| 1864 | 1584 | 187 domów. Druk z 1868 roku. [27](https://archive.org/details/bub_gb_cQMrAQAAMAAJ) |
 | 1867 | 1699 | Spis powszechny. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1871 | 1685 | 188 domów. Na odległych zagrodach Neusorge, Rosenhof i Mohrhof 38 osób. 1088 katolików, 573 ewangelików, 12 Żydów. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 1871 | 214 domów. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
