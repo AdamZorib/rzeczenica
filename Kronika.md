@@ -144,13 +144,13 @@ Na początku grudnia redakcja podała wynik: 187 talarów. Pieniądze wysłano 
 
 Pod koniec 1861 roku w Rzeczenicy mieszkało siedemnaścioro [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). Należeli do [zboru w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci). Miał on 168 osób, rozrzuconych po wielu miejscowościach. Z żadnej innej wsi w powiecie człuchowskim nie należało do niego tylu ludzi. [118](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
 
-### Rok 1863
-
-8 marca 1863 roku w domu piekarza Augusta Blocka znaleziono martwego siedmioletniego pasierba, Hermanna Gansena. Rodzice mówili o wypadku. Sprawa mogła się na tym skończyć. Kilku mieszkańców nie uwierzyło i napisało do prokuratury list bez podpisu. Śledztwo wykazało, że piekarz był zadłużony, a chłopiec miał spadek po ojcu. Sąd przysięgłych w Chojnicach skazał Blocka na śmierć. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764) Czy wyrok wykonano, nie wiadomo.
-
 ### Trzej proboszczowie
 
 Latem 1850 roku maturę w Chojnicach zdało dwóch chłopaków z Rzeczenicy, Nathanael Fritz i Martin Meier. Obaj mieli po dwadzieścia jeden lat i obaj pojechali do Wrocławia uczyć się teologii. [82](https://archive.org/details/kpbc.umk.pl.545_konitz_jahresberichtuber_1850_001_212500/page/n46) Trzy lata wcześniej zrobił to samo Franz Gehrke z młyna pod wsią. Wszyscy trzej zostali proboszczami. [83](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n106) [84](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32)
+
+### Rok 1863
+
+8 marca 1863 roku w domu piekarza Augusta Blocka znaleziono martwego siedmioletniego pasierba, Hermanna Gansena. Rodzice mówili o wypadku. Sprawa mogła się na tym skończyć. Kilku mieszkańców nie uwierzyło i napisało do prokuratury list bez podpisu. Śledztwo wykazało, że piekarz był zadłużony, a chłopiec miał spadek po ojcu. Sąd przysięgłych w Chojnicach skazał Blocka na śmierć. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764) Czy wyrok wykonano, nie wiadomo.
 
 ### Człowiek od koni pocztowych
 
@@ -246,6 +246,12 @@ Pół roku później w Dessau opowiadano o karczmarzu z Rzeczenicy, któremu 
 
 W maju 1896 roku rodzina gospodarza Nitza z Rzeczenicy zjadła grzyby. Gazeta nazwała je smardzami. Było ich pięcioro, sami dorośli. Wszyscy ciężko się zatruli. Lekarz próbował ratować żonę gospodarza, ale zmarła. Pozostali 20 maja byli jeszcze w wielkim niebezpieczeństwie. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_120_257683/page/n2) Czy wyzdrowieli i czy to naprawdę były smardze, nie wiemy.
 
+### Syn kupca Zandera
+
+Louis Zander, syn żydowskiego kupca, urodził się w Rzeczenicy w grudniu 1865 roku. W 1884 roku zdał egzamin końcowy w Debrznie, a dwa lata później maturę w Chojnicach. Chciał być lekarzem. [86](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) [87](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n79)
+
+Z młyna pod wsią wyszli Heliodor i Martin Goerke. Heliodor zdał maturę w 1889 roku i wybrał pracę w banku, Martin dziesięć lat później teologię. [88](https://archive.org/details/kpbc.umk.pl.577_konitz_konigliches_1890_210156/page/n39) [89](https://archive.org/details/kpbc.umk.pl.585_konitz_konigliches_1899_001_211660/page/n40)
+
 ### Kula wielkości pięści
 
 30 lipca 1896 roku po dusznym dniu przyszła burza. Około szóstej wydawało się, że już minęła. Nauczyciel Kollin poszedł do szkolnej pompy po wodę. Poruszył kilka razy dźwignią i zobaczył, jak ze strumieniem wody spływa powoli do wiadra iskra „wielka niemal jak pięść, w kształcie kuli”. Chwilę potem zagrzmiało. Nauczyciel nic nie poczuł. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
@@ -257,12 +263,6 @@ Kollin opisał iskrę z pompy i wysłał opis do pisma o pogodzie. Dziś powi
 ![List nauczyciela Kollina](assets/iskra1896.webp)
 
 List do pisma o pogodzie, podpisany w Rzeczenicy 5 sierpnia 1896 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
-
-### Syn kupca Zandera
-
-Louis Zander, syn żydowskiego kupca, urodził się w Rzeczenicy w grudniu 1865 roku. W 1884 roku zdał egzamin końcowy w Debrznie, a dwa lata później maturę w Chojnicach. Chciał być lekarzem. [86](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) [87](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n79)
-
-Z młyna pod wsią wyszli Heliodor i Martin Goerke. Heliodor zdał maturę w 1889 roku i wybrał pracę w banku, Martin dziesięć lat później teologię. [88](https://archive.org/details/kpbc.umk.pl.577_konitz_konigliches_1890_210156/page/n39) [89](https://archive.org/details/kpbc.umk.pl.585_konitz_konigliches_1899_001_211660/page/n40)
 
 ### Wyścig na szosie
 
