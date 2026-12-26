@@ -124,6 +124,10 @@ W grudniu 1846 roku tkacz Ferdinand Longere ogłosił, że w następnym roku 
 
 Ogłoszenie Ferdinanda Longere. W szóstym wierszu obietnica: „wetkane imiona, rok i herby”. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838)
 
+### Trzej proboszczowie
+
+Latem 1850 roku maturę w Chojnicach zdało dwóch chłopaków z Rzeczenicy, Nathanael Fritz i Martin Meier. Obaj mieli po dwadzieścia jeden lat i obaj pojechali do Wrocławia uczyć się teologii. [82](https://archive.org/details/kpbc.umk.pl.545_konitz_jahresberichtuber_1850_001_212500/page/n46) Trzy lata wcześniej zrobił to samo Franz Gehrke z młyna pod wsią. Wszyscy trzej zostali proboszczami. [83](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n106) [84](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32)
+
 ### Dyliżans zamiast kolei
 
 Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez Biały Bór do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404) W 1898 roku z poczty można już było także zadzwonić, na przykład do Człuchowa albo [Debrzna](https://adamzorib.github.io/debrzno/). Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
@@ -143,10 +147,6 @@ Na początku grudnia redakcja podała wynik: 187 talarów. Pieniądze wysłano 
 ### Siedemnaście osób ze 168
 
 Pod koniec 1861 roku w Rzeczenicy mieszkało siedemnaścioro [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). Należeli do [zboru w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci). Miał on 168 osób, rozrzuconych po wielu miejscowościach. Z żadnej innej wsi w powiecie człuchowskim nie należało do niego tylu ludzi. [118](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
-
-### Trzej proboszczowie
-
-Latem 1850 roku maturę w Chojnicach zdało dwóch chłopaków z Rzeczenicy, Nathanael Fritz i Martin Meier. Obaj mieli po dwadzieścia jeden lat i obaj pojechali do Wrocławia uczyć się teologii. [82](https://archive.org/details/kpbc.umk.pl.545_konitz_jahresberichtuber_1850_001_212500/page/n46) Trzy lata wcześniej zrobił to samo Franz Gehrke z młyna pod wsią. Wszyscy trzej zostali proboszczami. [83](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n106) [84](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32)
 
 ### Rok 1863
 
@@ -204,6 +204,12 @@ Sześć lat później Penzhorn znowu zbierał datki. 19 maja i 9 czerwca 1884 
 
 Prośba o pomoc w gazecie z Królewca. Datki zbierał Penzhorn z Rzeczenicy. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XMB5RBBRKEKTKW7KIKYYZL7VO6JPNOX3?issuepage=3)
 
+### Syn kupca Zandera
+
+Louis Zander, syn żydowskiego kupca, urodził się w Rzeczenicy w grudniu 1865 roku. W 1884 roku zdał egzamin końcowy w Debrznie, a dwa lata później maturę w Chojnicach. Chciał być lekarzem. [86](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) [87](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n79)
+
+Z młyna pod wsią wyszli Heliodor i Martin Goerke. Heliodor zdał maturę w 1889 roku i wybrał pracę w banku, Martin dziesięć lat później teologię. [88](https://archive.org/details/kpbc.umk.pl.577_konitz_konigliches_1890_210156/page/n39) [89](https://archive.org/details/kpbc.umk.pl.585_konitz_konigliches_1899_001_211660/page/n40)
+
 ### Ani na siedząco, ani na stojąco
 
 Od 1 lipca 1888 roku chłopcom przed szesnastymi urodzinami nie wolno było w Rzeczenicy pić wódki w karczmie, „ani na siedząco, ani na stojąco”. Nie wolno im też było palić: w karczmie, na ulicy ani na podwórzu. Groziła za to kara do trzech marek albo areszt. Karczmarz, który na to pozwalał, mógł zapłacić do piętnastu marek. Gazeta z Torunia nazwała przepis „bardzo mądrym”. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_141_153709/page/n2)
@@ -247,12 +253,6 @@ Pół roku później w Dessau opowiadano o karczmarzu z Rzeczenicy, któremu 
 ### Grzyby na obiad
 
 W maju 1896 roku rodzina gospodarza Nitza z Rzeczenicy zjadła grzyby. Gazeta nazwała je smardzami. Było ich pięcioro, sami dorośli. Wszyscy ciężko się zatruli. Lekarz próbował ratować żonę gospodarza, ale zmarła. Pozostali 20 maja byli jeszcze w wielkim niebezpieczeństwie. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_120_257683/page/n2) Czy wyzdrowieli i czy to naprawdę były smardze, nie wiemy.
-
-### Syn kupca Zandera
-
-Louis Zander, syn żydowskiego kupca, urodził się w Rzeczenicy w grudniu 1865 roku. W 1884 roku zdał egzamin końcowy w Debrznie, a dwa lata później maturę w Chojnicach. Chciał być lekarzem. [86](https://archive.org/details/kpbc.umk.pl.1759_Preusich_Friedland_programm_des_1884_001_242962/page/n17) [87](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n79)
-
-Z młyna pod wsią wyszli Heliodor i Martin Goerke. Heliodor zdał maturę w 1889 roku i wybrał pracę w banku, Martin dziesięć lat później teologię. [88](https://archive.org/details/kpbc.umk.pl.577_konitz_konigliches_1890_210156/page/n39) [89](https://archive.org/details/kpbc.umk.pl.585_konitz_konigliches_1899_001_211660/page/n40)
 
 ### Kula wielkości pięści
 
