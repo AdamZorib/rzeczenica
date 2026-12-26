@@ -492,6 +492,18 @@ Po wojnie gmina nazywała się Leśniewo, potem Gwieździn, a jej urząd był w
 
 W marcu 1966 roku pracownice tartaku napisały do gazety. W Dzień Kobiet nie dość, że „nie zauważono ich istnienia”, to jeszcze koledzy potraktowali je „delikatnie mówiąc, obcesowo”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66030) Trzy miesiące później ważny działacz chwalił wieś w tej samej gazecie: porządkiem zaimponowały mu Rzeczenica i kilka innych wsi. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) O paniach z tartaku nie wspomniał.
 
+### Dziki lecą do Francji
+
+Na początku 1969 roku w lasach nadleśnictwa Rzeczenica po raz pierwszy łapano żywe dziki. Przynętą było jedzenie w karmniku. Kiedy dzik wszedł, zapadnia spadała i zamykała go w klatce. Zwierzę badano, ważono i ładowano na samochód. Potem leciało samolotem do Francji. Z Rzeczenicy i Kujana w powiecie złotowskim wysłano razem dwadzieścia sztuk. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69615)
+
+W 1973 roku do Francji i Włoch wysyłano stąd także żywe jelenie. Leśniczy, który się tym zajmował, pracował w Rzeczenicy od czternastu lat. Zimą liczył zwierzęta po śladach na śniegu. Według jego projektu budowano też parking przy drodze do Rzeczenicy, z ławami i stołami z przepołowionych pni. [172](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73068)
+
+### Dom kultury „Leśnik”
+
+3 października 1970 roku w Rzeczenicy otwarto Międzyzakładowy Dom Kultury. [173](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70605) Nazywał się „Leśnik”. Na 3 kwietnia 1971 roku zapowiedziano tu festiwal zespołów z zakładów drzewnych, meblarskich i leśnych. [174](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70947) Domem opiekował się związek zawodowy leśników i drzewiarzy. [175](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72023)
+
+Jesienią 1972 roku partyjna gazeta stawiała go za wzór. Opisała teatr amatorski „Socjodrama”, który żartował z polskich wad. Młodzi grali w zespole „itd”, a starsi założyli „Kapelę” ze skrzypcami i mandoliną. Między sosnami stał drewniany amfiteatr ze sceną i miejscem do tańca. Brakowało widowni. „Kto za to zapłaci?”, usłyszał reporter. [175](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72023) Czy ją zbudowano, nie wiemy.
+
 ### Fałszywy redaktor i prawdziwa wystawa
 
 Na początku 1972 roku przyjechał do wsi oszust, który od miesięcy krążył po kraju. Od młodzieży brał po 600–1000 złotych zaliczki na wycieczkę do Związku Radzieckiego i znikał. Przedstawił się jako redaktor naczelny młodzieżowego pisma. Przewodnicząca koła młodzieży już o nim słyszała. Poprosiła, żeby chwilę poczekał, wyszła i zadzwoniła na milicję. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
@@ -677,6 +689,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1954** — Powstaje gromada Rzeczenica. [54](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 **1962** — Zespół Melorytm, później „itd”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
+**III 1969** — Gazeta o żywych dzikach wysłanych do Francji. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69615)
+
+**3 X 1970** — Otwarcie domu kultury. [173](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70605)
 
 **II 1972** — Fałszywy redaktor trafia w ręce milicji. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71499)
 
@@ -1387,6 +1403,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 170. [Aufbau (Nowy Jork), 9 XI 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/US4JWLK3AJFUA5JT7FNY7MWACMQ2VASW?issuepage=21) · DE  
    S. 21: lista Żydów, którzy żyli w Berlinie. Litera b oznacza ludzi, którzy się ukrywali. — Tekst rozpoznany maszynowo · XII 2026
+
+171. [Głos Koszaliński, 6 III 1969, nr 56 (5099)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69615) · PL  
+   S. 3: odłowy żywych dzików w nadleśnictwach Rzeczenica i Kujan, zdjęcia. — Tekst rozpoznany maszynowo · XII 2026
+
+172. [Głos Koszaliński, 27 VIII 1973, nr 239 (6726)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73068) · PL  
+   S. 5: reportaż o leśniczym do spraw łowieckich z nadleśnictwa Rzeczenica, eksport żywych zwierząt, leśny parking. — Tekst rozpoznany maszynowo · XII 2026
+
+173. [Głos Koszaliński, 4 X 1970, nr 276](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70605) · PL  
+   S. 1: powiatowa inauguracja roku kulturalnego w Rzeczenicy i otwarcie Międzyzakładowego Domu Kultury. — Tekst rozpoznany maszynowo · XII 2026
+
+174. [Głos Koszaliński, 3 IV 1971, nr 93 (5849)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70947) · PL  
+   S. 9: zapowiedź festiwalu zespołów leśników i drzewiarzy w domu kultury „Leśnik”. — Tekst rozpoznany maszynowo · XII 2026
+
+175. [Głos Koszaliński, 7 X 1972, nr 281 (6402)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72023) · PL  
+   S. 6–7: reportaż o domu kultury w Rzeczenicy: teatr „Socjodrama”, andrzejki, zespoły, amfiteatr. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
