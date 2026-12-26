@@ -220,7 +220,7 @@ Pół roku później w Dessau opowiadano o karczmarzu z Rzeczenicy, któremu 
 
 Kollina znano w okolicy. W styczniu 1891 roku wolne stowarzyszenie nauczycieli z Czarnego i okolicy wybrało go na przewodniczącego. Należało do niego dwudziestu nauczycieli. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_028_245439/page/n1)
 
-Opisał wszystko i wysłał do pisma o pogodzie. Dziś powiedzielibyśmy, że mógł widzieć piorun kulisty. Naukowcy wciąż nie są zgodni, czym on właściwie jest.
+Kollin opisał iskrę z pompy i wysłał opis do pisma o pogodzie. Dziś powiedzielibyśmy, że mógł widzieć piorun kulisty. Naukowcy wciąż nie są zgodni, czym on właściwie jest.
 
 ![List nauczyciela Kollina](assets/iskra1896.webp)
 
