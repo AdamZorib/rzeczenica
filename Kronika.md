@@ -26,7 +26,7 @@ Major Kasiski policzył kopce w okolicy. Trzeci wiersz wymienia dwa na wschód 
 
 W 1837 roku dwaj zbieracze podań wydrukowali legendę opowiadaną w tych stronach. Żyły tu kiedyś węże długie na sześć łokci, czyli około czterech metrów. Lud nazywał je Schleppe. Były tak jadowite, że gdzie przeszły, tam usychała trawa. W końcu zostały tylko dwa, na „tak zwanych Spiczastych Górach” koło wsi. [3](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276)
 
-Ludzie otoczyli gniazdo jednego z nich i podpalili. Drugi był w pobliżu. Usłyszał syk, przybiegł i rzucił się w ogień, żeby ratować siostrę. Zginęły oba, „pękając ze strasznym hukiem”. [3](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276) Zbieracze nie napisali, po czyjej stronie jest opowieść. Ale to węża pamięta się najdłużej.
+Ludzie otoczyli gniazdo jednego z nich i podpalili. Drugi był w pobliżu. Usłyszał syk, przybiegł i rzucił się w ogień, żeby ratować siostrę. Zginęły oba, „pękając ze strasznym hukiem”. [3](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=276)
 
 ![Dwa ostatnie węże](assets/weze1837.webp)
 
@@ -162,17 +162,13 @@ J. Heinrich był w Rzeczenicy poczthalterem, czyli trzymał konie dla poczty. Z
 
 Nie wiemy też, czy obaj zapłacili, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [117](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Kolej zbudowano, ale Rzeczenicę ominęła.
 
-### Nowy kościół
-
-Od 1873 roku budowano murowany kościół katolicki. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) 24 września 1876 roku biskup pomocniczy Jeschke go poświęcił. Stoi do dziś na północ od stawu. [30](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) W 1871 roku katolików było we wsi prawie dwa razy więcej niż ewangelików. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
-
 ## 1871–1918 · Iskra w wiadrze i noc w gospodzie
 
 ### Dwa tysiące mieszkańców
 
 W 1895 roku Rzeczenica przekroczyła dwa tysiące. Naliczono 2002 osoby w 222 domach. Dziesięć lat później było ich o 238 mniej, a w 1910 roku znów 1932. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Prawie wszyscy mówili po niemiecku. Po polsku w 1910 roku tylko czternaście osób. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Prawie trzy czwarte mieszkańców to byli katolicy mówiący po niemiecku. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) Działał młyn parowy, tartak i urząd stanu cywilnego. [36](https://www.digitale-sammlungen.de/de/view/bsb11807739?page=436) [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
-Szkoły były dwie. W 1887 roku do katolickiej chodziło 255 dzieci. Uczyli je Joseph Kinzel, Andreas Dobrindt i Johann Chudzinski. Do ewangelickiej, u Karla Kollina i Karla Kolmseego, chodziło 150. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up) O Kollinie będzie jeszcze mowa.
+Szkoły były dwie. W 1887 roku do katolickiej chodziło 255 dzieci. Uczyli je Joseph Kinzel, Andreas Dobrindt i Johann Chudzinski. Do ewangelickiej, u Karla Kollina i Karla Kolmseego, chodziło 150. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n133/mode/1up)
 
 ![Spis z 1885 roku](assets/g1885.webp)
 
@@ -197,6 +193,10 @@ Po wyborach do Berlina przyszły skargi, że urzędnicy kusili elektorów obietn
 Druk pruskiego sejmu. W drugim wierszu „Eickfiehr und Stegers”, czyli Brzezie i Rzeczenica. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
 W 1898 roku wieś wybrała już ośmiu elektorów. Sześciu należało do katolickiej partii Centrum. Na wniosek barona von Zedlitza, który kierował wyborami, unieważniono całą ósemkę. Powód: wieś miała dwa obwody, a zrobiono jedną listę wyborców. [99](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) Mimo to w Chojnicach ogłoszono najpierw 259 głosów dla księdza Gehrta i 253 dla landrata Kerstena. Potem policzono je jeszcze raz i wyszedł remis. Zarządzono nowe głosowanie, ale zabrakło pięciu elektorów, którzy przedtem głosowali na księdza. Skarga mówiła, że poszli, bo myśleli, że to koniec. Baron von Zedlitz twierdził, że uciekli, bo znajomi robili im wyrzuty. Kersten wygrał 258 do 254. [103](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) Zwolennicy księdza napisali skargę do Berlina. W marcu 1899 roku komisja sejmu orzekła jednogłośnie, że powód był błahy, a ośmiu elektorów z Rzeczenicy wybrano ważnie. Bez takich skreśleń, tu i w innych wsiach, wygrałby ksiądz. [99](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17) 21 marca sejm unieważnił wybór landrata. W czerwcu Kerstena wybrano jednak znowu. [100](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34)
+
+### Nowy kościół
+
+Od 1873 roku budowano murowany kościół katolicki. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) 24 września 1876 roku biskup pomocniczy Jeschke go poświęcił. Stoi do dziś na północ od stawu. [30](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) W 1871 roku katolików było we wsi prawie dwa razy więcej niż ewangelików. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
 ### Dwie prośby do obcych
 
@@ -230,7 +230,7 @@ Wiadomość z powiatu, 15 czerwca 1888 roku. W drugim wierszu nazwa Stegers, 
 
 ### Nawóz na spółkę
 
-24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Rzeczenicę połączono z Gwieździnem i [Krępskiem](https://adamzorib.github.io/krepsk/#spis1910). Przewodniczył naczelnik okręgu Schulz z Rzeczenicy, a zastępował go nauczyciel Ostrowitzki z Krępska. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Rzeczenicę połączono z Gwieździnem i [Krępskiem](https://adamzorib.github.io/krepsk/#spis1910). Przewodniczył naczelnik okręgu Schulz z Rzeczenicy, najpewniej ten sam co Schultz, który kupił skarb Beckera. Zastępował go nauczyciel Ostrowitzki z Krępska. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 ### W samo południe
 
@@ -242,7 +242,13 @@ Trzy lata wcześniej w Człuchowie powstał sąd do sporów o nowe renty dla s
 
 Ewangelicy mieli dzwony, ale nie mieli kościoła. Oba odlano ze stali i poświęcono w 1884 roku. Kolejne lata nabożeństwa odbywały się w szkole. Izba mieściła sześćdziesiąt osób, a wiernych z dwóch wsi było osiemset. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
-Zbierano więc pieniądze. Pewna robotnica ledwo zarabiała na życie przędzeniem i robieniem na drutach. Pastor prosił, żeby zatrzymała swój grosz dla siebie. „Nie, panie pastorze”, odpowiedziała, „już wolę w niedzielę nie jeść śniadania”. [34](https://www.digitale-sammlungen.de/de/view/bsb11621671?page=19) O pieniądze proszono też daleko stąd. We wrześniu 1896 roku na zjeździe w Dessau mówca opowiedział o karczmarzu z Rzeczenicy, ewangeliku, któremu spłonął dom. Sąsiad katolik nie przyjął go pod dach. Miał powiedzieć, że proboszcz zabronił mieszkać razem z ewangelikami. Mówca widział w tym dowód, że „ludność polska” nienawidzi tu niemieckich ewangelików. [97](https://www.digitale-sammlungen.de/de/view/bsb11810817?page=206) Tymczasem spis z 1910 roku znalazł we wsi tylko czternaście osób mówiących po polsku. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Prawie wszyscy tutejsi katolicy mówili po niemiecku. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up) Na początku 1896 roku budowę ewangelickiego kościoła liczono na 27 tysięcy marek. Zebrano już 15 tysięcy, a 10 tysięcy parafia chciała pożyczyć. Na resztę pozwolono jej zebrać składkę w kościołach całej prowincji. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1) W 1899 roku pisano, że „ewangelicy od dziesięciu lat siedzą w szkolnych ławkach”. [35](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) Parafia powstała w 1894 roku, a poświęcenie kościoła zapowiadano na 26 września 1901 roku. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Tego kościoła już nie ma. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+Zbierano więc pieniądze. Pewna robotnica ledwo zarabiała na życie przędzeniem i robieniem na drutach. Pastor prosił, żeby zatrzymała swój grosz dla siebie. „Nie, panie pastorze”, odpowiedziała, „już wolę w niedzielę nie jeść śniadania”. [34](https://www.digitale-sammlungen.de/de/view/bsb11621671?page=19)
+
+Parafia powstała w 1894 roku. [50](https://archive.org/details/pbc.gda.pl.Nr_44_75146) Na początku 1896 roku budowę ewangelickiego kościoła liczono na 27 tysięcy marek. Zebrano już 15 tysięcy, a 10 tysięcy parafia chciała pożyczyć. Na resztę pozwolono jej zebrać składkę w kościołach całej prowincji. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1)
+
+O pieniądze proszono też daleko stąd. We wrześniu 1896 roku na zjeździe w Dessau mówca opowiedział o karczmarzu z Rzeczenicy, ewangeliku, któremu spłonął dom. Sąsiad katolik nie przyjął go pod dach. Miał powiedzieć, że proboszcz zabronił mieszkać razem z ewangelikami. Mówca widział w tym dowód, że „ludność polska” nienawidzi tu niemieckich ewangelików. [97](https://www.digitale-sammlungen.de/de/view/bsb11810817?page=206) Tymczasem prawie wszyscy tutejsi katolicy mówili po niemiecku. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
+
+W 1899 roku pisano, że „ewangelicy od dziesięciu lat siedzą w szkolnych ławkach”. [35](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) Poświęcenie kościoła zapowiadano na 26 września 1901 roku. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Tego kościoła już nie ma. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
 Pastorem był w Rzeczenicy Georg Janke. Przyszedł w 1888 roku, jeszcze przed założeniem parafii. Pracował tu także w 1907 roku. [85](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n50)
 
@@ -262,7 +268,7 @@ Po polsku: hotel na sprzedaż, na bardzo dobrych warunkach. Ogłoszenie Carla Ge
 
 Zagrody stracili piekarz Kluck, karczmarz Reisner i gospodarz Below. U Streya i u kołodzieja Buchholza spłonęły stodoły i stajnie. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_034_257459/page/n1) Inna wiadomość mówi nawet o ośmiu spalonych zagrodach. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_033_257452/page/n4) Część pogorzelców była ubezpieczona bardzo nisko. Podejrzewano podpalenie. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_034_257459/page/n1)
 
-Pół roku później w Dessau opowiadano o karczmarzu z Rzeczenicy, któremu spłonął dom. [97](https://www.digitale-sammlungen.de/de/view/bsb11810817?page=206) Najpewniej chodziło o Reisnera.
+O pożarze u karczmarza z Rzeczenicy, najpewniej Reisnera, opowiadano we wrześniu na zjeździe w Dessau. [97](https://www.digitale-sammlungen.de/de/view/bsb11810817?page=206)
 
 ### Grzyby na obiad
 
@@ -324,11 +330,15 @@ Dwa lata wcześniej, w lipcu 1898 roku, zjechali się w Rzeczenicy nauczyciel
 
 Gazeta z Gdańska o gospodarzu z Rzeczenicy, który ściął wszystkie drzewa owocowe. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2)
 
-### Para i drewno
+### Młyn parowy, tartak i kasa leśna
 
 W Rzeczenicy pracował tartak na parę. 17 marca 1887 roku przed południem koło w tartaku porwało jego właściciela. Zmarł od ran. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_069_152520/page/n2) Nazwiska gazeta nie podała.
 
-W 1894 roku młyn parowy szukał żonatego młynarza, który umie też ciąć drewno. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_107_246879/page/n6) Trzy lata później wystawiono na sprzedaż młyn parowy, najpewniej ten sam. Należał do spadkobierców Albertine Lüder. Mełł zboże i ciął drewno. Czy należał do niego tartak z 1887 roku, nie wiemy. Ogłoszenie zachwalało najnowsze maszyny, „pański” dom z ogrodem i wielki plac na drewno. Chętni mieli przyjść 29 listopada 1897 roku o jedenastej do gospody Reisenera. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_247_264772/page/n6) Młyn stał przy szosie do dworca w Czarnem. Czy ktoś przyszedł, nie wiemy. 16 listopada 1900 roku w południe sąd w Czarnem ogłosił upadłość braci Alfreda i Oskara Lüderów z Rzeczenicy i ich firmy. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_272_260964/page/n5) Czy byli spadkobiercami Albertine Lüder i czy mieli ten młyn, nie wiemy. W lipcu 1898 roku właścicielką firmy „F. G. Lüder” z Rzeczenicy została panna Hedwig Lüder. [184](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KLVJMZ32O7ERGWWQVZXATDDK3H7NDP4X?issuepage=14) Firmę wykreślono miesiąc po ogłoszeniu upadłości. [185](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3G7PGXEEPL66NVL6RKJJ36IKRK2ZXA73?issuepage=28) W czerwcu 1904 roku wpisano firmę Bernharda Austena, właściciela młyna parowego w Rzeczenicy. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2KX5VT7SM5Z6JQUJS6K3AE3VEFPK6QYL?issuepage=33) W lipcu 1919 roku przejął ją jego syn Bruno. [187](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VH4UG5LECKBHURVDKVVZ2VZDXPK2SNPM?issuepage=13) Czy to ten sam młyn, nie wiemy.
+W 1894 roku młyn parowy szukał żonatego młynarza, który umie też ciąć drewno. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_107_246879/page/n6) Trzy lata później wystawiono na sprzedaż młyn parowy, najpewniej ten sam. Należał do spadkobierców Albertine Lüder. Mełł zboże i ciął drewno. Czy należał do niego tartak z 1887 roku, nie wiemy. Ogłoszenie zachwalało najnowsze maszyny, „pański” dom z ogrodem i wielki plac na drewno. Chętni mieli przyjść 29 listopada 1897 roku o jedenastej do gospody Reisenera. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_247_264772/page/n6) Młyn stał przy szosie do dworca w Czarnem. Czy ktoś przyszedł, nie wiemy.
+
+W lipcu 1898 roku właścicielką firmy „F. G. Lüder” z Rzeczenicy została panna Hedwig Lüder. [184](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KLVJMZ32O7ERGWWQVZXATDDK3H7NDP4X?issuepage=14) 16 listopada 1900 roku w południe sąd w Czarnem ogłosił upadłość braci Alfreda i Oskara Lüderów z Rzeczenicy i ich firmy. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_272_260964/page/n5) Miesiąc później wykreślono firmę „F. G. Lüder”. [185](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3G7PGXEEPL66NVL6RKJJ36IKRK2ZXA73?issuepage=28) Czy bracia byli spadkobiercami Albertine Lüder i czy mieli ten młyn, nie wiemy.
+
+W czerwcu 1904 roku wpisano firmę Bernharda Austena, właściciela młyna parowego w Rzeczenicy. [186](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2KX5VT7SM5Z6JQUJS6K3AE3VEFPK6QYL?issuepage=33) W lipcu 1919 roku przejął ją jego syn Bruno. [187](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VH4UG5LECKBHURVDKVVZ2VZDXPK2SNPM?issuepage=13) Czy to ten sam młyn, nie wiemy.
 
 ![„Mühlengrundstücks-Verkauf”](assets/u_mlyn1897.webp)
 
@@ -350,13 +360,13 @@ W 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemic
 
 Tuż przed świętem Jom Kipur zatrzymał się w gospodzie Schülkego podróżny. Nazywał się Abraham Levy, w gazetach także Berthold. Był zecerem, czyli układał czcionki w drukarni. Miał 58 lat, urodził się w Warszawie. Podpici goście zaczęli z niego drwić i wypytywać o Chojnice. Potem rzucili się na niego. Wrócił do pokoju i zmarł od pobicia. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326) Datę 28 września podał sąd. Pierwsze gazety pisały o nocy dwa, trzy dni późniejszej. [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326)
 
-18 stycznia 1904 roku sąd w Chojnicach skazał ślusarza Maxa Hahna na rok więzienia za pobicie. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6) Drugiego oskarżonego, stróża nocnego, uniewinnił. Jedynego Żyda wśród wylosowanych przysięgłych odrzuciła obrona. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Gdzie pochowano Levy’ego, nie wiemy. Warto, żeby chociaż w tej kronice miał swoje miejsce.
+18 stycznia 1904 roku sąd w Chojnicach skazał ślusarza Maxa Hahna na rok więzienia za pobicie. Drugiego oskarżonego, stróża nocnego, uniewinnił. O procesie piszemy w następnym rozdzialiku. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6) Gdzie pochowano Levy’ego, nie wiemy.
 
 ![Sprawozdanie z procesu](assets/proces1904.webp)
 
 Początek relacji z sądu w Chojnicach. Wydrukowało ją pismo stowarzyszenia, które walczyło z antysemityzmem. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) W druku stoi 13 stycznia, ale dzienniki podały 18. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6)
 
-### Co gazety zrobiły ze śmierci Levy’ego
+### Gazety i proces
 
 Antysemici mieli wtedy w powiecie własnego posła, Otto Böcklera, i własną gazetę w Berlinie. Już w lutym 1900 roku ich mówcy przyjechali do Rzeczenicy na zebranie w gospodzie Reisenera. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSCQXRJ3PA7CMDHFBO2CU2RFFZVXBIPR?issuepage=7) Po śmierci Abrahama Levy’ego ta sama gazeta pisała o „Judenkrawall”, czyli o zamieszkach przeciw Żydom. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LYVWZVJH5G6LXAE332BR4T7XPI7M3A5S?issuepage=1) Zamieszek nie było. Pobito jednego podróżnego i ten człowiek umarł.
 
@@ -368,7 +378,7 @@ Rano gospodarz zajrzał do pokoju. Levy leżał i nie odpowiadał. Goście pora
 
 Lekarze powiedzieli w sądzie, że Levy umarł od pobicia. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Przysięgli uznali, że Hahn pobił go niebezpiecznym narzędziem. Na pytanie, czy pobicie było przyczyną śmierci, odpowiedzieli jednak „nie”. Prokurator żądał półtora roku więzienia. Sąd dał rok. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JT3Z5VIPPO2EJZHI5OMYIWGZJAOQPPJC?issuepage=4)
 
-Oskarżeni mówili, że Levy obraził ich wiarę. On sam nie mógł już na to odpowiedzieć. Jeden z obrońców, adwokat Gebauer, kierował w Chojnicach komitetem, który powstał po śmierci Wintera. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6) To on odrzucił jedynego Żyda wylosowanego na przysięgłego. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Stróż nocny zaprzeczał, że bił. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6) Inna relacja mówi, że przyznał się do kilku uderzeń. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Przysięgli uznali, że nie jest winny. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6)
+Oskarżeni mówili, że Levy obraził ich wiarę. On sam nie mógł już na to odpowiedzieć. Jeden z obrońców, adwokat Gebauer, kierował w Chojnicach komitetem, który powstał po śmierci Wintera. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6) To on odrzucił jedynego Żyda wylosowanego na przysięgłego. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Drugi oskarżony, stróż nocny, zaprzeczał, że bił. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6) Inna relacja mówi, że przyznał się do kilku uderzeń. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) Przysięgli uznali, że nie jest winny. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4ZE645ZWNKP46GIDLJP4HV7NEJZR6TGG?issuepage=6)
 
 ### Gałązki za dziesięć fenigów
 
@@ -408,13 +418,15 @@ Na listach z 1914 roku: Paul Strey. Z 1915 roku: Albert Hasse, Erich Borriß
 
 Paul Trabandt trafił na listy pięć razy, zawsze jako ranny. Cztery razy, od kwietnia 1915 do lipca 1916 roku, podano ten sam 9. pułk artylerii pieszej. [116](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Z marca 1918 roku jest sprostowanie: zginął Franz, a nie Albert Arndt. [116](https://doi.org/10.5281/zenodo.18330751) Najpewniej chodzi o Alberta Arndta z listy z 1915 roku. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+### Gospodarstwo na licytacji
+
 W styczniu 1917 roku sąd w [Czarnem](https://adamzorib.github.io/czarne/miasto/) miał sprzedać na przymusowej licytacji gospodarstwo małżeństwa Brüsch z Rzeczenicy. Miało prawie 60 hektarów. Termin wyznaczono na 24 stycznia. [208](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_014_169983/page/n7) Najpewniej nic z tego nie wyszło, bo pół roku później to samo gospodarstwo znowu było na liście, z terminem 10 lipca. [209](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_149_170136/page/n3) Jak skończyła się ta sprawa, nie wiemy.
 
 ## 1918–1945 · Lekarz, dwa hotele i dwie szkoły
 
 ### Spółdzielnia „Alamantho”
 
-W maju 1920 roku sąd w [Czarnem](https://adamzorib.github.io/czarne/) wpisał do rejestru spółdzielnię z Rzeczenicy o dziwnej nazwie „Alamantho”. To skrót niemieckich słów, które znaczą „wspólnota pracy, ziomkowie, Toruń”. Spółdzielnia przyjmowała wszelkie roboty na wspólny rachunek. Udział kosztował tysiąc marek. W zarządzie byli rolnik, magazynier i kupiec. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B5ZMODFDIJ5EMJ7FEOG5OHEWY2EBKON3?issuepage=35) Toruń kilka miesięcy wcześniej wrócił do Polski. Założyciele to więc najpewniej Niemcy, którzy stamtąd wyjechali. Rejestr tego nie mówi.
+Po pierwszej wojnie światowej wieś została w Niemczech. W maju 1920 roku sąd w [Czarnem](https://adamzorib.github.io/czarne/) wpisał do rejestru spółdzielnię z Rzeczenicy o dziwnej nazwie „Alamantho”. To skrót niemieckich słów, które znaczą „wspólnota pracy, ziomkowie, Toruń”. Spółdzielnia przyjmowała wszelkie roboty na wspólny rachunek. Udział kosztował tysiąc marek. W zarządzie byli rolnik, magazynier i kupiec. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B5ZMODFDIJ5EMJ7FEOG5OHEWY2EBKON3?issuepage=35) Toruń kilka miesięcy wcześniej wrócił do Polski. Założyciele to więc najpewniej Niemcy, którzy stamtąd wyjechali. Rejestr tego nie mówi.
 
 We wsi działała też spółdzielnia spożywców. Na jej udziałach widać, jak pieniądz tracił wartość. Wiosną 1922 roku udział kosztował 300 marek. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WMZ646SJQMRDY6NWNTNNGXFHSV23KYA3?issuepage=31) W kwietniu 1923 roku podniesiono go z dwóch na trzydzieści tysięcy. [161](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JW2UVAHZ4NYXESHLXAXIZOJRJXSA3U7?issuepage=39) We wrześniu z pięciu na trzydzieści milionów. [162](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FP6OCCZDPSSHQQQMAOWVYJAR2FPEUCBD?issuepage=36) Spółdzielnię wykreślono z rejestru w listopadzie 1929 roku. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XSXQYKTQVTTKHZMJ44FPN4Z7KM5YJ7J5?issuepage=18)
 
@@ -424,7 +436,7 @@ Spółdzielnia elektryczna w Rzeczenicy miała statut z 23 sierpnia 1920 roku
 
 ### Trzystu dziesięciu uczniów
 
-Po pierwszej wojnie światowej wieś została w Niemczech. W 1927 roku działały dwie szkoły. Do katolickiej chodziło 227 dzieci, do ewangelickiej 83. Uczyło ich ośmioro nauczycieli. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) Sześćdziesiąt lat wcześniej, w 1867 roku, do katolickiej szkoły chodziło prawie tyle samo dzieci: 225. Miała wtedy dwie klasy. [101](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9)
+W 1927 roku działały dwie szkoły. Do katolickiej chodziło 227 dzieci, do ewangelickiej 83. Uczyło ich ośmioro nauczycieli. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up) Sześćdziesiąt lat wcześniej, w 1867 roku, do katolickiej szkoły chodziło prawie tyle samo dzieci: 225. Miała wtedy dwie klasy. [101](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9)
 
 ![Dwie szkoły](assets/szk1927.webp)
 
@@ -538,6 +550,16 @@ Nauczyciel Józef Dworzecki przyjechał z Poznania w 1946 roku. Uczył prawie
 
 Po wojnie gmina nazywała się Leśniewo, potem Gwieździn, a jej urząd był w Rzeczenicy, bo tam znalazł się wolny dom. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) [53](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) We wrześniu 1947 roku w samej Rzeczenicy mieszkało 267 rodzin polskich i 59 ukraińskich, przesiedlonych z południowego wschodu. [45](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) W 1954 roku powstała gromada Rzeczenica, a od 1973 roku jest gmina Rzeczenica. [54](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [55](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
+### Gitara z deski
+
+W 1962 roku kilku chłopaków założyło zespół Melorytm, potem przemianowany na „itd”. Według gazety jeden z nich miał pierwszą gitarę elektryczną w powiecie. Zrobił ją z deski, a wzmacniacz z radia. Bęben zbudowali z obręczy wykutych w kuźni i psiej skóry. Nową nazwę wzięli z okładki czasopisma. Zdobyli wyróżnienie na przeglądzie zespołów wiejskich w Przemyślu. Grali do 1998 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
+### Perkusja za oknem
+
+W 2000 roku muzycy z „itd” opowiadali gazecie o swoich wyjazdach. Dat nie podali. Kiedy lecieli samolotem na przegląd do Przemyśla, jeden poszedł do toalety, a dwaj przyszli za nim zapalić. W Warszawie zatrzymali ich agenci, bo podejrzewali dywersję. Na dancingu w Przechlewie perkusiście zerwała się struna w pedale, więc wyrzucił perkusję przez okno. Na szczęście nikt pod nim nie stał, a po chwili ktoś wniósł ją z powrotem. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
+Naczelnik gminy był kiedyś w sporze z kierownikiem domu kultury i chciał rozwiązać zespół. Usłyszał, że nie on go zakładał. Muzycy grali przez jakiś czas w Człuchowie i wrócili, kiedy naczelnik odszedł. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
 ### Traktor i stróż
 
 Jesienią 1965 roku gazeta upomniała kółko rolnicze w Rzeczenicy. Mieszkaniec wsi aż dwa tygodnie prosił, żeby traktorzyści zaorali ziemię pod żyto babce, z którą mieszkał. Dziennikarz nie rozumiał dlaczego. [205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66045) Odpowiedzi kółka nie znamy.
@@ -573,16 +595,6 @@ Rok później wieś trafiła do gazet z lepszego powodu. Otwarto tu wystawę zn
 ### „Już nie ma”
 
 Jesienią 1981 roku, kiedy w sklepach brakowało towaru, gazeta wydrukowała list o Wiejskim Domu Towarowym w Rzeczenicy. Klientka pisała, że koleżanka sprzedawczyń nie stoi w kolejce, a dostaje więcej niż inni. Kiedy ludzie pytali o towar, który dopiero co wniesiono, słyszeli „już nie ma”. Autorka listu chciała tylko „odrobiny sprawiedliwości”. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3607) Co na to sklep, gazeta nie podała.
-
-### Gitara z deski
-
-W 1962 roku kilku chłopaków założyło zespół Melorytm, potem przemianowany na „itd”. Według gazety jeden z nich miał pierwszą gitarę elektryczną w powiecie. Zrobił ją z deski, a wzmacniacz z radia. Bęben zbudowali z obręczy wykutych w kuźni i psiej skóry. Nową nazwę wzięli z okładki czasopisma. Zdobyli wyróżnienie na przeglądzie zespołów wiejskich w Przemyślu. Grali do 1998 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
-
-### Perkusja za oknem
-
-W 2000 roku muzycy z „itd” opowiadali gazecie o swoich wyjazdach. Dat nie podali. Kiedy lecieli samolotem na przegląd do Przemyśla, jeden poszedł do toalety, a dwaj przyszli za nim zapalić. W Warszawie zatrzymali ich agenci, bo podejrzewali dywersję. Na dancingu w Przechlewie perkusiście zerwała się struna w pedale, więc wyrzucił perkusję przez okno. Na szczęście nikt pod nim nie stał, a po chwili ktoś wniósł ją z powrotem. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
-
-Naczelnik gminy był kiedyś w sporze z kierownikiem domu kultury i chciał rozwiązać zespół. Usłyszał, że nie on go zakładał. Muzycy grali przez jakiś czas w Człuchowie i wrócili, kiedy naczelnik odszedł. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
 ### Człowiek, który pisał kronikę
 
@@ -684,8 +696,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 VIII 1884** — Powstaje kasa pożyczkowa. [183](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IVJQ4TL7A4FOGSODAGL66M2VX3NZQUZZ?issuepage=14)
 
-**1 XII 1885** — Spis: 1871 mieszkańców. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
-
 **17 III 1887** — Wypadek w tartaku parowym. Właściciel umarł potem od ran. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_069_152520/page/n2)
 
 **1 VII 1888** — Zakaz picia i palenia dla chłopców przed szesnastką. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_141_153709/page/n2)
@@ -739,8 +749,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1907** — Fritz Römer spisuje rośliny z wiejskiej ulicy. [91](https://archive.org/details/jahresbericht00veregoog/page/n140)
 
 **III 1910** — Pastor Lüpke zbiera pieniądze dla dwóch rodzin po pożarze. [153](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SP274KMF2CUGQ7MXJOYZCHXI7XV3YS2H?issuepage=4)
-
-**1 XII 1910** — Spis: 1932 mieszkańców. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 **XI 1912** — Sąd wysyła auto po świadka. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_274_166772/page/n1)
 
@@ -802,8 +810,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 IX 1973** — W lasach nadleśnictwa pada rekordowy jeleń. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72773)
 
-**13 X 1981** — Gazeta drukuje list o kupowaniu poza kolejką. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3607)
-
 **2 III 2001** — Gazeta pisze o siedemnastu hodowcach gołębi. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
 
 **VIII 2001** — Gazeta o festynie w Rzewnicy i piosenkach puszczanych wstecz. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
@@ -811,8 +817,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 2002** — Kobieca drużyna strażacka. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
 **II 2005** — Właściciel tartaku ogłasza upadłość, zagrożonych jest 217 miejsc pracy. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81771)
-
-**VIII 2005** — Gazeta: strażacy z Rzeczenicy wygrywają zawody gminy. [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949)
 
 **25 III 2026** — Uroczysta sesja na 650 lat i kapsuła czasu. [46](https://weekendfm.pl/?n=125148&slug=rzeczenica-gwiezdzin-i-olszanowo-swietuja-650-lecie-obchody-zainaugurowaa-uroczysta-sesja-foto)
 
