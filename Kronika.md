@@ -260,6 +260,12 @@ W lipcu 1907 roku w Rzeczenicy zatrzymał się Fritz Römer, nauczyciel z Po
 
 Na wysypisku na wschód od wsi rósł trujący szczwół. [91](https://archive.org/details/jahresbericht00veregoog/page/n140)
 
+### Auto po chorego świadka
+
+W listopadzie 1912 roku w Chojnicach sądzono kogoś za fałszywą przysięgę. Świadek z Rzeczenicy nie przyjechał. Przysłał zaświadczenie od lekarza, że jest chory. Ale inni świadkowie powiedzieli, że rano widzieli go na podwórzu, całego i zdrowego. Sąd wysłał po niego samochód. Było to około trzydziestu kilometrów. Niecałą godzinę później świadek stał przed sądem. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_274_166772/page/n1) Nazwiska gazeta nie podała.
+
+W sierpniu tego samego roku Ludwig Zemke z Rzeczenicy i jego żona obchodzili złote gody. Od cesarza dostali pięćdziesiąt marek. [114](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_183_166668/page/n5)
+
 ## 1918–1945 · Lekarz, dwa hotele i dwie szkoły
 
 ### Trzystu dziesięciu uczniów
@@ -455,6 +461,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1907** — Fritz Römer spisuje rośliny z wiejskiej ulicy. [91](https://archive.org/details/jahresbericht00veregoog/page/n140)
 
 **1 XII 1910** — Spis: 1932 mieszkańców. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+
+**XI 1912** — Sąd wysyła auto po świadka. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_274_166772/page/n1)
 
 **1927** — Dwie szkoły i 310 dzieci. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n85/mode/1up)
 
@@ -1016,6 +1024,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 113. [„Der Gesellige”, Grudziądz, nr 195, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_195_259440/page/n4) · DE  
    Wiadomość o pszczołach gospodarza Schimmelpfenniga, sierpień 1899 — Odczyt ze skanu · XII 2026
+
+114. [„Die Presse”, Toruń, nr 183, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_183_166668/page/n5) · DE  
+   Wiadomość z 5 sierpnia: złote gody w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+115. [„Die Presse”, Toruń, nr 274, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_274_166772/page/n1) · DE  
+   Wiadomość z Chojnic z 18 listopada: auto po świadka z Rzeczenicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
