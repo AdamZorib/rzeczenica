@@ -228,6 +228,10 @@ Od 1 lipca 1888 roku chłopcom przed szesnastymi urodzinami nie wolno było w 
 
 Wiadomość z powiatu, 15 czerwca 1888 roku. W drugim wierszu nazwa Stegers, czyli Rzeczenica. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_141_153709/page/n2)
 
+### Nawóz na spółkę
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Rzeczenicę połączono z Gwieździnem i [Krępskiem](https://adamzorib.github.io/krepsk/#spis1910). Przewodniczył naczelnik okręgu Schulz z Rzeczenicy, a zastępował go nauczyciel Ostrowitzki z Krępska. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### W samo południe
 
 14 maja 1894 roku w południe, w wielkim upale, zapaliło się u gospodarza Mausolfa. Prowadził też we wsi pocztę. Spłonęły wszystkie jego stodoły i obory, a z nimi sąsiednie budynki gospodarza Arendta. Zginęły dwa konie. Dwa źrebięta i jeden mężczyzna zostali ciężko poparzeni albo ranni. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_112_246884/page/n2)
@@ -508,6 +512,18 @@ Zgłosiło się dwudziestu sześciu rolników. Grugiel wysłał po dwóch do ka�
 
 Byli to partyzanci majora Zygmunta Szendzielarza „Łupaszki”. Walczyli z władzą komunistyczną. Rano pod Bobolicami zabrali ciężarówkę dwóm radzieckim żołnierzom. Zaprowadzili ich do pustego domu i tam do nich strzelili. Kierowca zginął, drugi żołnierz był ranny. W Bobolicach wóz szybko przemalowano. Po naprawie pojechali boczną drogą w stronę [Przechlewa](https://adamzorib.github.io/przechlewo/#maj1946). [92](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
 
+### Ksander, czyli Zander
+
+Na początku 1947 roku dziennik urzędowy ze Szczecina drukował wykazy przedsiębiorstw, które przechodziły na własność państwa. Właściciele mogli w ciągu trzydziestu dni zgłosić sprzeciw. [201](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) Z Rzeczenicy są tam tartak, stolarnia, młyn elektryczny, dwie piekarnie, wytwórnia skrzynek i trzy stacje benzynowe. [199](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [200](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) [201](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up)
+
+Piekarz „Gustaw Ksander” to najpewniej Gustav Zander. W książce telefonicznej z 1942 roku ma w Rzeczenicy piekarnię. [200](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) [202](https://archive.org/details/rtb-1-aach-berlichingen/RTB_5_Raab-Zygry/page/n393/mode/1up) Wytwórnia skrzynek z drewna należała do Franza Wihla, a stolarnia mechaniczna do Paula Wernera. Stacje benzynowe należały do Ericha Manteuffla, Karla Zöllera i Paula Lambrechta. [201](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up)
+
+![„Gustaw Ksander”](assets/u_ksander1947.webp)
+
+Wiersze z wykazu z 15 marca 1947 roku. Najpewniej chodzi o piekarza Gustava Zandera. [200](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up)
+
+Tartak zapisano w styczniu na „Fr. Austena”, najpewniej Franza, a w lutym na Brunona. [198](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) [199](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) Bruno przejął w 1919 roku firmę ojca, Bernharda. [187](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VH4UG5LECKBHURVDKVVZ2VZDXPK2SNPM?issuepage=13) W książce z 1942 roku jako fabrykant jest jednak znowu Bernhard Austen. [202](https://archive.org/details/rtb-1-aach-berlichingen/RTB_5_Raab-Zygry/page/n393/mode/1up) Franz miał tartaki w [Nowej Wsi](https://adamzorib.github.io/nowa-wies/#tartak) i Przechlewku. [199](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) Jak byli spokrewnieni, nie wiemy.
+
 ### Wójt w ziemniakach
 
 Jesienią 1947 roku wieczorem zajechał do wsi samochód. Uzbrojeni ludzie szukali wójta. Ten uciekł w pole i schował się w ziemniakach. Napastnicy zabrali broń z posterunku i towar ze sklepu. Nosić kazali czternastoletniemu chłopcu. W lesie dali mu czekoladę i puścili do domu. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) Nikogo nie złapano.
@@ -648,6 +664,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 VII 1888** — Zakaz picia i palenia dla chłopców przed szesnastką. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_141_153709/page/n2)
 
+**24 I 1889** — Rolnicy z Rzeczenicy, Gwieździna i Krępska mają razem kupować nawozy. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 **VII 1889** — Parobek Becker wyoruje skarb z epoki brązu. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245)
 
 **14 V 1894** — Pożar u Mausolfa i Arendta. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_112_246884/page/n2)
@@ -735,6 +753,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 I 1946** — Rusza tartak. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
 **30 IV 1946** — Ciężarówka partyzantów psuje się za Rzeczenicą. [92](https://edukacja.ipn.gov.pl/download/210/502459/TLabuszewskiOddzialypartyzanckie5BrygadyWilenskiejAKnaPomorzuWarmiiiMazurach1945.pdf)
+
+**I–III 1947** — Tartak, młyn, piekarnie i stacje benzynowe na wykazach przedsiębiorstw, które przejmuje państwo. [199](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [200](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) [201](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up)
 
 **jesień 1947** — Napad na posterunek i sklep. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
@@ -1542,6 +1562,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 197. [Stenographische Berichte des Hauses der Abgeordneten, 1875, sprawozdanie o wyborach w okręgu Chojnice–Człuchów](https://www.digitale-sammlungen.de/de/view/bsb11309213?page=739) · DE  
    Landrat von Oven wygrał 4 XI 1873 głosami 233 do 229. 20 V 1874 komisja jednomyślnie uznała wybór za nieważny, ale sesja się skończyła. — Tekst rozpoznany maszynowo · XII 2026
+
+198. [Szczeciński Dziennik Wojewódzki, nr 1, 14 I 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) · PL  
+   Poz. 7, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 9, nr 1084: tartak, Stegers, Fr. Austen. — Odczyt ze skanu · XII 2026
+
+199. [Szczeciński Dziennik Wojewódzki, nr 3, 14 II 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) · PL  
+   Poz. 19, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 47, nr 1637: tartak, Stegers, Bruno Austen; nr 1638 i 1653: Franz Austen, Nowa Wieś i Przechlewo Młyn. — Odczyt ze skanu · XII 2026
+
+200. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n48/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 147, nr 3734 i 3735: dwie piekarnie, przy drugiej „Gustaw Ksander”; s. 124, nr 3031: stolarnia; s. 158: młyn elektryczny. — Odczyt ze skanu · XII 2026
+
+201. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n3/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 173: wstęp i termin 30 dni; s. 176, nr 4587 i 4593: skrzynki drewniane, Wihl Franz, i stolarnia, Werner Paul; s. 185, nr 4806–4808: trzy stacje benzynowe. — Odczyt ze skanu · XII 2026
+
+202. [Reichs-Telefonbuch 1942, t. 5 (Raab–Zygry)](https://archive.org/details/rtb-1-aach-berlichingen/RTB_5_Raab-Zygry/page/n393/mode/1up) · DE  
+   S. 388, centrala Stegers: „Austen, Bernh., Fabrikbesitzer” i „Zander, Gustav, Bäckerei”. — Odczyt ze skanu · XII 2026
+
+203. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W szóstym Rzeczenica, Gwieździn i Krępsk. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
