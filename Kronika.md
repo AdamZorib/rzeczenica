@@ -226,6 +226,10 @@ Z młyna pod wsią wyszli Heliodor i Martin Goerke. Heliodor zdał maturę w 
 
 Wieczorem w trzeci dzień Zielonych Świąt 1898 roku kilku młodych gospodarzy i parobków ścigało się wozami na szosie z Rzeczenicy do Czarnego. Syn chałupnika z Rzeczenicy chciał wyprzedzić innych. Za bardzo zjechał na drugą stronę szosy i potrącił robotnika, który szedł tam pieszo. Robotnik umarł po kilku dniach. Woźnica dostał dziewięć miesięcy więzienia. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_168_259224/page/n1)
 
+### Dwa roje w jednym ulu
+
+Latem 1899 roku u gospodarza Schimmelpfenniga z Rzeczenicy wyroiły się pszczoły. Dwa duże roje weszły do jednego ula i zostały tam razem. Zabudowały plastrami cały ul ze słomy. Potem napełniły jeszcze skrzynkę postawioną na górze. Było w niej około dziewięciu, dziesięciu kilogramów miodu. Druga skrzynka była pełna już w połowie. Gazeta z Grudziądza podała to jako dowód, ile potrafi naprawdę silny rój. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_195_259440/page/n4)
+
 ### No, to teraz liczcie
 
 W grudniu 1900 roku liczono w Prusach drzewa owocowe. Pewien gospodarz z Rzeczenicy od razu nabrał podejrzeń. Uznał, że chodzi o jedno: żeby płacił jeszcze większe podatki. Długo nie myślał. Chwycił siekierę i ściął wszystkie swoje drzewa. „No, to teraz liczcie!”, tak kończy się ta historia w gdańskiej gazecie. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2) Gazeta nazwała go „mądrym człowiekiem ze wsi”. Nazwiska nie podała.
@@ -437,6 +441,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **31 V 1898** — Wyścig wozów na szosie kończy się śmiercią robotnika. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_168_259224/page/n1)
 
 **3 XI 1898** — Skreślono ośmiu elektorów z Rzeczenicy. Komisja w Berlinie uznała potem, że niesłusznie. [99](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17)
+
+**lato 1899** — Dwa roje mieszkają w jednym ulu. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_195_259440/page/n4)
 
 **XII 1900** — Gospodarz ścina drzewa, żeby ich nie policzono. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2)
 
@@ -1007,6 +1013,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 112. [„Der Gesellige”, Grudziądz, nr 66, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_066_257570/page/n1) · DE  
    Zgoda na składkę na kościół w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+113. [„Der Gesellige”, Grudziądz, nr 195, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_195_259440/page/n4) · DE  
+   Wiadomość o pszczołach gospodarza Schimmelpfenniga, sierpień 1899 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
