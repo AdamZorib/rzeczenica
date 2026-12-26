@@ -216,6 +216,8 @@ Wiadomość z powiatu, 15 czerwca 1888 roku. W drugim wierszu nazwa Stegers, 
 
 14 maja 1894 roku w południe, w wielkim upale, zapaliło się u gospodarza Mausolfa. Prowadził też we wsi pocztę. Spłonęły wszystkie jego stodoły i obory, a z nimi sąsiednie budynki gospodarza Arendta. Zginęły dwa konie. Dwa źrebięta i jeden mężczyzna zostali ciężko poparzeni albo ranni. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_112_246884/page/n2)
 
+Trzy lata wcześniej w Człuchowie powstał sąd do sporów o nowe renty dla starych i niezdolnych do pracy robotników. Wśród ławników było dwóch ludzi z Rzeczenicy: naczelnik gminy Mausolf ze strony pracodawców i robotnik Johann Werner ze strony ubezpieczonych. [169](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Czy to ten sam Mausolf, nie wiemy.
+
 ### Ewangelicy w szkolnych ławkach
 
 Ewangelicy mieli dzwony, ale nie mieli kościoła. Oba odlano ze stali i poświęcono w 1884 roku. Kolejne lata nabożeństwa odbywały się w szkole. Izba mieściła sześćdziesiąt osób, a wiernych z dwóch wsi było osiemset. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
@@ -442,6 +444,10 @@ Niemcy przygotowali wieś do obrony i zaminowali podejścia. [75](http://milite
 
 Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej czterej mężczyźni z Rzeczenicy, którzy służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny: rolnicy Paul Blank i Franz Hoffmann, obaj z rocznika 1904, i dwaj robotnicy leśni po pięćdziesiątce, Franz Rudnick i Otto Strömer. Ślad po Strömerze urywa się w styczniu 1945 roku aż w Gołdapi. [81](https://archive.org/details/vc-vermiss/page/n4)
 
+### Trzy lata w ukryciu
+
+Salli Bähr urodził się w Rzeczenicy 27 marca 1899 roku. Był Żydem. Miał być deportowany. Przez około trzy lata się ukrywał i przeżył. Po wojnie mieszkał w Berlinie. W listopadzie 1945 roku jego nazwisko wydrukowała gazeta „Aufbau” w Nowym Jorku. Pod tym samym adresem zapisano kobietę i jedenastoletniego chłopca o tym samym nazwisku. Oni też się ukrywali. [170](https://www.deutsche-digitale-bibliothek.de/newspaper/item/US4JWLK3AJFUA5JT7FNY7MWACMQ2VASW?issuepage=21) Mieszkała tam również [Doris Bähr z Lędyczka](https://adamzorib.github.io/ledyczek/#obywatele1938), która wróciła z obozu. Pokrewieństwa lista nie podaje. [170](https://www.deutsche-digitale-bibliothek.de/newspaper/item/US4JWLK3AJFUA5JT7FNY7MWACMQ2VASW?issuepage=21)
+
 ## Od 1945 · Trzynaście krów i bocian w kapsule
 
 ### Dwie noce w bufecie
@@ -659,6 +665,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 VII 1945** — Edmund Budzyński wraca do piekarni, w której pracował w czasie wojny. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
 **1 IX 1945** — Rusza polska szkoła, trzynaścioro uczniów. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
+
+**9 XI 1945** — „Aufbau” wymienia Sallego Bähra z Rzeczenicy wśród Żydów, którzy przeżyli i są w Berlinie. [170](https://www.deutsche-digitale-bibliothek.de/newspaper/item/US4JWLK3AJFUA5JT7FNY7MWACMQ2VASW?issuepage=21)
 
 **15 I 1946** — Rusza tartak. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129)
 
@@ -1373,6 +1381,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 168. [Sächsische Dorfzeitung und Elbgaupresse, 16 VI 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IN5HWCP2LZHRJTSDTXR6GP2LG43NWAAM?issuepage=9) · DE  
    S. 9: pożar dziewiętnastu budynków w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+169. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
+   S. 7: ławnicy sądu rozjemczego w Człuchowie, wśród nich Mausolf i Werner z Rzeczenicy. — Odczyt ze skanu · XII 2026
+
+170. [Aufbau (Nowy Jork), 9 XI 1945](https://www.deutsche-digitale-bibliothek.de/newspaper/item/US4JWLK3AJFUA5JT7FNY7MWACMQ2VASW?issuepage=21) · DE  
+   S. 21: lista Żydów, którzy żyli w Berlinie. Litera b oznacza ludzi, którzy się ukrywali. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
