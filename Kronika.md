@@ -190,7 +190,7 @@ Szkoły były dwie. W 1887 roku do katolickiej chodziło 255 dzieci. Uczyli je
 
 Jesienią 1873 roku landrat von Oven z Człuchowa chciał zostać posłem do pruskiego sejmu. Posłów nie wybierali wtedy zwykli wyborcy, tylko elektorzy, których wskazały wsie. Rzeczenica miała ich sześciu. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
-Po wyborach do Berlina przyszły skargi, że urzędnicy kusili elektorów obietnicami. [Koczale](https://adamzorib.github.io/koczala/#glosy) obiecywano pieniądze na nauczyciela. „Podobne obietnice i upomnienia” miały dostać Brzezie i Rzeczenica. Komisja sejmowa sprawdziła listy. Głosowano 4 listopada w Chojnicach i cała szóstka z Rzeczenicy nie poparła landrata. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425) Co im obiecano i kim byli, druk nie mówi.
+Po wyborach do Berlina przyszły skargi, że urzędnicy kusili elektorów obietnicami. [Koczale](https://adamzorib.github.io/koczala/#glosy) obiecywano pieniądze na nauczyciela. „Podobne obietnice i upomnienia” miały dostać Brzezie i Rzeczenica. Komisja sejmowa sprawdziła listy. Głosowano 4 listopada w Chojnicach i cała szóstka z Rzeczenicy nie poparła landrata. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425) Landrat i tak wygrał, 233 głosami do 229. W maju 1874 roku komisja uznała te wybory za nieważne, ale posłowie nie zdążyli zagłosować. [197](https://www.digitale-sammlungen.de/de/view/bsb11309213?page=739) Co im obiecano i kim byli, druk nie mówi.
 
 ![I tak nie zagłosowali](assets/nie-posluchali-1874.webp)
 
@@ -342,7 +342,7 @@ Ojciec nie chciał ruszać w tak daleką drogę. Syn zadbał o to, żeby miał
 
 ### 28 września 1903 roku
 
-W 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici oskarżyli o to Żydów, bez żadnego dowodu. W Rzeczenicy też nękano wtedy żydowskich sąsiadów. [37](https://www.digitale-sammlungen.de/de/view/bsb12059645?page=71) W 1895 roku mieszkało ich we wsi 25, w 1905 roku dziewięcioro, w 1910 już tylko troje. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+W 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici oskarżyli o to Żydów, bez żadnego dowodu. W kwietniu 1900 roku gazety napisały, że także w Rzeczenicy mocno dano się we znaki żydowskim mieszkańcom. [37](https://www.digitale-sammlungen.de/de/view/bsb12059645?page=71) [196](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OHSFDQ3XJYLQK4HZPUTO4GQ7S7UMVRQP?issuepage=3) W 1895 roku mieszkało ich we wsi 25, w 1905 roku dziewięcioro, w 1910 już tylko troje. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 Tuż przed świętem Jom Kipur zatrzymał się w gospodzie Schülkego podróżny. Nazywał się Abraham Levy, w gazetach także Berthold. Był zecerem, czyli układał czcionki w drukarni. Miał 58 lat, urodził się w Warszawie. Podpici goście zaczęli z niego drwić i wypytywać o Chojnice. Potem rzucili się na niego. Wrócił do pokoju i zmarł od pobicia. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27) [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326) Datę 28 września podał sąd. Pierwsze gazety pisały o nocy dwa, trzy dni późniejszej. [38](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=326)
 
@@ -1536,6 +1536,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 195. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 7 VIII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3BMOCFVBLDO4ACPTNDA6DXTG57RZ6EV?issuepage=13) · DE  
    S. 13, sąd w Czarnem, 31 VII 1931: firma „G. Baum Nachfolger” wykreślona. — Odczyt ze skanu · XII 2026
+
+196. [Berliner Neueste Nachrichten, 20 IV 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OHSFDQ3XJYLQK4HZPUTO4GQ7S7UMVRQP?issuepage=3) · DE  
+   S. 3, wiadomość z Chojnic z 18 kwietnia, za „Danziger Zeitung”: zajścia w Przechlewie, „auch in Stegers sind die jüdischen Einwohner hart bedrängt worden”. — Tekst rozpoznany maszynowo · XII 2026
+
+197. [Stenographische Berichte des Hauses der Abgeordneten, 1875, sprawozdanie o wyborach w okręgu Chojnice–Człuchów](https://www.digitale-sammlungen.de/de/view/bsb11309213?page=739) · DE  
+   Landrat von Oven wygrał 4 XI 1873 głosami 233 do 229. 20 V 1874 komisja jednomyślnie uznała wybór za nieważny, ale sesja się skończyła. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
