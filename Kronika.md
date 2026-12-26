@@ -280,7 +280,7 @@ Po polsku: miejscowość bogato się przystroiła. Wiadomość z 20 czerwca. [1
 
 W grudniu 1900 roku liczono w Prusach drzewa owocowe. Pewien gospodarz z Rzeczenicy od razu nabrał podejrzeń. Uznał, że chodzi o jedno: żeby płacił jeszcze większe podatki. Długo nie myślał. Chwycił siekierę i ściął wszystkie swoje drzewa. „No, to teraz liczcie!”, tak kończy się ta historia w gdańskiej gazecie. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2) Gazeta nazwała go „mądrym człowiekiem ze wsi”. Nazwiska nie podała.
 
-Dwa lata wcześniej, w lipcu 1898 roku, zjechali się w Rzeczenicy nauczyciele z powiatu. Jeden z nich pokazał im lekcję o tym, jak z pestki wyhodować drzewko. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221/page/n4) Więcej o nim jest w kronice [Jęcznik](https://adamzorib.github.io/jeczniki/).
+Dwa lata wcześniej, w lipcu 1898 roku, zjechali się w Rzeczenicy nauczyciele z powiatu. Jeden z nich pokazał im lekcję o tym, jak z pestki wyhodować drzewko. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221/page/n4) Więcej o nim jest w kronice [Jęcznik](https://adamzorib.github.io/jeczniki/). Taka narada była tu już 4 lipca 1892 roku. Przyjechało osiemdziesięciu ośmiu nauczycieli i kilku duchownych. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_156_245898/page/n4)
 
 ![„So, nun zählt sie!”](assets/u_jablonie1900.webp)
 
@@ -1189,6 +1189,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 136. [„Der Gesellige”, Grudziądz, nr 143, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250/page/n1) · DE  
    Święto powiatowego związku byłych żołnierzy w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+137. [„Der Gesellige”, Grudziądz, nr 156, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_156_245898/page/n4) · DE  
+   Wiadomość z 5 lipca: narada nauczycieli w Rzeczenicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
