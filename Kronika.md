@@ -128,6 +128,10 @@ Ogłoszenie Ferdinanda Longere. W szóstym wierszu obietnica: „wetkane imiona
 
 Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez [Biały Bór](https://adamzorib.github.io/bialy-bor/) do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404) W 1898 roku z poczty można już było także zadzwonić, na przykład do Człuchowa albo [Debrzna](https://adamzorib.github.io/debrzno/). Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
+### Siedemnaście osób ze 168
+
+Pod koniec 1861 roku w Rzeczenicy mieszkało siedemnaścioro [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). Należeli do [zboru w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci). Miał on 168 osób, rozrzuconych po wielu miejscowościach. Z żadnej innej wsi w powiecie człuchowskim nie należało do niego tylu ludzi. [118](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
+
 ### Rok 1863
 
 8 marca 1863 roku w domu piekarza Augusta Blocka znaleziono martwego siedmioletniego pasierba, Hermanna Gansena. Rodzice mówili o wypadku. Sprawa mogła się na tym skończyć. Kilku mieszkańców nie uwierzyło i napisało do prokuratury list bez podpisu. Śledztwo wykazało, że piekarz był zadłużony, a chłopiec miał spadek po ojcu. Sąd przysięgłych w Chojnicach skazał Blocka na śmierć. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764) Czy wyrok wykonano, nie wiadomo.
@@ -135,6 +139,12 @@ Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka pr
 ### Trzej proboszczowie
 
 Latem 1850 roku maturę w Chojnicach zdało dwóch chłopaków z Rzeczenicy, Nathanael Fritz i Martin Meier. Obaj mieli po dwadzieścia jeden lat i obaj pojechali do Wrocławia uczyć się teologii. [82](https://archive.org/details/kpbc.umk.pl.545_konitz_jahresberichtuber_1850_001_212500/page/n46) Trzy lata wcześniej zrobił to samo Franz Gehrke z młyna pod wsią. Wszyscy trzej zostali proboszczami. [83](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n106) [84](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32)
+
+### Człowiek od koni pocztowych
+
+J. Heinrich był w Rzeczenicy poczthalterem, czyli trzymał konie dla poczty. Zimą z 1869 na 1870 rok zapisał się na udziały w kolei z Węgorzyna do Chojnic, na 200 talarów. Tyle samo zapisał przy swoim nazwisku wolny sołtys W. Arndt. [117](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) W 1874 roku jakiś Arndt był zastępcą urzędnika stanu cywilnego. [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Czy ten sam, nie wiemy.
+
+Nie wiemy też, czy obaj zapłacili, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [117](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Kolej zbudowano, ale Rzeczenicę ominęła.
 
 ### Nowy kościół
 
@@ -424,7 +434,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1851** — Rusza poczta z Miastka do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380)
 
+**koniec 1861** — Siedemnaście osób ze wsi należy do zboru baptystów w Czarnem. [118](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
+
 **8 III 1863** — Śmierć siedmioletniego Hermanna Gansena. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764)
+
+**IV 1870** — Lista zapisów na udziały w kolei, a na niej poczthalter Heinrich. [117](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 **1871** — 188 domów i 1685 mieszkańców. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
@@ -1047,6 +1061,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 116. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 325 wpisów z miejscem Stegers, Kreis Schlochau, 247 różnych nazwisk z imieniem, 51 ze słowem „tot”. Także z przekręconą nazwą, na przykład Steegers. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+117. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
+   S. 46, poz. 278–279: J. Heinrich, Posthalter, i W. Arndt, Freischulze. Obaj Stegers, po 200 talarów. Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+118. [G. v. Hirschfeld, Religionsstatistik der Preußischen Monarchie, Arnsberg 1866](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) · DE  
+   S. 90–91, dział „Baptisten”, stan z końca 1861 roku: zbór w Czarnem (Hammerstein) ma 168 osób, w tym 17 w Stegers — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
