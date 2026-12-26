@@ -264,6 +264,10 @@ Na wysypisku na wschód od wsi rósł trujący szczwół. [91](https://archive.o
 
 W listopadzie 1912 roku w Chojnicach sądzono kogoś za fałszywą przysięgę. Świadek z Rzeczenicy nie przyjechał. Przysłał zaświadczenie od lekarza, że jest chory. Ale inni świadkowie powiedzieli, że rano widzieli go na podwórzu, całego i zdrowego. Sąd wysłał po niego samochód. Było to około trzydziestu kilometrów. Niecałą godzinę później świadek stał przed sądem. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_274_166772/page/n1) Nazwiska gazeta nie podała.
 
+![„Ein Zeuge aus Stegers”](assets/u_swiadek1912.webp)
+
+Po polsku: świadek z Rzeczenicy. Wiadomość z sądu w Chojnicach z 18 listopada 1912 roku. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_274_166772/page/n1)
+
 W sierpniu tego samego roku Ludwig Zemke z Rzeczenicy i jego żona obchodzili złote gody. Od cesarza dostali pięćdziesiąt marek. [114](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_183_166668/page/n5)
 
 ## 1918–1945 · Lekarz, dwa hotele i dwie szkoły
