@@ -214,6 +214,10 @@ Zagrody stracili piekarz Kluck, karczmarz Reisner i gospodarz Below. U Streya 
 
 Pół roku później w Dessau opowiadano o karczmarzu z Rzeczenicy, któremu spłonął dom. [97](https://www.digitale-sammlungen.de/de/view/bsb11810817?page=206) Najpewniej chodziło o Reisnera.
 
+### Grzyby na obiad
+
+W maju 1896 roku rodzina gospodarza Nitza z Rzeczenicy zjadła grzyby. Gazeta nazwała je smardzami. Było ich pięcioro, sami dorośli. Wszyscy ciężko się zatruli. Lekarz próbował ratować żonę gospodarza, ale zmarła. Pozostali 20 maja byli jeszcze w wielkim niebezpieczeństwie. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_120_257683/page/n2) Czy wyzdrowieli i czy to naprawdę były smardze, nie wiemy.
+
 ### Kula wielkości pięści
 
 30 lipca 1896 roku po dusznym dniu przyszła burza. Około szóstej wydawało się, że już minęła. Nauczyciel Kollin poszedł do szkolnej pompy po wodę. Poruszył kilka razy dźwignią i zobaczył, jak ze strumieniem wody spływa powoli do wiadra iskra „wielka niemal jak pięść, w kształcie kuli”. Chwilę potem zagrzmiało. Nauczyciel nic nie poczuł. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
@@ -236,17 +240,49 @@ Z młyna pod wsią wyszli Heliodor i Martin Goerke. Heliodor zdał maturę w 
 
 Wieczorem w trzeci dzień Zielonych Świąt 1898 roku kilku młodych gospodarzy i parobków ścigało się wozami na szosie z Rzeczenicy do Czarnego. Syn chałupnika z Rzeczenicy chciał wyprzedzić innych. Za bardzo zjechał na drugą stronę szosy i potrącił robotnika, który szedł tam pieszo. Robotnik umarł po kilku dniach. Woźnica dostał dziewięć miesięcy więzienia. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_168_259224/page/n1)
 
+### Gość z więzienia
+
+W 1898 roku trzej mężczyźni z Rzeczenicy siedzieli w więzieniu za pobicie. Siedział tam też dwudziestoletni syn gospodarza z innej wsi, karany już za oszustwa i fałszowanie dokumentów. Wyszedł 30 września. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_293_259358/page/n1)
+
+31 października i 7 listopada odwiedził żony tamtych trzech. Mówił, że przysyła go prokuratura. Obiecywał, że mężowie wyjdą na wolność. Od jednej wyłudził 92 marki, od drugiej prawie 264, od trzeciej prawie 329. Kobiety nie miały takich pieniędzy. Pożyczały, gdzie się dało, i sprzedawały świnie z chlewa. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_293_259358/page/n1)
+
+W grudniu sąd w Chojnicach skazał oszusta na sześć lat ciężkiego więzienia i 1200 marek grzywny. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_293_259358/page/n1) Gazeta napisała tylko „Stegers”, bez powiatu. Sprawa toczyła się w Chojnicach, więc najpewniej chodzi o naszą Rzeczenicę.
+
 ### Dwa roje w jednym ulu
 
 Latem 1899 roku u gospodarza Schimmelpfenniga z Rzeczenicy wyroiły się pszczoły. Dwa duże roje weszły do jednego ula i zostały tam razem. Zabudowały plastrami cały ul ze słomy. Potem napełniły jeszcze skrzynkę postawioną na górze. Było w niej około dziewięciu, dziesięciu kilogramów miodu. Druga skrzynka była pełna już w połowie. Gazeta z Grudziądza podała to jako dowód, ile potrafi naprawdę silny rój. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_195_259440/page/n4)
+
+### Choroba w ulach
+
+Jesienią 1898 roku pszczelarze spod Rzeczenicy skarżyli się na [zgnilca](https://adamzorib.github.io/czarne/slownik.html#zgnilec). Tak samo było pod Toruniem. Związek pszczelarzy wysłał w oba miejsca wędrownego nauczyciela Hahna. Miał rozpoznać chorobę i doradzić, co robić. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_257_259318/page/n4) Na 12 października zapowiadano w Rzeczenicy jego wykład o hodowli pszczół. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_238_259299/page/n4) Ile uli tu zachorowało, nie wiemy.
+
+29 lipca 1900 roku, za namową Hahna, powstało w Rzeczenicy towarzystwo pszczelarzy. Przewodniczącym wybrano gospodarza Schimmelpfenniga, najpewniej tego od dwóch rojów. Od razu postanowiono się ubezpieczyć, na wypadek gdyby pszczoły zrobiły komuś szkodę. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_177_260852/page/n4)
+
+![„Ein bienenwirthschaftlicher Verein”](assets/u_pszczelarze1900.webp)
+
+Po polsku: towarzystwo pszczelarzy. Wiadomość z 29 lipca. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_177_260852/page/n4)
 
 ### No, to teraz liczcie
 
 W grudniu 1900 roku liczono w Prusach drzewa owocowe. Pewien gospodarz z Rzeczenicy od razu nabrał podejrzeń. Uznał, że chodzi o jedno: żeby płacił jeszcze większe podatki. Długo nie myślał. Chwycił siekierę i ściął wszystkie swoje drzewa. „No, to teraz liczcie!”, tak kończy się ta historia w gdańskiej gazecie. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2) Gazeta nazwała go „mądrym człowiekiem ze wsi”. Nazwiska nie podała.
 
+Dwa lata wcześniej, w lipcu 1898 roku, zjechali się w Rzeczenicy nauczyciele z powiatu. Jeden z nich pokazał im lekcję o tym, jak z pestki wyhodować drzewko. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221/page/n4) Więcej o nim jest w kronice [Jęcznik](https://adamzorib.github.io/jeczniki/).
+
 ![„So, nun zählt sie!”](assets/u_jablonie1900.webp)
 
 Gazeta z Gdańska o gospodarzu z Rzeczenicy, który ściął wszystkie drzewa owocowe. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2)
+
+### Para i drewno
+
+W Rzeczenicy pracował tartak na parę. 17 marca 1887 roku przed południem koło w tartaku porwało jego właściciela. Zmarł od ran. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_069_152520/page/n2) Nazwiska gazeta nie podała.
+
+W 1894 roku młyn parowy szukał żonatego młynarza, który umie też ciąć drewno. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_107_246879/page/n6) Trzy lata później wystawiono na sprzedaż młyn parowy, najpewniej ten sam. Należał do spadkobierców Albertine Lüder. Mełł zboże i ciął drewno. Czy należał do niego tartak z 1887 roku, nie wiemy. Ogłoszenie zachwalało najnowsze maszyny, „pański” dom z ogrodem i wielki plac na drewno. Chętni mieli przyjść 29 listopada 1897 roku o jedenastej do gospody Reisenera. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_247_264772/page/n6) Młyn stał przy szosie do dworca w Czarnem. Czy ktoś przyszedł, nie wiemy. 16 listopada 1900 roku w południe sąd w Czarnem ogłosił upadłość braci Alfreda i Oskara Lüderów z Rzeczenicy i ich firmy. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_272_260964/page/n5) Czy byli spadkobiercami Albertine Lüder i czy mieli ten młyn, nie wiemy.
+
+![„Mühlengrundstücks-Verkauf”](assets/u_mlyn1897.webp)
+
+Po polsku: sprzedaż młyna. Stegers to dawna nazwa Rzeczenicy. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_247_264772/page/n6)
+
+We wsi była także królewska kasa leśna. Kto na przykład w lutym 1897 roku kupił w Przechlewie drewno z państwowego lasu, płacił w Rzeczenicy. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_016_263986/page/n5) Jesienią 1898 roku zapowiadano, że kasa przeniesie się później do [Czarnego](https://adamzorib.github.io/czarne/). [124](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
 
 ### 28 września 1903 roku
 
@@ -374,6 +410,10 @@ Na początku 1972 roku przyjechał do wsi oszust, który od miesięcy krążył
 
 Rok później wieś trafiła do gazet z lepszego powodu. Otwarto tu wystawę znaczków, 51 zbiorów młodzieży wiejskiej z całego województwa. Najwyższą nagrodę dostał chłopak z Rzeczenicy. Gazeta zapewniała, że to pierwsza taka wystawa w Polsce. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72760) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72788)
 
+### Jeleń za osiemdziesiąt tysięcy
+
+23 września 1973 roku myśliwy z Austrii zastrzelił w lasach nadleśnictwa Rzeczenica wielkiego jelenia. Samo poroże ważyło ponad jedenaście kilogramów. Takiego okazu nie było w województwie od lat. Leśniczy, który był na polowaniu, wycenił zdobycz na ponad 80 tysięcy złotych. Pieniądze miał dostać Polski Związek Łowiecki. Był to trzeci jeleń tego gościa w sezonie, a czternasty w ciągu kilku lat. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72773) W którym lesie padł, gazeta nie podała.
+
 ### Gitara z deski
 
 W 1962 roku kilku chłopaków założyło zespół Melorytm, potem przemianowany na „itd”. Według gazety jeden z nich miał pierwszą gitarę elektryczną w powiecie. Zrobił ją z deski, a wzmacniacz z radia. Bęben zbudowali z obręczy wykutych w kuźni i psiej skóry. Nową nazwę wzięli z okładki czasopisma. Zdobyli wyróżnienie na przeglądzie zespołów wiejskich w Przemyślu. Grali do 1998 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
@@ -454,6 +494,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1885** — Spis: 1871 mieszkańców. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174)
 
+**17 III 1887** — Wypadek w tartaku parowym. Właściciel umarł potem od ran. [119](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_069_152520/page/n2)
+
 **1 VII 1888** — Zakaz picia i palenia dla chłopców przed szesnastką. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_141_153709/page/n2)
 
 **VII 1889** — Parobek Becker wyoruje skarb z epoki brązu. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245)
@@ -468,13 +510,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 II 1896** — Wielki pożar. Straży brakuje wody. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_033_257452/page/n4)
 
+**V 1896** — Rodzina gospodarza Nitza zatruwa się grzybami. [125](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_120_257683/page/n2)
+
 **30 VII 1896** — Kula światła ze szkolnej pompy. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
 
 **31 V 1898** — Wyścig wozów na szosie kończy się śmiercią robotnika. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_168_259224/page/n1)
 
+**31 X 1898** — Oszust odwiedza żony więźniów, najpewniej w naszej Rzeczenicy. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_293_259358/page/n1)
+
 **3 XI 1898** — Skreślono ośmiu elektorów z Rzeczenicy. Komisja w Berlinie uznała potem, że niesłusznie. [99](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17)
 
 **lato 1899** — Dwa roje mieszkają w jednym ulu. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_195_259440/page/n4)
+
+**29 VII 1900** — Powstaje towarzystwo pszczelarzy. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_177_260852/page/n4)
 
 **XII 1900** — Gospodarz ścina drzewa, żeby ich nie policzono. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2)
 
@@ -521,6 +569,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1973** — Powstaje gmina Rzeczenica. [55](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
 **10 VI 1973** — Otwarcie młodzieżowej wystawy znaczków. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72760)
+
+**23 IX 1973** — W lasach nadleśnictwa pada rekordowy jeleń. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72773)
 
 **IX 2002** — Kobieca drużyna strażacka. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417)
 
@@ -1067,6 +1117,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 118. [G. v. Hirschfeld, Religionsstatistik der Preußischen Monarchie, Arnsberg 1866](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) · DE  
    S. 90–91, dział „Baptisten”, stan z końca 1861 roku: zbór w Czarnem (Hammerstein) ma 168 osób, w tym 17 w Stegers — Odczyt ze skanu · XII 2026
+
+119. [„Thorner Presse”, Toruń, nr 69, 1887](https://archive.org/details/kpbc.umk.pl.KM_01427_1887_069_152520/page/n2) · DE  
+   Wiadomość z Człuchowa z 19 marca: śmierć właściciela tartaku parowego w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+120. [„Der Gesellige”, Grudziądz, nr 107, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_107_246879/page/n6) · DE  
+   Ogłoszenie: młyn parowy w Rzeczenicy („Dampfmühle Stegers”) szuka żonatego młynarza — Odczyt ze skanu · XII 2026
+
+121. [„Der Gesellige”, Grudziądz, nr 247, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_247_264772/page/n6) · DE  
+   Ogłoszenie: spadkobiercy Albertine Lüder sprzedają młyn parowy, „Stegers, Kreis Schlochau” — Odczyt ze skanu · XII 2026
+
+122. [„Der Gesellige”, Grudziądz, nr 272, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_272_260964/page/n5) · DE  
+   Ogłoszenie sądowe: upadłość braci Lüder w Rzeczenicy, firma F. G. Lüder — Odczyt ze skanu · XII 2026
+
+123. [„Der Gesellige”, Grudziądz, nr 16, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_016_263986/page/n5) · DE  
+   Ogłoszenie o sprzedaży drewna w Przechlewie: pieniądze do królewskiej kasy leśnej w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+124. [„Der Gesellige”, Grudziądz, nr 224, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4) · DE  
+   Wiadomość z Człuchowa z 21 września: od 1 października trzy kasy leśne zamiast dwóch — Odczyt ze skanu · XII 2026
+
+125. [„Der Gesellige”, Grudziądz, nr 120, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_120_257683/page/n2) · DE  
+   Wiadomość z Czarnego z 20 maja: zatrucie grzybami w rodzinie Nitzów z Rzeczenicy — Odczyt ze skanu · XII 2026
+
+126. [„Der Gesellige”, Grudziądz, nr 293, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_293_259358/page/n1) · DE  
+   Wiadomość z Chojnic z 13 grudnia: wyrok na oszusta, który odwiedzał żony współwięźniów w „Stegers” — Odczyt ze skanu · XII 2026
+
+127. [„Der Gesellige”, Grudziądz, nr 238, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_238_259299/page/n4) · DE  
+   Wiadomość z Człuchowa z 8 października: zapowiedź wykładu o pszczołach 12 października — Odczyt ze skanu · XII 2026
+
+128. [„Der Gesellige”, Grudziądz, nr 257, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_257_259318/page/n4) · DE  
+   Drugi arkusz, artykuł „Die Faulbrut oder Brutpest in Westpreußen”: choroba pszczół w powiatach toruńskim i człuchowskim — Odczyt ze skanu · XII 2026
+
+129. [„Der Gesellige”, Grudziądz, nr 177, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_177_260852/page/n4) · DE  
+   Wiadomość z Rzeczenicy z 29 lipca: założono towarzystwo pszczelarzy — Odczyt ze skanu · XII 2026
+
+130. [„Der Gesellige”, Grudziądz, nr 165, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_165_259221/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 14 lipca: konferencja nauczycieli w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+131. [Głos Słupski, nr 267 z 24 IX 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72773) · PL  
+   „Jeleń za 80 tys. zł”: rekordowy jeleń z lasów nadleśnictwa Rzeczenica — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
