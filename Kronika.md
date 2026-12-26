@@ -536,6 +536,12 @@ Nauczyciel Józef Dworzecki przyjechał z Poznania w 1946 roku. Uczył prawie
 
 Po wojnie gmina nazywała się Leśniewo, potem Gwieździn, a jej urząd był w Rzeczenicy, bo tam znalazł się wolny dom. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) [53](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) We wrześniu 1947 roku w samej Rzeczenicy mieszkało 267 rodzin polskich i 59 ukraińskich, przesiedlonych z południowego wschodu. [45](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=12) W 1954 roku powstała gromada Rzeczenica, a od 1973 roku jest gmina Rzeczenica. [54](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [55](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
+### Traktor i stróż
+
+Jesienią 1965 roku gazeta upomniała kółko rolnicze w Rzeczenicy. Mieszkaniec wsi aż dwa tygodnie prosił, żeby traktorzyści zaorali ziemię pod żyto babce, z którą mieszkał. Dziennikarz nie rozumiał dlaczego. [205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66045) Odpowiedzi kółka nie znamy.
+
+W marcu 1967 roku ktoś, kto mieszkał u teścia, spytał w gazecie, czy obaj muszą płacić na nocnego stróża, który pilnował wsi przed pożarem. Muszą, odpisała gazeta. Płacili wszyscy mężczyźni, których nie zwolniono z nocnych wart. Gdyby nie było stróża, musiałby pełnić wartę sam. [206](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66370)
+
 ### Dzień Kobiet w tartaku
 
 W marcu 1966 roku pracownice tartaku napisały do gazety. W Dzień Kobiet nie dość, że „nie zauważono ich istnienia”, to jeszcze koledzy potraktowali je „delikatnie mówiąc, obcesowo”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66030) Trzy miesiące później ważny działacz chwalił wieś w tej samej gazecie: porządkiem zaimponowały mu Rzeczenica i kilka innych wsi. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) O paniach z tartaku nie wspomniał.
@@ -562,9 +568,19 @@ Rok później wieś trafiła do gazet z lepszego powodu. Otwarto tu wystawę zn
 
 23 września 1973 roku myśliwy z Austrii zastrzelił w lasach nadleśnictwa Rzeczenica wielkiego jelenia. Samo poroże ważyło ponad jedenaście kilogramów. Takiego okazu nie było w województwie od lat. Leśniczy, który był na polowaniu, wycenił zdobycz na ponad 80 tysięcy złotych. Pieniądze miał dostać Polski Związek Łowiecki. Był to trzeci jeleń tego gościa w sezonie, a czternasty w ciągu kilku lat. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72773) W którym lesie padł, gazeta nie podała.
 
+### „Już nie ma”
+
+Jesienią 1981 roku, kiedy w sklepach brakowało towaru, gazeta wydrukowała list o Wiejskim Domu Towarowym w Rzeczenicy. Klientka pisała, że koleżanka sprzedawczyń nie stoi w kolejce, a dostaje więcej niż inni. Kiedy ludzie pytali o towar, który dopiero co wniesiono, słyszeli „już nie ma”. Autorka listu chciała tylko „odrobiny sprawiedliwości”. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3607) Co na to sklep, gazeta nie podała.
+
 ### Gitara z deski
 
 W 1962 roku kilku chłopaków założyło zespół Melorytm, potem przemianowany na „itd”. Według gazety jeden z nich miał pierwszą gitarę elektryczną w powiecie. Zrobił ją z deski, a wzmacniacz z radia. Bęben zbudowali z obręczy wykutych w kuźni i psiej skóry. Nową nazwę wzięli z okładki czasopisma. Zdobyli wyróżnienie na przeglądzie zespołów wiejskich w Przemyślu. Grali do 1998 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
+### Perkusja za oknem
+
+W 2000 roku muzycy z „itd” opowiadali gazecie o swoich wyjazdach. Dat nie podali. Kiedy lecieli samolotem na przegląd do Przemyśla, jeden poszedł do toalety, a dwaj przyszli za nim zapalić. W Warszawie zatrzymali ich agenci, bo podejrzewali dywersję. Na dancingu w Przechlewie perkusiście zerwała się struna w pedale, więc wyrzucił perkusję przez okno. Na szczęście nikt pod nim nie stał, a po chwili ktoś wniósł ją z powrotem. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
+
+Naczelnik gminy był kiedyś w sporze z kierownikiem domu kultury i chciał rozwiązać zespół. Usłyszał, że nie on go zakładał. Muzycy grali przez jakiś czas w Człuchowie i wrócili, kiedy naczelnik odszedł. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
 ### Człowiek, który pisał kronikę
 
@@ -582,11 +598,11 @@ W 2000 roku wypuszczono 574 gołębie w Antwerpii, 905 kilometrów stąd. Pol
 
 Rzewnica to osada, która należy do Rzeczenicy. Miała popularny ośrodek wypoczynkowy. [177](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) W sierpniu 2001 roku gazeta opisała tamtejszy niedzielny festyn. Urządzano go trzeci rok, razem z Radiem Reja. Dzieci szukały reklamówki ze słodyczami i znalazły ją „w rekordowym tempie”. W konkursie muzycznym trzeba było rozpoznać piosenki, także puszczane wstecz. Zwycięzcę wyłoniono dopiero po sześciu seriach dogrywki. Był to wczasowicz ze Świnoujścia. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
 
-Przez pewien czas Rzewnicy urzędowo nie było. Kiedy ludzie chcieli tam zamieszkać i potrzebowali adresu, dołączono ją do Rzeczenicy jako osadę. [177](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) Więcej o tym, o obozach, działkach i planach rozbudowy ośrodka pisze [kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/#rzewnica).
+Przez pewien czas Rzewnicy urzędowo nie było. Kiedy ludzie chcieli tam zamieszkać i potrzebowali adresu, dołączono ją do Rzeczenicy jako osadę. [177](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) Więcej o tym, o obozach, kaczce pieczonej w glinie, działkach i planach rozbudowy ośrodka pisze [kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/#rzewnica).
 
 ### Panie czekają na pożar
 
-Na przełomie sierpnia i września 2002 roku w straży pożarnej powstała drużyna kobiet. Gazeta dała tytuł: „Panie czekają na pożar”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Jesienią jednostka miała 59 czynnych strażaków. Rok wcześniej pomagali podczas powodzi w Gdańsku. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67437)
+Na przełomie sierpnia i września 2002 roku w straży pożarnej powstała drużyna kobiet. Gazeta dała tytuł: „Panie czekają na pożar”. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67417) Jesienią jednostka miała 59 czynnych strażaków. Rok wcześniej pomagali podczas powodzi w Gdańsku. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67437) W remizie spotykali się też emeryci i hodowcy gołębi, kobiety ćwiczyły aerobik, a czasem było wesele. „Brakuje jedynie kółka różańcowego”, żartowali strażacy. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67437)
 
 W sierpniu 2005 roku gazeta opisała zawody strażaków z całej gminy. Wygrali strażacy z Rzeczenicy. Jedyna drużyna kobiet też była stąd, a pomagała jej jedna łodzianka. Zdobyła tyle samo punktów co strażacy z [Gwieździna](https://adamzorib.github.io/gwiezdzin/). [178](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81949) Jesienią strażacy z Rzeczenicy wygrali też zawody powiatu, pierwszy raz od kilkudziesięciu lat. Przyjechali na nie prosto z pożaru stodoły, który gasili całą noc. [179](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
 
@@ -770,6 +786,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1962** — Zespół Melorytm, później „itd”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
+**23 XI 1965** — Gazeta: dwa tygodnie proszenia o zaoranie pola. [205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66045)
+
 **III 1969** — Gazeta o żywych dzikach wysłanych do Francji. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69615)
 
 **3 X 1970** — Otwarcie domu kultury. [173](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70605)
@@ -781,6 +799,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **10 VI 1973** — Otwarcie młodzieżowej wystawy znaczków. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72760)
 
 **23 IX 1973** — W lasach nadleśnictwa pada rekordowy jeleń. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72773)
+
+**13 X 1981** — Gazeta drukuje list o kupowaniu poza kolejką. [207](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3607)
 
 **2 III 2001** — Gazeta pisze o siedemnastu hodowcach gołębi. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
 
@@ -1593,6 +1613,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 204. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575) · PL  
    S. 8: „Gołębie zagłębie”, rozmowa z hodowcami gołębi pocztowych z Rzeczenicy. — Tekst rozpoznany maszynowo · XII 2026
+
+205. [Głos Koszaliński, 23 XI 1965, nr 280 (4105)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66045) · PL  
+   S. 3: „Dla kogo kółkowe traktory?”, krytyka kółek rolniczych, jedno zdanie o Rzeczenicy. — Tekst rozpoznany maszynowo · XII 2026
+
+206. [Głos Koszaliński, 15 III 1967, nr 64 (4482)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66370) · PL  
+   S. 4: rubryka „Informujemy, opowiadamy”, odpowiedź czytelnikowi z Rzeczenicy. — Tekst rozpoznany maszynowo · XII 2026
+
+207. [Głos Pomorza, 13 X 1981, nr 204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3607) · PL  
+   S. 9: „W handlu żyje się…”, list o Wiejskim Domu Towarowym w Rzeczenicy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
