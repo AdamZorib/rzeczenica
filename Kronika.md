@@ -174,7 +174,7 @@ Szkoły były dwie. W 1887 roku do katolickiej chodziło 255 dzieci. Uczyli je
 
 Jesienią 1873 roku landrat von Oven z Człuchowa chciał zostać posłem do pruskiego sejmu. Posłów nie wybierali wtedy zwykli wyborcy, tylko elektorzy, których wskazały wsie. Rzeczenica miała ich sześciu. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425)
 
-Po wyborach do Berlina przyszły skargi, że urzędnicy kusili elektorów obietnicami. [Koczale](https://adamzorib.github.io/koczala/#glosy) obiecywano pieniądze na nauczyciela. „Podobne obietnice i upomnienia” miały dostać [Brzezie](https://adamzorib.github.io/brzezie/) i Rzeczenica. Komisja sejmowa sprawdziła listy. Głosowano 4 listopada w Chojnicach i cała szóstka z Rzeczenicy nie poparła landrata. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425) Co im obiecano i kim byli, druk nie mówi.
+Po wyborach do Berlina przyszły skargi, że urzędnicy kusili elektorów obietnicami. [Koczale](https://adamzorib.github.io/koczala/#glosy) obiecywano pieniądze na nauczyciela. „Podobne obietnice i upomnienia” miały dostać Brzezie i Rzeczenica. Komisja sejmowa sprawdziła listy. Głosowano 4 listopada w Chojnicach i cała szóstka z Rzeczenicy nie poparła landrata. [93](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=425) Co im obiecano i kim byli, druk nie mówi.
 
 ![I tak nie zagłosowali](assets/nie-posluchali-1874.webp)
 
@@ -205,6 +205,12 @@ Pastorem był w Rzeczenicy Georg Janke. Przyszedł w 1888 roku, jeszcze przed
 ### Harfa w nowej sali
 
 Jesienią 1895 roku gazeta nazwała Rzeczenicę „rozkwitającą” miejscowością. Gehrke zbudował właśnie salę. W niedzielę 27 października miał się w niej odbyć wieczór muzyki i teatru, a dochód przeznaczono na dobry cel. Zapowiadano śpiew, solistów i Friedę Girod, która grała na harfie. Na koniec miała być sztuka pod tytułem „Urodzinowe radości”. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_249_257555/page/n5) Jak wieczór się udał, nie wiemy.
+
+Dwa lata później, w grudniu 1897 roku, Carl Gehrke z Rzeczenicy chciał sprzedać hotel ze sklepem. Napisał, że stoi w dużej wsi z kościołem, a on sam jest chory. Pośredników nie chciał. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_287_264828/page/n6) Hotel stał najpewniej w Rzeczenicy. W tym samym miesiącu leśnicy zapowiadali sprzedaż drewna w gospodzie Gehrkego w Rzeczenicy. [135](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_282_264823/page/n5) Najpewniej to on zbudował też salę.
+
+![„Hotel … sehr günst. … zu verkaufen”](assets/u_hotel1897.webp)
+
+Po polsku: hotel na sprzedaż, na bardzo dobrych warunkach. Ogłoszenie Carla Gehrkego, który pisze, że jest chory. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_287_264828/page/n6)
 
 ### Straż bez wody
 
@@ -258,9 +264,17 @@ Jesienią 1898 roku pszczelarze spod Rzeczenicy skarżyli się na [zgnilca](htt
 
 29 lipca 1900 roku, za namową Hahna, powstało w Rzeczenicy towarzystwo pszczelarzy. Przewodniczącym wybrano gospodarza Schimmelpfenniga, najpewniej tego od dwóch rojów. Od razu postanowiono się ubezpieczyć, na wypadek gdyby pszczoły zrobiły komuś szkodę. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_177_260852/page/n4)
 
-![„Ein bienenwirthschaftlicher Verein”](assets/u_pszczelarze1900.webp)
+![„Ein bienenwirth­schaftlicher Verein”](assets/u_pszczelarze1900.webp)
 
 Po polsku: towarzystwo pszczelarzy. Wiadomość z 29 lipca. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_177_260852/page/n4)
+
+### Święto dawnych żołnierzy
+
+W czerwcu 1900 roku w Rzeczenicy świętował powiatowy związek byłych żołnierzy. Wieś była bogato przystrojona. Najwięcej ludzi przyjechało z Człuchowa, [Przechlewa](https://adamzorib.github.io/przechlewo/), [Koczały](https://adamzorib.github.io/koczala/), [Pieniężnicy](https://adamzorib.github.io/pienieznica/), [Brzezia](https://adamzorib.github.io/brzezie/) i Czarnego. Przemawiał przewodniczący związku, inspektor budowlany Klemm z Człuchowa. Skończył okrzykiem na cześć cesarza. [136](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250/page/n1)
+
+![„Der Ort hatte reichen Festschmuck angelegt”](assets/u_weterani1900.webp)
+
+Po polsku: miejscowość bogato się przystroiła. Wiadomość z 20 czerwca. [136](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250/page/n1)
 
 ### No, to teraz liczcie
 
@@ -282,7 +296,7 @@ W 1894 roku młyn parowy szukał żonatego młynarza, który umie też ciąć 
 
 Po polsku: sprzedaż młyna. Stegers to dawna nazwa Rzeczenicy. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_247_264772/page/n6)
 
-We wsi była także królewska kasa leśna. Kto na przykład w lutym 1897 roku kupił w Przechlewie drewno z państwowego lasu, płacił w Rzeczenicy. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_016_263986/page/n5) Jesienią 1898 roku zapowiadano, że kasa przeniesie się później do [Czarnego](https://adamzorib.github.io/czarne/). [124](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4)
+We wsi była także królewska kasa leśna. Kto na przykład w lutym 1897 roku kupił w Przechlewie drewno z państwowego lasu, płacił w Rzeczenicy. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_016_263986/page/n5) Jesienią 1898 roku zapowiadano, że kasa przeniesie się później do [Czarnego](https://adamzorib.github.io/czarne/). [124](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4) Kasjerem był Schultz, ten sam, który kupił i oddał muzeum skarb wyorany przez Beckera. Już w 1889 roku był też naczelnikiem okręgu urzędowego. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245) W 1893 roku powołano go na ten urząd na nowo. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_284_246369/page/n8) W styczniu 1900 roku powierzono mu go tymczasowo, ale kasjerem był już w Czarnem. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_017_260116/page/n4)
 
 ### 28 września 1903 roku
 
@@ -514,6 +528,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **30 VII 1896** — Kula światła ze szkolnej pompy. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
 
+**XII 1897** — Gehrke chce sprzedać hotel ze sklepem. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_287_264828/page/n6)
+
 **31 V 1898** — Wyścig wozów na szosie kończy się śmiercią robotnika. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_168_259224/page/n1)
 
 **31 X 1898** — Oszust odwiedza żony więźniów, najpewniej w naszej Rzeczenicy. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_293_259358/page/n1)
@@ -521,6 +537,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 XI 1898** — Skreślono ośmiu elektorów z Rzeczenicy. Komisja w Berlinie uznała potem, że niesłusznie. [99](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=17)
 
 **lato 1899** — Dwa roje mieszkają w jednym ulu. [113](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_195_259440/page/n4)
+
+**VI 1900** — Święto byłych żołnierzy z całego powiatu. [136](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250/page/n1)
 
 **29 VII 1900** — Powstaje towarzystwo pszczelarzy. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_177_260852/page/n4)
 
@@ -1156,6 +1174,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [Głos Słupski, nr 267 z 24 IX 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72773) · PL  
    „Jeleń za 80 tys. zł”: rekordowy jeleń z lasów nadleśnictwa Rzeczenica — Tekst rozpoznany maszynowo · XII 2026
+
+132. [„Der Gesellige”, Grudziądz, nr 284, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_284_246369/page/n8) · DE  
+   Kasjer leśny Schultz z Rzeczenicy powołany na naczelnika okręgu — Odczyt ze skanu · XII 2026
+
+133. [„Der Gesellige”, Grudziądz, nr 17, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_017_260116/page/n4) · DE  
+   Kasjer leśny Schultz z Czarnego zostaje tymczasowym naczelnikiem okręgu Rzeczenica — Odczyt ze skanu · XII 2026
+
+134. [„Der Gesellige”, Grudziądz, nr 287, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_287_264828/page/n6) · DE  
+   Ogłoszenie: Carl Gehrke sprzedaje hotel ze sklepem — Odczyt ze skanu · XII 2026
+
+135. [„Der Gesellige”, Grudziądz, nr 282, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_282_264823/page/n5) · DE  
+   Ogłoszenie nadleśnictwa Pflastermühl: zapowiedź sprzedaży drewna w gospodzie Gehrkego w Rzeczenicy — Odczyt ze skanu · XII 2026
+
+136. [„Der Gesellige”, Grudziądz, nr 143, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250/page/n1) · DE  
+   Święto powiatowego związku byłych żołnierzy w Rzeczenicy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
