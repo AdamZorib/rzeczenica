@@ -570,6 +570,14 @@ W 1962 roku kilku chłopaków założyło zespół Melorytm, potem przemianowa
 
 Marian Jaśkiewicz kierował szkołą od 1951 do 1981 roku. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) Po godzinach spisywał dzieje wsi. Powstały dwa tomy „Kroniki Rzeczenicy”: od 1945 do 1970 roku i od 1971 do 2000. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592) Pierwszy ukazał się około 1971 roku, drugi w 2000. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67592) Autor zmarł 19 kwietnia 2003 roku. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74548) Z jego pracy korzystał później współautor książki „Dzieje Gminy Rzeczenica” z 2024 roku. [44](https://www.miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=129) My do tej pory „Kroniki” nie widzieliśmy.
 
+### Gumka w kałuży
+
+Na początku 2001 roku w Rzeczenicy było siedemnastu hodowców gołębi pocztowych. W Białym Borze nie było wtedy żadnego. Gołębie wywożono daleko i wypuszczano, a wygrywał ten, który najszybciej wrócił do domu. Gumka gołębia była potwierdzeniem czasu lotu. Trzeba ją było zanieść do specjalnego zegara. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
+
+Dawniej hodowcy mieli tylko jeden zegar i stał on w Czarnem. Pewien hodowca pojechał tam na rowerze, a gumkę wiózł w ustach. Nogawka wkręciła mu się w łańcuch i się przewrócił. Gumka wpadła do kałuży i długo jej szukał. Inny jeździł na motorze. Ledwie wracał, a już przylatywał następny gołąb i musiał jechać znowu. W 2001 roku prawie każdy miał już swój zegar. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
+
+W 2000 roku wypuszczono 574 gołębie w Antwerpii, 905 kilometrów stąd. Poleciały o szóstej rano. Najszybsze były w domu około dziewiątej wieczorem. Tego dnia wróciło tylko dwanaście. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
+
 ### Piosenki puszczane wstecz
 
 Rzewnica to osada, która należy do Rzeczenicy. Miała popularny ośrodek wypoczynkowy. [177](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) W sierpniu 2001 roku gazeta opisała tamtejszy niedzielny festyn. Urządzano go trzeci rok, razem z Radiem Reja. Dzieci szukały reklamówki ze słodyczami i znalazły ją „w rekordowym tempie”. W konkursie muzycznym trzeba było rozpoznać piosenki, także puszczane wstecz. Zwycięzcę wyłoniono dopiero po sześciu seriach dogrywki. Był to wczasowicz ze Świnoujścia. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
@@ -773,6 +781,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **10 VI 1973** — Otwarcie młodzieżowej wystawy znaczków. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72760)
 
 **23 IX 1973** — W lasach nadleśnictwa pada rekordowy jeleń. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72773)
+
+**2 III 2001** — Gazeta pisze o siedemnastu hodowcach gołębi. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
 
 **VIII 2001** — Gazeta o festynie w Rzewnicy i piosenkach puszczanych wstecz. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
 
@@ -1580,6 +1590,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 203. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W szóstym Rzeczenica, Gwieździn i Krępsk. — Odczyt ze skanu · XII 2026
+
+204. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 III 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575) · PL  
+   S. 8: „Gołębie zagłębie”, rozmowa z hodowcami gołębi pocztowych z Rzeczenicy. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
