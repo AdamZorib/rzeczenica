@@ -144,6 +144,10 @@ Matka marzyła o krowie albo kozie, bo brakowało jej mleka. Córka latami na t
 
 Na początku grudnia redakcja podała wynik: 187 talarów. Pieniądze wysłano Neumannowi. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KYNDAZHY7TT4OH6DKHIP2FEMM7CYHPE4?issuepage=4) W styczniu doszło jeszcze pięć rubli w banknotach. List miał stempel „Groyec”, więc przyszedł najpewniej z Grójca pod Warszawą. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YLKB3FHEV53IEJKOAPQCQFH5KXVDG2G6?issuepage=4) Gazeta nie podaje powiatu, ale Neumann pracował w Białym Borze, więc chodzi o naszą wieś. Czy w oborze stanęła krowa, nie wiemy.
 
+### Odznaczenie dla nauczyciela
+
+W lutym 1860 roku gazeta urzędowa podała, że nauczyciel Bartsch z Rzeczenicy dostał od króla Powszechną Odznakę Honorową. [180](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EO4FBMHODULWYYYV6SEAZ7HCUGFV3WYE?issuepage=1) Za co, nie napisała.
+
 ### Siedemnaście osób ze 168
 
 Pod koniec 1861 roku w Rzeczenicy mieszkało siedemnaścioro [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). Należeli do [zboru w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci). Miał on 168 osób, rozrzuconych po wielu miejscowościach. Z żadnej innej wsi w powiecie człuchowskim nie należało do niego tylu ludzi. [118](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
@@ -321,6 +325,14 @@ W 1894 roku młyn parowy szukał żonatego młynarza, który umie też ciąć 
 Po polsku: sprzedaż młyna. Stegers to dawna nazwa Rzeczenicy. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_247_264772/page/n6)
 
 We wsi była także królewska kasa leśna. Kto na przykład w lutym 1897 roku kupił w Przechlewie drewno z państwowego lasu, płacił w Rzeczenicy. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_016_263986/page/n5) Jesienią 1898 roku zapowiadano, że kasa przeniesie się później do [Czarnego](https://adamzorib.github.io/czarne/). [124](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_224_259285/page/n4) Kasjerem był Schultz, ten sam, który kupił i oddał muzeum skarb wyorany przez Beckera. Już w 1889 roku był też naczelnikiem okręgu urzędowego. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245) W 1893 roku powołano go na ten urząd na nowo. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_284_246369/page/n8) W styczniu 1900 roku powierzono mu go tymczasowo, ale kasjerem był już w Czarnem. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_017_260116/page/n4)
+
+### Fabrykant przyjechał po ojca
+
+Jesienią 1901 roku do starego Dahmsa w Rzeczenicy przyjechał z Ameryki syn. Chciał zabrać ojca ze sobą. Toruńska gazeta przedrukowała o nim opowieść z gazety z Gdańska. [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_241_163833/page/n4)
+
+Dahms był ślusarzem. Jego rodzice pracowali jako robotnicy w Frankenhagen, czyli najpewniej w Silnie koło Chojnic. W 1867 roku wyjechał do Nowego Jorku. Trzy lata później wrócił na wojnę z Francją. Pod Amiens uratował kapitana, którego otoczyli Francuzi. Dostał Żelazny Krzyż, a kapitan dał mu dużo pieniędzy. Dahms otworzył za nie w Baltimore mały warsztat z dwoma czeladnikami. Po trzydziestu latach miał osiem budynków fabrycznych i 1500 robotników. Jego majątek wynosił podobno ponad 20 milionów dolarów. [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_241_163833/page/n4)
+
+Ojciec nie chciał ruszać w tak daleką drogę. Syn zadbał o to, żeby miał z czego żyć. [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_241_163833/page/n4) Całą historię znamy tylko z tego przedruku. Nie ma w nim imienia syna ani nazwy fabryki. Innego śladu nie znaleźliśmy, więc nie wiemy, ile w niej prawdy.
 
 ### 28 września 1903 roku
 
@@ -584,6 +596,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1851** — Zbiórka na krowę dla sparaliżowanej wdowy Semrau. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H6RD4JSKEYHAJUVNTRFMOAIXOIISUPSP?issuepage=4)
 
+**II 1860** — Nauczyciel Bartsch dostaje odznaczenie. [180](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EO4FBMHODULWYYYV6SEAZ7HCUGFV3WYE?issuepage=1)
+
 **koniec 1861** — Siedemnaście osób ze wsi należy do zboru baptystów w Czarnem. [118](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
 
 **8 III 1863** — Śmierć siedmioletniego Hermanna Gansena. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764)
@@ -645,6 +659,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1900** — Gospodarz ścina drzewa, żeby ich nie policzono. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2)
 
 **26 IX 1901** — Zapowiedziane poświęcenie kościoła ewangelickiego. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+
+**X 1901** — Fabrykant z Baltimore odwiedza ojca. [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_241_163833/page/n4)
 
 **28 IX 1903** — Śmiertelne pobicie zecera Abrahama Levy’ego. [39](https://www.digitale-sammlungen.de/de/view/bsb00000908?page=27)
 
@@ -1442,6 +1458,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 179. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) · PL  
    S. 9: straż z Rzeczenicy wygrywa zawody powiatowe. — Tekst rozpoznany maszynowo · XII 2026
+
+180. [Königlich Preußischer Staats-Anzeiger, 18 II 1860](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EO4FBMHODULWYYYV6SEAZ7HCUGFV3WYE?issuepage=1) · DE  
+   odznaczenie nauczyciela Bartscha — Odczyt ze skanu · XII 2026
+
+181. [„Die Presse”, Toruń, nr 241, 13 X 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_241_163833/page/n4) · DE  
+   Wiadomość z Chojnic z 10 października: życie fabrykanta Dahmsa, którego ojciec mieszka w Rzeczenicy. Przedruk z gazety z Gdańska — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
