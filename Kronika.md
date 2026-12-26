@@ -1386,7 +1386,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 2: wyrok za gałązki sosnowe — Odczyt ze skanu · XII 2026
 
 152. [Mitteldeutsche Sonntags-Zeitung, 9 IV 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CECYDRNNN5UD4KNU6XBKG7SVJ5STJXDK?issuepage=6) · DE  
-   S. 6: ta sama wiadomość pod tytułem „Es lebe die Gerechtigkeit!” — Tekst rozpoznany maszynowo · XII 2026
+   S. 6: ta sama wiadomość pod tytułem „Es lebe die Gerechtigkeit!” — Odczyt ze skanu · XII 2026
 
 153. [Der Reichsbote, 24 III 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SP274KMF2CUGQ7MXJOYZCHXI7XV3YS2H?issuepage=4) · DE  
    S. 4: prośba pastora Lüpkego o pomoc dla dwóch rodzin po pożarze — Odczyt ze skanu · XII 2026
