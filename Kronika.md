@@ -408,6 +408,8 @@ Na listach z 1914 roku: Paul Strey. Z 1915 roku: Albert Hasse, Erich Borriß
 
 Paul Trabandt trafił na listy pięć razy, zawsze jako ranny. Cztery razy, od kwietnia 1915 do lipca 1916 roku, podano ten sam 9. pułk artylerii pieszej. [116](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Z marca 1918 roku jest sprostowanie: zginął Franz, a nie Albert Arndt. [116](https://doi.org/10.5281/zenodo.18330751) Najpewniej chodzi o Alberta Arndta z listy z 1915 roku. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+W styczniu 1917 roku sąd w [Czarnem](https://adamzorib.github.io/czarne/miasto/) miał sprzedać na przymusowej licytacji gospodarstwo małżeństwa Brüsch z Rzeczenicy. Miało prawie 60 hektarów. Termin wyznaczono na 24 stycznia. [208](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_014_169983/page/n7) Najpewniej nic z tego nie wyszło, bo pół roku później to samo gospodarstwo znowu było na liście, z terminem 10 lipca. [209](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_149_170136/page/n3) Jak skończyła się ta sprawa, nie wiemy.
+
 ## 1918–1945 · Lekarz, dwa hotele i dwie szkoły
 
 ### Spółdzielnia „Alamantho”
@@ -1622,6 +1624,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 207. [Głos Pomorza, 13 X 1981, nr 204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3607) · PL  
    S. 9: „W handlu żyje się…”, list o Wiejskim Domu Towarowym w Rzeczenicy. — Tekst rozpoznany maszynowo · XII 2026
+
+208. [„Die Presse”, Toruń, nr 14, 18 I 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_014_169983/page/n7) · DE  
+   Terminy przymusowych licytacji w Prusach Zachodnich, 22–30 I 1917. — Odczyt ze skanu · XII 2026
+
+209. [„Die Presse”, Toruń, nr 149, 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_149_170136/page/n3) · DE  
+   Terminy przymusowych licytacji w Prusach Zachodnich w lipcu 1917 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
