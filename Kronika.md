@@ -232,6 +232,10 @@ Wiadomość z powiatu, 15 czerwca 1888 roku. W drugim wierszu nazwa Stegers, 
 
 24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Rzeczenicę połączono z Gwieździnem i [Krępskiem](https://adamzorib.github.io/krepsk/#spis1910). Przewodniczył naczelnik okręgu Schulz z Rzeczenicy, najpewniej ten sam co Schultz, który kupił skarb Beckera. Zastępował go nauczyciel Ostrowitzki z Krępska. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
+### Na lato do Saksonii
+
+Książka z 1890 roku podaje, ile osób z poszczególnych wsi powiatu jeździło na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Z Rzeczenicy było ich 138, a wieś miała 1871 mieszkańców. Więcej osób wyjeżdżało tylko z [Koczały](https://adamzorib.github.io/koczala/#saksy1890). [212](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
 ### W samo południe
 
 14 maja 1894 roku w południe, w wielkim upale, zapaliło się u gospodarza Mausolfa. Prowadził też we wsi pocztę. Spłonęły wszystkie jego stodoły i obory, a z nimi sąsiednie budynki gospodarza Arendta. Zginęły dwa konie. Dwa źrebięta i jeden mężczyzna zostali ciężko poparzeni albo ranni. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_112_246884/page/n2)
@@ -1656,6 +1660,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 211. [„Głos Koszaliński”, nr 251 (4981), 18 X 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68724) · PL  
    S. 3: „Lepiej, szybciej, sprawniej”, wyniki współzawodnictwa pocztowców w okręgu szczecińskim za 1967 rok. — Odczyt ze skanu · XII 2026
+
+212. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   S. 263, tabela XVI, powiat człuchowski: Stegers, 1871 mieszkańców, 138 wyjeżdżających, 7,3 procent. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
