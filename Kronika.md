@@ -130,7 +130,7 @@ Latem 1850 roku maturę w Chojnicach zdało dwóch chłopaków z Rzeczenicy, 
 
 ### Dyliżans zamiast kolei
 
-Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez Biały Bór do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404) W 1898 roku z poczty można już było także zadzwonić, na przykład do Człuchowa albo [Debrzna](https://adamzorib.github.io/debrzno/). Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez Biały Bór do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404) W 1898 roku z poczty można już było także zadzwonić, na przykład do Człuchowa albo Debrzna. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 ### Krowa albo chociaż koza
 
@@ -608,6 +608,14 @@ Dawniej hodowcy mieli tylko jeden zegar i stał on w Czarnem. Pewien hodowca p
 
 W 2000 roku wypuszczono 574 gołębie w Antwerpii, 905 kilometrów stąd. Poleciały o szóstej rano. Najszybsze były w domu około dziewiątej wieczorem. Tego dnia wróciło tylko dwanaście. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
 
+### Na pomoc Gdańskowi
+
+W lipcu 2001 roku woda zalała część Gdańska. Pojechali tam strażacy z Rzeczenicy, [Czarnego](https://adamzorib.github.io/czarne/miasto/), [Bińcza](https://adamzorib.github.io/bincze/), [Debrzna](https://adamzorib.github.io/debrzno/) i [Polnicy](https://adamzorib.github.io/polnica/). Było ich dwudziestu sześciu. Około dziesiątej wieczorem wysłano ich na Orunię. Mieli zabezpieczać przerwany wał na Raduni. [210](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600)
+
+Napełniali i układali worki z piaskiem. Jeden ważył około 25 kilogramów, a mokry dużo więcej. Po kilkunastu godzinach usłyszeli, że mogą odpocząć. Dziesięć minut później musieli jechać do Śródmieścia. Ratowali tam budynek, obok którego płynęła woda głęboka na około dwa metry. „Jedną ręką je układaliśmy, drugą musieliśmy trzymać się ściany, żeby nie wpaść do wody”, opowiadał jeden ze strażaków. Pierwszą przerwę mieli dopiero po dwudziestu czterech godzinach pracy. Mogli się wtedy przespać dwie godziny. [210](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600)
+
+Mieszkańcy Oruni nie mieli prądu, a przynosili strażakom kawę i herbatę. Z komendy przywożono jedzenie, najczęściej grochówkę. Wyjechali z domu we wtorek, a wrócili w piątek około trzeciej w nocy. Przez te dni spali może sześć godzin. [210](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600)
+
 ### Piosenki puszczane wstecz
 
 Rzewnica to osada, która należy do Rzeczenicy. Miała popularny ośrodek wypoczynkowy. [177](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) W sierpniu 2001 roku gazeta opisała tamtejszy niedzielny festyn. Urządzano go trzeci rok, razem z Radiem Reja. Dzieci szukały reklamówki ze słodyczami i znalazły ją „w rekordowym tempie”. W konkursie muzycznym trzeba było rozpoznać piosenki, także puszczane wstecz. Zwycięzcę wyłoniono dopiero po sześciu seriach dogrywki. Był to wczasowicz ze Świnoujścia. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
@@ -811,6 +819,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 IX 1973** — W lasach nadleśnictwa pada rekordowy jeleń. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72773)
 
 **2 III 2001** — Gazeta pisze o siedemnastu hodowcach gołębi. [204](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67575)
+
+**VII 2001** — Strażacy pomagają podczas powodzi w Gdańsku. [210](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600)
 
 **VIII 2001** — Gazeta o festynie w Rzewnicy i piosenkach puszczanych wstecz. [176](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
 
@@ -1634,6 +1644,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 209. [„Die Presse”, Toruń, nr 149, 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_149_170136/page/n3) · DE  
    Terminy przymusowych licytacji w Prusach Zachodnich w lipcu 1917 roku. — Odczyt ze skanu · XII 2026
+
+210. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 VII 2001, nr 29 (142)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600) · PL  
+   S. 5: „Oko w oko z wielką wodą”, strażacy z powiatu na powodzi w Gdańsku. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
