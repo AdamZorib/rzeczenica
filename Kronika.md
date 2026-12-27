@@ -570,6 +570,10 @@ W marcu 1967 roku ktoś, kto mieszkał u teścia, spytał w gazecie, czy oba
 
 W marcu 1966 roku pracownice tartaku napisały do gazety. W Dzień Kobiet nie dość, że „nie zauważono ich istnienia”, to jeszcze koledzy potraktowali je „delikatnie mówiąc, obcesowo”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66030) Trzy miesiące później ważny działacz chwalił wieś w tej samej gazecie: porządkiem zaimponowały mu Rzeczenica i kilka innych wsi. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66245) O paniach z tartaku nie wspomniał.
 
+### Najlepszy listonosz
+
+W październiku 1968 roku, z okazji Dnia Łącznościowca, gazeta opisała współzawodnictwo pocztowców z okręgu szczecińskiego. Obejmował on także województwo koszalińskie. Najlepszym doręczycielem 1967 roku został listonosz z Rzeczenicy. Drugi był listonosz z Potęgowa w powiecie słupskim, a trzeci z Kurowa w powiecie koszalińskim. Za co wybrano właśnie ich, gazeta nie napisała. [211](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68724)
+
 ### Dziki lecą do Francji
 
 Na początku 1969 roku w lasach nadleśnictwa Rzeczenica po raz pierwszy łapano żywe dziki. Przynętą było jedzenie w karmniku. Kiedy dzik wszedł, zapadnia spadała i zamykała go w klatce. Zwierzę badano, ważono i ładowano na samochód. Potem leciało samolotem do Francji. Z Rzeczenicy i Kujana w powiecie złotowskim wysłano razem dwadzieścia sztuk. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69615)
@@ -805,6 +809,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1962** — Zespół Melorytm, później „itd”. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945)
 
 **23 XI 1965** — Gazeta: dwa tygodnie proszenia o zaoranie pola. [205](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66045)
+
+**X 1968** — Gazeta: najlepszy listonosz okręgu pocztowego jest z Rzeczenicy. [211](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68724)
 
 **III 1969** — Gazeta o żywych dzikach wysłanych do Francji. [171](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69615)
 
@@ -1647,6 +1653,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 210. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 VII 2001, nr 29 (142)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67600) · PL  
    S. 5: „Oko w oko z wielką wodą”, strażacy z powiatu na powodzi w Gdańsku. — Tekst rozpoznany maszynowo · XII 2026
+
+211. [„Głos Koszaliński”, nr 251 (4981), 18 X 1968](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68724) · PL  
+   S. 3: „Lepiej, szybciej, sprawniej”, wyniki współzawodnictwa pocztowców w okręgu szczecińskim za 1967 rok. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
