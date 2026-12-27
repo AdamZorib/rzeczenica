@@ -280,7 +280,7 @@ W maju 1896 roku rodzina gospodarza Nitza z Rzeczenicy zjadła grzyby. Gazeta
 
 ### Kula wielkości pięści
 
-30 lipca 1896 roku po dusznym dniu przyszła burza. Około szóstej wydawało się, że już minęła. Nauczyciel Kollin poszedł do szkolnej pompy po wodę. Poruszył kilka razy dźwignią i zobaczył, jak ze strumieniem wody spływa powoli do wiadra iskra „wielka niemal jak pięść, w kształcie kuli”. Chwilę potem zagrzmiało. Nauczyciel nic nie poczuł. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230)
+30 lipca 1896 roku po dusznym dniu przyszła burza. Około szóstej wydawało się, że już minęła. Nauczyciel Kollin poszedł do szkolnej pompy po wodę. Poruszył kilka razy dźwignią i zobaczył, jak ze strumieniem wody spływa powoli do wiadra iskra „wielka niemal jak pięść, w kształcie kuli”. Chwilę potem zagrzmiało. Nauczyciel nic nie poczuł. [33](https://www.digitale-sammlungen.de/de/view/bsb11822389?page=230) Tego samego popołudnia grad zniszczył pola [Chrząstowa i Barkowa](https://adamzorib.github.io/chrzastowo/#grad1896).
 
 Kollina znano w okolicy. W styczniu 1891 roku wolne stowarzyszenie nauczycieli z Czarnego i okolicy wybrało go na przewodniczącego. Należało do niego dwudziestu nauczycieli. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_028_245439/page/n1)
 
