@@ -122,7 +122,7 @@ W grudniu 1846 roku tkacz Ferdinand Longere ogłosił, że w następnym roku 
 
 ![Tkacz poleca się łaskawej pamięci](assets/tkacz1846.webp)
 
-Ogłoszenie Ferdinanda Longere. W szóstym wierszu obietnica: „wetkane imiona, rok i herby”. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838)
+Ogłoszenie Ferdinanda Longere. W siódmym wierszu obietnica: „wetkane imiona, rok i herby”. [23](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=838)
 
 ### Trzej proboszczowie
 
@@ -235,6 +235,10 @@ Wiadomość z powiatu, 15 czerwca 1888 roku. W drugim wierszu nazwa Stegers, 
 ### Na lato do Saksonii
 
 Książka z 1890 roku podaje, ile osób z poszczególnych wsi powiatu jeździło na kilka miesięcy do Saksonii i okolic, do pracy przy burakach cukrowych. Z Rzeczenicy było ich 138, a wieś miała 1871 mieszkańców. Więcej osób wyjeżdżało tylko z [Koczały](https://adamzorib.github.io/koczala/#saksy1890). [212](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) Jak wyglądała podróż i praca, opisuje [Kronika Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy).
+
+### W urodziny cesarza
+
+W niedzielę 27 stycznia 1889 roku w Rzeczenicy powstał związek byłych żołnierzy. Cesarz Wilhelm II miał tego dnia urodziny. Od razu zapisało się ponad trzydziestu ludzi. Na przewodniczącego wybrali nadleśniczego Schücka z nadleśnictwa Zandersbrück. [213](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_027_154144/page/n2) W 1900 roku do Rzeczenicy zjechali się byli żołnierze z całego powiatu. [136](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_143_260250/page/n1)
 
 ### W samo południe
 
@@ -717,6 +721,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 VII 1888** — Zakaz picia i palenia dla chłopców przed szesnastką. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_141_153709/page/n2)
 
 **24 I 1889** — Rolnicy z Rzeczenicy, Gwieździna i Krępska mają razem kupować nawozy. [203](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
+**27 I 1889** — Byli żołnierze zakładają związek. [213](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_027_154144/page/n2)
 
 **VII 1889** — Parobek Becker wyoruje skarb z epoki brązu. [2](https://www.digitale-sammlungen.de/de/view/bsb11480792?page=245)
 
@@ -1663,6 +1669,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 212. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI, powiat człuchowski: Stegers, 1871 mieszkańców, 138 wyjeżdżających, 7,3 procent. — Odczyt ze skanu · XII 2026
+
+213. [„Thorner Presse”, Toruń, nr 27, luty 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_027_154144/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 29 stycznia: „Neuer Krieger-Verein”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
