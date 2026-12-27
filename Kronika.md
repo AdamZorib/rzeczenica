@@ -36,13 +36,15 @@ Zakończenie legendy w zbiorze podań z Prus. Wydawcy zapisali ją „według 
 
 Tego dnia komtur człuchowski Heinrich von Grobitz dał „naszemu wiernemu sołtysowi Nickelowi Stegirowi” 84 [włóki](https://adamzorib.github.io/czarne/slownik.html#wloka) ziemi. Wieś nazywała się wtedy Mergenow. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Badacze tłumaczą to jako Marianowo. [8](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) Ludzie mówili jednak najwyraźniej o wsi Stegira. Już nagłówek w księdze dokumentów brzmi Stegirswalde, las Stegira. Potem zostało samo Stegers. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [8](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-114)
+
 ![Przywilej dla Nickela Stegira](assets/przywilej1376.webp)
 
 Dokument w wydaniu Paula Panskego z 1921 roku. Wieś nazywa się w nim jeszcze Mergenow, ale w nagłówku księgi jest już Stegirswalde. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Osadnicy dostali siedem lat bez opłat. Później od każdej włóki płacili co roku na świętego Marcina pieniądze, korzec owsa i dwie kury, a do tego trzy dni pracowali dla zamku. Cztery włóki dostał kościół. Sołtys służył konno, a z opłat od karczmy, bud i ogrodów zatrzymywał jedną trzecią. Łąki zakon wolał zostawić sobie. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Owies z tej umowy nosił nazwę „vrowenhabir”, czyli niewieści. W zachowanych dokumentach okręgu wymienia się go tylko przy trzech wsiach. To Rzeczenica, Gwieździn i Przechlewo. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Co miał wspólnego z kobietami, opowiada [Kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/), bo Gwieździn dostał swój przywilej tego samego dnia. [56](https://adamzorib.github.io/gwiezdzin/)
+Owies z tej umowy nosił nazwę „vrowenhabir”, czyli niewieści. W zachowanych dokumentach okręgu oddają go trzy wsie: Rzeczenica, Gwieździn i Przechlewo. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/#nadmiar) komtur zwolnił z niego w 1378 roku dziesięć łanów. Co miał wspólnego z kobietami, opowiada [Kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/), bo Gwieździn dostał swój przywilej tego samego dnia. [56](https://adamzorib.github.io/gwiezdzin/)
 
 ### Jeden młyn dla dwóch wsi
 
@@ -130,7 +132,7 @@ Latem 1850 roku maturę w Chojnicach zdało dwóch chłopaków z Rzeczenicy, 
 
 ### Dyliżans zamiast kolei
 
-Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez Biały Bór do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404) W 1898 roku z poczty można już było także zadzwonić, na przykład do Człuchowa albo Debrzna. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+Kolej ominęła Rzeczenicę. Od 1851 roku jeździła za to poczta z Miastka przez Biały Bór do Człuchowa. [24](https://www.digitale-sammlungen.de/de/view/bsb10514163?page=380) Dziesięć lat później wóz wyjeżdżał z Człuchowa o 16.30, w Rzeczenicy był o 18.30, a w Szczecinku pół godziny przed północą. [25](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Według rozkładu od 16 lipca 1875 roku codziennie jeździł nowy wóz na czterech podróżnych, z Chojnic do Szczecinka. W Rzeczenicy był o 19.55 i po dziesięciu minutach jechał dalej, do Czarnego. O 20.30 odjeżdżała stąd poczta do Białego Boru, przez [Brzezie](https://adamzorib.github.io/brzezie/). [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659560/page/n1) Telegraf uruchomiono 16 sierpnia 1878 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11365805?page=404) W 1898 roku z poczty można już było także zadzwonić, na przykład do Człuchowa albo Debrzna. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 ### Krowa albo chociaż koza
 
@@ -152,6 +154,10 @@ W lutym 1860 roku gazeta urzędowa podała, że nauczyciel Bartsch z Rzeczeni
 
 Pod koniec 1861 roku w Rzeczenicy mieszkało siedemnaścioro [baptystów](https://adamzorib.github.io/czarne/slownik.html#baptysci). Należeli do [zboru w Czarnem](https://adamzorib.github.io/czarne/miasto/#baptysci). Miał on 168 osób, rozrzuconych po wielu miejscowościach. Z żadnej innej wsi w powiecie człuchowskim nie należało do niego tylu ludzi. [118](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103) Ich nazwisk nie znamy.
 
+### Szkoła z piasku i wapna
+
+Latem 1862 roku gazeta z Gdańska pochwaliła Rzeczenicę. Wieś miała budować szkołę i postanowiła, że ściany będą z cegły z piasku i wapna. Taka cegła była mniej więcej o połowę tańsza od glinianej, ale ludzie w okolicy jej nie ufali. Autor miał nadzieję, że szkoła ich przekona. [214](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81573398/page/n0) Czy ją tak zbudowano, nie wiemy. Prasę do cegły sprowadziło towarzystwo rolnicze z [Koczały](https://adamzorib.github.io/koczala/#cegla1862).
+
 ### Rok 1863
 
 8 marca 1863 roku w domu piekarza Augusta Blocka znaleziono martwego siedmioletniego pasierba, Hermanna Gansena. Rodzice mówili o wypadku. Sprawa mogła się na tym skończyć. Kilku mieszkańców nie uwierzyło i napisało do prokuratury list bez podpisu. Śledztwo wykazało, że piekarz był zadłużony, a chłopiec miał spadek po ojcu. Sąd przysięgłych w Chojnicach skazał Blocka na śmierć. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764) Czy wyrok wykonano, nie wiadomo.
@@ -161,6 +167,14 @@ Pod koniec 1861 roku w Rzeczenicy mieszkało siedemnaścioro [baptystów](http
 J. Heinrich był w Rzeczenicy poczthalterem, czyli trzymał konie dla poczty. Zimą z 1869 na 1870 rok zapisał się na udziały w kolei z Węgorzyna do Chojnic, na 200 talarów. Tyle samo zapisał przy swoim nazwisku wolny sołtys W. Arndt. [117](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) W 1874 roku jakiś Arndt był zastępcą urzędnika stanu cywilnego. [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Czy ten sam, nie wiemy.
 
 Nie wiemy też, czy obaj zapłacili, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [117](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Kolej zbudowano, ale Rzeczenicę ominęła.
+
+### Czterdzieści dwa budynki
+
+Wiosną 1870 roku, w niedzielę wieczorem, w Rzeczenicy był wielki pożar. Spłonęły czterdzieści dwa budynki, w tym szesnaście domów. Było to najpewniej 24 kwietnia, bo gazeta z niedzieli 1 maja pisała o „zeszłej niedzieli”. [219](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604465/page/n1) Od czego się zaczęło i kto stracił dom, nie podała. W 1871 roku wieś miała 188 domów. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Osiem lat po tym pożarze paliła się znowu.
+
+![Pożar w Rzeczenicy](assets/u_pozar1870.webp)
+
+Wiadomość z 1 maja 1870 roku. O pożarze jest w dolnej połowie. Rzeczenica nazywa się tu Stegers. [219](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604465/page/n1)
 
 ## 1871–1918 · Iskra w wiadrze i noc w gospodzie
 
@@ -197,6 +211,10 @@ W 1898 roku wieś wybrała już ośmiu elektorów. Sześciu należało do kato
 ### Nowy kościół
 
 Od 1873 roku budowano murowany kościół katolicki. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) 24 września 1876 roku biskup pomocniczy Jeschke go poświęcił. Stoi do dziś na północ od stawu. [30](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) W 1871 roku katolików było we wsi prawie dwa razy więcej niż ewangelików. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+
+### Osiemdziesiąt osób na lato
+
+W grudniu 1877 roku ktoś z powiatu człuchowskiego skarżył się w gazecie, że ludzi ogarnęła „gorączka wychodźcza”. Od kilku lat wiele kobiet jeździło na lato i jesień do pracy w Saksonii. Namawiali je agenci. W niektórych wsiach brakowało potem służby i robotników. Z samej Rzeczenicy wyjechało w poprzednim roku ponad osiemdziesiąt osób. [216](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81661341/page/n2) Kilkanaście lat później było ich jeszcze więcej.
 
 ### Dwie prośby do obcych
 
@@ -256,7 +274,7 @@ Parafia powstała w 1894 roku. [50](https://archive.org/details/pbc.gda.pl.Nr_
 
 O pieniądze proszono też daleko stąd. We wrześniu 1896 roku na zjeździe w Dessau mówca opowiedział o karczmarzu z Rzeczenicy, ewangeliku, któremu spłonął dom. Sąsiad katolik nie przyjął go pod dach. Miał powiedzieć, że proboszcz zabronił mieszkać razem z ewangelikami. Mówca widział w tym dowód, że „ludność polska” nienawidzi tu niemieckich ewangelików. [97](https://www.digitale-sammlungen.de/de/view/bsb11810817?page=206) Tymczasem prawie wszyscy tutejsi katolicy mówili po niemiecku. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34488.84240466/page/n11/mode/1up)
 
-W 1899 roku pisano, że „ewangelicy od dziesięciu lat siedzą w szkolnych ławkach”. [35](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) Poświęcenie kościoła zapowiadano na 26 września 1901 roku. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html) Tego kościoła już nie ma. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+W 1899 roku pisano, że „ewangelicy od dziesięciu lat siedzą w szkolnych ławkach”. [35](https://www.digitale-sammlungen.de/de/view/bsb12032929?page=119) Poświęcenie kościoła zapowiadano na 26 września 1901 roku, dwa dni później niż w [Prusinowie](https://adamzorib.github.io/prusinowo/#kamien). Miał to zrobić generalny superintendent Döblin, czyli zwierzchnik pastorów w całej prowincji. [217](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr223_101719/page/n8) Relacji z tego dnia nie znaleźliśmy. Wiemy jednak, że kościół poświęcono. Jesienią 1902 roku pismo dla ewangelików opisało pracę Towarzystwa Gustawa Adolfa w Prusach Zachodnich. Towarzystwo pomagało ubogim parafiom. Pismo wymieniło sześć kościołów poświęconych w ostatnim opisanym roku, a wśród nich kościół w Rzeczenicy. [218](https://archive.org/details/protestantenblatt_1902-11-15_46) Tego kościoła już nie ma. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
 
 Pastorem był w Rzeczenicy Georg Janke. Przyszedł w 1888 roku, jeszcze przed założeniem parafii. Pracował tu także w 1907 roku. [85](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n50)
 
@@ -422,7 +440,7 @@ W sierpniu tego samego roku Ludwig Zemke z Rzeczenicy i jego żona obchodzili
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 325 wpisów z miejscem Stegers w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Steegers. To 247 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 51 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [116](https://doi.org/10.5281/zenodo.18330751)
 
-Oto te nazwiska. Na listach z 1914 roku: Paul Strey. Z 1915 roku: Albert Hasse, Erich Borriß, Albert Arndt, Albert Sprafke, Johann Becker IV, Otto Rohde, Ernst Reddies, Franz Rook, Paul Albrecht, Johannes Dahlke, Wilhelm Pankow. Z 1916 roku: Karl Koltermann, Johannes Spors, Martin Schmidt, Hugo Krüger, Fritz Schroeder, Ernst Karl Koltermann, Wilhelm Groß, Franz Molkentin, Johann Ziegenhagen, Johann Lemanczyk, Johann Michalke, Gustav Voß, Albert Michalke. Z 1917 roku: Friedrich Meyer, Johann Meyer, Albinus Kanthak, Hermann Krüger I, Friedrich Will, Bernhard Schnase, Paul Lutz, Paul Seligmann, Paul Freitag, Hermann Lüdtke, Franz Janke, Johann Schütt, Robert Hoffmann. Z 1918 roku: Franz Gohr, Robert Werner, Johann Strey, Franz Hoffmann, Johannes Kolz, Albert Damske, Ernst Pagel, Paul Arndt, Julius Beß, Martin Spors, Markus Karau, Paul Robert Sieg. Z 1919 roku: Bruno Ladwig. Przy nazwisku Paul Arndt późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. Albert Sprafke z 21. rezerwowego pułku piechoty jest na liście z maja 1915 roku już jako zaginiony. Co się z nim stało, nie wiemy. Przy nazwisku Ernst Reddies „tot” stoi jeszcze raz, w grudniu 1916 roku, z innym pułkiem. Jedenaście dni później podano, że ten drugi jest ranny, więc najpewniej przeżył. Franz Roock był w lutym 1918 roku na liście jeńców. Pułku nie podano, więc to może być ktoś inny niż Franz Rook. Przy nazwisku Johann Ziegenhagen „tot” stoi w 1916 i w 1918 roku. To najpewniej dwóch ludzi. Karl Koltermann i Ernst Karl Koltermann mają ten sam pułk, więc to może być jeden człowiek. [116](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1914 roku: Paul Strey. Z 1915 roku: Albert Hasse, Erich Borriß, Albert Arndt, Albert Sprafke, Johann Becker IV, Otto Rohde, Ernst Reddies, Franz Rook, Paul Albrecht, Johannes Dahlke, Wilhelm Pankow. Z 1916 roku: Karl Koltermann, Johannes Spors, Martin Schmidt, Hugo Krüger, Fritz Schroeder, Ernst Karl Koltermann, Wilhelm Groß, Franz Molkentin, Johann Ziegenhagen, Johann Lemanczyk, Johann Michalke, Gustav Voß, Albert Michalke. Z 1917 roku: Friedrich Meyer, Johann Meyer, Albinus Kanthak, Hermann Krüger I, Friedrich Will, Bernhard Schnase, Paul Lutz, Paul Seligmann, Paul Freitag, Hermann Lüdtke, Franz Janke, Johann Schütt, Robert Hoffmann. Z 1918 roku: Franz Gohr, Robert Werner, Johann Strey, Franz Hoffmann, Johannes Kolz, Albert Damske, Ernst Pagel, Paul Arndt, Julius Beß, Martin Spors, Markus Karau, Paul Robert Sieg. Z 1919 roku: Bruno Ladwig. Przy nazwisku Paul Arndt późniejsza lista podaje jeszcze coś innego. To pomyłka albo dwóch ludzi. Albert Sprafke z 21. rezerwowego pułku piechoty jest na liście z maja 1915 roku już jako zaginiony. Co się z nim stało, nie wiemy. Przy nazwisku Ernst Reddies „tot” stoi jeszcze raz, w grudniu 1916 roku, z innym pułkiem. Jedenaście dni później podano, że ten drugi jest ranny, więc najpewniej przeżył. Johann Dullek ze 176. pułku piechoty był wśród zabitych już w grudniu 1914 roku, a w październiku 1915 roku podano, że wrócił. Na pierwszej liście przy Stegers wydrukowano zły powiat, dlatego nie ma go wśród tych 51 nazwisk. Franz Roock był w lutym 1918 roku na liście jeńców. Pułku nie podano, więc to może być ktoś inny niż Franz Rook. Przy nazwisku Johann Ziegenhagen „tot” stoi w 1916 i w 1918 roku. To najpewniej dwóch ludzi. Karl Koltermann i Ernst Karl Koltermann mają ten sam pułk, więc to może być jeden człowiek. [116](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Paul Trabandt trafił na listy pięć razy, zawsze jako ranny. Cztery razy, od kwietnia 1915 do lipca 1916 roku, podano ten sam 9. pułk artylerii pieszej. [116](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Z marca 1918 roku jest sprostowanie: zginął Franz, a nie Albert Arndt. [116](https://doi.org/10.5281/zenodo.18330751) Najpewniej chodzi o Alberta Arndta z listy z 1915 roku. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -694,9 +712,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **koniec 1861** — Siedemnaście osób ze wsi należy do zboru baptystów w Czarnem. [118](https://www.digitale-sammlungen.de/de/view/bsb10448568?page=103)
 
+**VIII 1862** — Wieś chce zbudować szkołę z cegły z piasku i wapna. [214](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81573398/page/n0)
+
 **8 III 1863** — Śmierć siedmioletniego Hermanna Gansena. [26](https://www.digitale-sammlungen.de/de/view/bsb10393687?page=764)
 
 **IV 1870** — Lista zapisów na udziały w kolei, a na niej poczthalter Heinrich. [117](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
+
+**24 IV 1870** — Pożar 42 budynków, najpewniej tego dnia. [219](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604465/page/n1)
 
 **1871** — 188 domów i 1685 mieszkańców. [76](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
 
@@ -704,7 +726,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1874** — Własny urząd stanu cywilnego. [28](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
+**16 VII 1875** — Według rozkładu rusza nowa poczta z Chojnic do Szczecinka, z miejscami dla czterech osób. [215](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659560/page/n1)
+
 **24 IX 1876** — Poświęcenie kościoła katolickiego. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+
+**XII 1877** — Gazeta skarży się, że kobiety wyjeżdżają na lato do Saksonii. [216](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81661341/page/n2)
 
 **28 V 1878** — Pożar dwunastu domów. Około stu osób bez dachu. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JIUKOD3NLEOKG6IZZEG4AEV4N3PDO7SW?issuepage=7)
 
@@ -756,7 +782,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1900** — Gospodarz ścina drzewa, żeby ich nie policzono. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635528/page/n2)
 
-**26 IX 1901** — Zapowiedziane poświęcenie kościoła ewangelickiego. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rzeczenica.html)
+**26 IX 1901** — Zapowiedziane poświęcenie kościoła ewangelickiego. [217](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr223_101719/page/n8)
 
 **X 1901** — Fabrykant z Baltimore odwiedza ojca. [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_241_163833/page/n4)
 
@@ -1673,6 +1699,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 213. [„Thorner Presse”, Toruń, nr 27, luty 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_027_154144/page/n2) · DE  
    Wiadomość z powiatu człuchowskiego z 29 stycznia: „Neuer Krieger-Verein”. — Odczyt ze skanu · XII 2026
 
+214. [„Danziger Zeitung”, nr 1456, 22 VIII 1862, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81573398/page/n0) · DE  
+   Wiadomość „znad granicy Prus Zachodnich i Pomorza”: prasa do cegły z piasku i wapna, którą sprowadziło towarzystwo rolnicze z Flötenstein, i szkoła w Stegers. — Odczyt ze skanu · XII 2026
+
+215. [„Danziger Zeitung”, nr 9208, 7 VII 1875, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81659560/page/n1) · DE  
+   Poczty, które przestają jeździć 15 lipca 1875 roku, i godziny nowych od 16 lipca. — Odczyt ze skanu · XII 2026
+
+216. [„Danziger Zeitung”, nr 10708, 15 XII 1877, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81661341/page/n2) · DE  
+   Przedruk z gazety „W. V.”: „gorączka wychodźcza” w powiecie człuchowskim i osiemdziesiąt osób ze Stegers. — Odczyt ze skanu · XII 2026
+
+217. [„Danziger Neueste Nachrichten”, nr 223, 23 IX 1901](https://archive.org/details/pbc.gda.pl.X_533_2_1901_nr223_101719/page/n8) · DE  
+   „Kircheneinweihung”: zapowiedź poświęcenia kościoła w Stegers 26 września przez Döblina. — Odczyt ze skanu · XII 2026
+
+218. [„Protestantenblatt”, nr 46, 15 XI 1902, s. 362](https://archive.org/details/protestantenblatt_1902-11-15_46) · DE  
+   Kościoły w Prusach Zachodnich poświęcone „im letzten Berichtsjahre”, wśród nich Prützenwalde i Stegers. — Odczyt ze skanu · XII 2026
+
+219. [„Danziger Zeitung”, nr 6044, 1 V 1870, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604465/page/n1) · DE  
+   S. 2, wiadomość z Człuchowa: pożar 42 budynków w Rzeczenicy (Stegers) „w zeszłą niedzielę wieczorem” — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Wydarzenia z lat 1945–1947 znamy głównie ze wspomnień Jana Grugiela, spisanych trzydzieści lat później. Nazwisk dzisiejszych mieszkańców nie podajemy. Okładka to fragment zdjęcia z 22 kwietnia 2011 roku, autor podpisuje się geo573, Wikimedia Commons, licencja CC BY 3.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Wydarzenia z lat 1945–1947 znamy głównie ze wspomnień Jana Grugiela, spisanych trzydzieści lat później. Nazwisk dzisiejszych mieszkańców nie podajemy. Okładka to fragment zdjęcia z 22 kwietnia 2011 roku, autor podpisuje się geo573, Wikimedia Commons, licencja CC BY 3.0. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Rzeczenicy, w: Ziemia Czarne, https://adamzorib.github.io/rzeczenica/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
